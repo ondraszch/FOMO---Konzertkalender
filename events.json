@@ -1,154 +1,6 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "events": [
-  {
-   "club": "Beatpol",
-   "id": "mothers-finest-uk",
-   "date": "2026-11-28",
-   "title": "MOTHER’S FINEST UK",
-   "detail": "",
-   "url": "https://beatpol.de/mothers-finest-uk/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Chemiefabrik",
-   "id": "9603",
-   "date": "2026-11-28",
-   "title": "KONRAD KUECHENMEISTER",
-   "detail": "György De Val",
-   "url": "https://www.chemiefabrik.info/gigs/9603/",
-   "lineup": [
-    {
-     "name": "KONRAD KUECHENMEISTER",
-     "info": "Loop Entertainment / DD"
-    },
-    {
-     "name": "György De Val",
-     "info": "Aftershow-Party / DD"
-    }
-   ],
-   "time": "21:00",
-   "doors": "21:00",
-   "start": "22:00",
-   "vvk": "25,00 €",
-   "vvk_note": "zzgl. Gebühren",
-   "ak": "30,00 €",
-   "tickets": [
-    {
-     "name": "SaxTicket",
-     "url": "https://www.saxticket.de/index.php?id_product=1624&rewrite=konrad-kuechenmeister-d&controller=product"
-    },
-    {
-     "name": "TixforGigs",
-     "url": "https://www.tixforgigs.com/de-DE/Event/77486/konrad-kuechenmeister-loop-entertainment-2026-chemiefabrik-dresden"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Chemiefabrik",
-   "id": "10161",
-   "date": "2026-11-28",
-   "title": "Veganer Wintermarkt",
-   "detail": "",
-   "url": "https://www.chemiefabrik.info/gigs/10161/",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "11:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10234-2026-11-28-cabal-employed-to-serve@groovestation.de",
-   "date": "2026-11-28",
-   "title": "Cabal & Employed To Serve",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-11-28-cabal-employed-to-serve",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "metal",
-    "metalcore",
-    "deathcore"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10318-2026-11-28-indie-disco@groovestation.de",
-   "date": "2026-11-28",
-   "title": "INDIE DISCO",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-11-28-indie-disco",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Scheune",
-   "id": "Scheune-Veranstaltungen-5423",
-   "date": "2026-11-28",
-   "title": "Tino Bomelino",
-   "detail": "",
-   "url": "https://scheune.org/show/5423/tino-bomelino.html",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Beatpol",
    "id": "anda-morts-a",
@@ -793,7 +645,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Beatpol",
@@ -1615,7 +1467,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -3720,7 +3572,7 @@
     "punk"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Scheune",
