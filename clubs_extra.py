@@ -193,3 +193,54 @@ def parse_puschkin(html, today=None, base="https://www.clubpuschkin.de/"):
                 "extra": {},
             })
     return events
+
+
+TICKET_HOSTS = ("eventim", "loveyourartist", "reservix", "ticketmaster", "tixforgigs")
+
+
+def parse_beatpol_detail(html, genres=()):
+    """Liest Zeiten, Support, Ticketlinks und passende Genre-Wörter einer Beatpol-Detailseite.
+    Die Beschreibung wird nur abgeglichen und nicht gespeichert."""
+    soup = BeautifulSoup(html, "html.parser")
+    main = soup.select_one("main") or soup
+    extra = {}
+    for key, cls in (("doors", "einlass"), ("start", "beginn")):
+        el = main.select_one("p." + cls)
+        m = re.search(r"\d{1,2}:\d{2}", el.get_text(" ")) if el else None
+        if m:
+            extra[key] = m.group(0)
+    tickets, seen = [], set()
+    for a in main.select(".ticket-links a"):
+        url = fix_ticket_url(a.get("href", ""))
+        if url.startswith(("http://", "https://")) and url not in seen:
+            seen.add(url)
+            tickets.append({"name": ticket_name(url), "url": url})
+    for a in main.find_all("a", href=True):
+        url = fix_ticket_url(a["href"])
+        host = (urlparse(url).hostname or "").lower()
+        if url not in seen and any(k in host for k in TICKET_HOSTS):
+            seen.add(url)
+            tickets.append({"name": ticket_name(url), "url": url})
+    if tickets:
+        extra["tickets"] = tickets
+    lineup = []
+    for p in main.find_all("p"):
+        b = p.find("b")
+        if b and re.match(r"^\s*support", b.get_text(), re.I):
+            links = [norm(a.get_text(" ")) for a in p.find_all("a")]
+            if links:
+                names = links
+            else:
+                rest = norm(p.get_text(" "))
+                rest = re.sub(r"^\s*support\s*:?\s*", "", rest, flags=re.I)
+                names = [n.strip() for n in re.split(r",|\+|&|/", rest)]
+            lineup = [{"name": n, "info": ""} for n in names if 1 < len(n) <= 60]
+            break
+    if lineup:
+        extra["lineup"] = lineup
+    body = " ".join(norm(p.get_text(" ")) for p in main.find_all("p") if not p.get("class")).lower()
+    words = sorted({g for g in genres if g and g.lower() in body})
+    if words:
+        extra["genre_words"] = words
+    return extra
+  
