@@ -116,6 +116,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4313",
+   "date": "2026-12-02",
+   "title": "Addnfahrer",
+   "detail": "Lausbuam Gschicht'n",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/addnfahrer-lausbuam-gschichtn-alter-schlachthof-dresden-20562772/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Beatpol",
    "id": "enno-bunger-d",
    "date": "2026-12-02",
@@ -163,6 +189,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4460",
+   "date": "2026-12-03",
+   "title": "SONDASCHULE",
+   "detail": "„Wir bleiben Wach Tour“ 2026",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=SONDASCHULE,Dresden,03.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "10335-2026-12-03-billard-bar@groovestation.de",
    "date": "2026-12-03",
@@ -202,6 +254,32 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4196",
+   "date": "2026-12-04",
+   "title": "ELIF",
+   "detail": "+++Abgesagt+++ LIVE TOUR 2026",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=ELIF,Dresden,04.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": true,
    "new": false
   },
   {
@@ -324,6 +402,39 @@
    "soldout": false,
    "hit": false,
    "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4191",
+   "date": "2026-12-05",
+   "title": "SWISS & DIE ANDERN",
+   "detail": "PUNK LEBT TOUR 2026 Support: MOONKID",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [
+    {
+     "name": "MOONKID",
+     "info": ""
+    }
+   ],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=SWISS+%26+DIE+ANDERN,Dresden,05.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -584,6 +695,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4404",
+   "date": "2026-12-09",
+   "title": "Weihnachten bei den Thalbachs",
+   "detail": "Ist wirklich schon wieder Weihnachten?",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/katharina-thalbach-weihnachten-bei-familie-thalbach-ist-wirklich-schon-wieder-weihnachten-alter-schlachthof-dresden-21553124/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "10369-2026-12-09-midi-w-souphle-jun-choi@groovestation.de",
    "date": "2026-12-09",
@@ -598,6 +735,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4352",
+   "date": "2026-12-10",
+   "title": "LICHTERKINDER",
+   "detail": "LICHTERKINDER LIVE - Die große Familienparty!",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "15:30",
+   "doors": "15:30",
+   "start": "16:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Mawi Concert",
+     "url": "https://www.mawi-concert.de/konzerte/lichterkinder-mitmach-konzerte-2026-dresden-2026-12-10-e27244-v387958"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -715,6 +878,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4167",
+   "date": "2026-12-11",
+   "title": "Markus Krebs",
+   "detail": "\"DAS BESTE AUS 15 JAHREN\" Das Beste aus 6 Live Programmen",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/15-jahre-markus-krebs-das-beste-aus-6-live-programmen-tickets/1358812419"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Beatpol",
    "id": "greenleaf-s",
    "date": "2026-12-11",
@@ -799,6 +988,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4299",
+   "date": "2026-12-12",
+   "title": "STAUBKIND",
+   "detail": "10 Jahre - Ein Weihnachtsabend Besinnliche Geschichten & weihnachtliche Musik |",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "16:00",
+   "doors": "16:00",
+   "start": "17:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=STAUBKIND,Dresden,12.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -941,6 +1156,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4277",
+   "date": "2026-12-13",
+   "title": "Gerhard Schöne und Musikanten",
+   "detail": "Schattenspiel Therese Thomaschke Zum letzten Mal: „Könige aus Morgenland“",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "14:00",
+   "doors": "14:00",
+   "start": "15:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Gerhard+Sch%C3%B6ne+und+,Dresden,13.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Chemiefabrik",
    "id": "15287",
    "date": "2026-12-13",
@@ -994,6 +1235,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4321",
+   "date": "2026-12-14",
+   "title": "Willy Astor",
+   "detail": "\"Reimart und Lachkunde\" - Prädikat Wortvoll",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Willy+Astor,Dresden,14.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "10290-2026-12-14-kickermontag@groovestation.de",
    "date": "2026-12-14",
@@ -1008,6 +1275,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4408",
+   "date": "2026-12-15",
+   "title": "Hans Sigl",
+   "detail": "The Christmas Show",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Hans+Sigl,Dresden,15.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -1052,6 +1345,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4506",
+   "date": "2026-12-16",
+   "title": "Monchi",
+   "detail": "Liest: Jenseits der Brandmauer",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Monchi,Dresden,16.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -1112,6 +1431,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4612",
+   "date": "2026-12-18",
+   "title": "Krippenspiel",
+   "detail": "Olaf Schubert & Freunde Restkarten ab 20.11. - 10 Uhr online erhältlich",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Krippenspiel,Dresden,18.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -1201,6 +1546,32 @@
    "hits": [
     "punk"
    ],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4613",
+   "date": "2026-12-19",
+   "title": "Krippenspiel",
+   "detail": "Olaf Schubert & Freunde Restkarten ab 20.11. - 10 Uhr online erhältlich",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Krippenspiel,Dresden,19.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
    "cancelled": false,
    "new": false
   },
@@ -1341,6 +1712,58 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4614",
+   "date": "2026-12-20",
+   "title": "Krippenspiel",
+   "detail": "Olaf Schubert & Freunde Restkarten ab 20.11. - 10 Uhr online erhältlich",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "14:00",
+   "doors": "14:00",
+   "start": "15:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Krippenspiel,Dresden,20.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4276",
+   "date": "2026-12-20",
+   "title": "Subway To Sally's Eisheilige Nacht",
+   "detail": "WE WILL FOLK YOU 2026",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "17:15",
+   "doors": "17:15",
+   "start": "18:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Subway+To+Sally%27s+Ei,Dresden,20.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Chemiefabrik",
    "id": "10465",
    "date": "2026-12-20",
@@ -1394,6 +1817,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4615",
+   "date": "2026-12-21",
+   "title": "Krippenspiel",
+   "detail": "+++Ausverkauft+++ Olaf Schubert & Freunde",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Krippenspiel,Dresden,21.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": true,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "10291-2026-12-21-kickermontag@groovestation.de",
    "date": "2026-12-21",
@@ -1415,6 +1864,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4616",
+   "date": "2026-12-22",
+   "title": "Krippenspiel",
+   "detail": "+++Ausverkauft+++ Olaf Schubert & Freunde",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Krippenspiel,Dresden,22.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": true,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "10338-2026-12-22-billard-bar@groovestation.de",
    "date": "2026-12-22",
@@ -1430,6 +1905,32 @@
    "ak": "",
    "tickets": [],
    "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4617",
+   "date": "2026-12-23",
+   "title": "Krippenspiel",
+   "detail": "+++Ausverkauft+++ Olaf Schubert & Freunde",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Krippenspiel,Dresden,23.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": true,
    "hit": false,
    "hits": [],
    "cancelled": false,
@@ -1587,6 +2088,41 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4399",
+   "date": "2026-12-28",
+   "title": "Die Apokalyptischen Reiter",
+   "detail": "Schrei!Nachten 2026 Support: ROBSE & DISILLUTION",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [
+    {
+     "name": "ROBSE",
+     "info": ""
+    },
+    {
+     "name": "DISILLUTION",
+     "info": ""
+    }
+   ],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Die+Apokalyptischen+,Dresden,28.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "10292-2026-12-28-kickermontag@groovestation.de",
    "date": "2026-12-28",
@@ -1601,6 +2137,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4441",
+   "date": "2026-12-29",
+   "title": "LaFee",
+   "detail": "„20 Jahre Virus“",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/lafee-20-jahre-virus-tour-alter-schlachthof-dresden-21677915/#tab="
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -1680,6 +2242,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4331",
+   "date": "2026-12-30",
+   "title": "J.B.O.",
+   "detail": "„Blast Christmas“",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=J.B.O.,Dresden,30.12.2026&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "10340-2026-12-30-billard-bar@groovestation.de",
    "date": "2026-12-30",
@@ -1741,6 +2329,32 @@
    "hits": [],
    "cancelled": false,
    "new": true
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4522",
+   "date": "2027-01-03",
+   "title": "Der kleine Drache Kokosnuss reist um die Welt",
+   "detail": "Das Original-Hörbuch szenisch gelesen und gespielt - Live auf Tournee!",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "13:00",
+   "doors": "13:00",
+   "start": "14:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/der-kleine-drache-kokosnuss-reist-um-die-welt-alter-schlachthof-dresden-21794228/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -1848,6 +2462,32 @@
    "new": true
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4287",
+   "date": "2027-01-08",
+   "title": "16. DRESDNER NEUJAHRSSINGEN",
+   "detail": "",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Reservix",
+     "url": "https://agentour-ticketshop.reservix.de/p/reservix/event/2494144"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Chemiefabrik",
    "id": "10458",
    "date": "2027-01-08",
@@ -1893,6 +2533,32 @@
    "hits": [
     "hardcore"
    ],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4288",
+   "date": "2027-01-09",
+   "title": "16. DRESDNER NEUJAHRSSINGEN",
+   "detail": "",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Reservix",
+     "url": "https://agentour-ticketshop.reservix.de/p/reservix/event/2497129"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
    "cancelled": false,
    "new": false
   },
@@ -2098,6 +2764,32 @@
    "new": true
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4478",
+   "date": "2027-01-15",
+   "title": "The Butcher Sisters",
+   "detail": "DIE LUSTIGE SPASSTOUR 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=The+Butcher+Sisters,Dresden,15.01.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Beatpol",
    "id": "mutabor-d-4",
    "date": "2027-01-15",
@@ -2169,6 +2861,32 @@
     "doom",
     "sludge"
    ],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4364",
+   "date": "2027-01-16",
+   "title": "The Butcher Sisters",
+   "detail": "DIE LUSTIGE SPASSTOUR 2027 +++Ausverkauft+++",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=The+Butcher+Sisters,Dresden,16.01.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": true,
+   "hit": false,
+   "hits": [],
    "cancelled": false,
    "new": false
   },
@@ -2327,6 +3045,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4531",
+   "date": "2027-01-23",
+   "title": "A STAR CALLED THE SUN",
+   "detail": "Symphonic Tribute to Viktor Tsoi & KINO",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Kontramarka",
+     "url": "https://www.kontramarka.de/de/tour/zvezda-po-imeni-solnce-kino/plan/1381/13597/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -2510,6 +3254,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4479",
+   "date": "2027-01-28",
+   "title": "Dennis und Jesko Band",
+   "detail": "Satirische Fußballhits mit WUMMS",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "16:00",
+   "doors": "16:00",
+   "start": "17:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/dennis-jesko-band-alter-schlachthof-dresden-21925956/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5545",
    "date": "2027-01-28",
@@ -2524,6 +3294,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4283",
+   "date": "2027-01-29",
+   "title": "Alain Frei",
+   "detail": "JETZT!",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/alain-frei-jetzt-alter-schlachthof-dresden-21091158/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -2573,6 +3369,32 @@
     "punk",
     "stoner"
    ],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4411",
+   "date": "2027-01-30",
+   "title": "Toni Krahl",
+   "detail": "und die KINX vom Prenzlauer Berg Genauso war's - Tour 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Toni+Krahl,Dresden,30.01.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
    "cancelled": false,
    "new": false
   },
@@ -2640,6 +3462,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4170",
+   "date": "2027-01-31",
+   "title": "Let Me Entertain You 2027",
+   "detail": "+++Abgesagt+++ The Robbie Williams Show a night of greatest hits",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Westticket",
+     "url": "https://www.westticket.de/event/let-me-entertain-you-the-robbie-williams-show-let-me-entertain-you-the-robbie-williams-tribute-showbra-night-of-greatest-hits-alter-schlachthof-dresden-20527770/?affiliate=5HE"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": true,
+   "new": false
+  },
+  {
    "club": "Beatpol",
    "id": "mono-jap",
    "date": "2027-01-31",
@@ -2676,6 +3524,27 @@
    "time": "",
    "doors": "",
    "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4336",
+   "date": "2027-02-02",
+   "title": "40 Fingers",
+   "detail": "A GLOBAL GUITAR SENSATION BACK IN GERMANY 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
    "vvk": "",
    "vvk_note": "",
    "ak": "",
@@ -2798,6 +3667,84 @@
    "new": true
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4409",
+   "date": "2027-02-05",
+   "title": "Heino",
+   "detail": "Made in Germany Vol. 2 – Solo Tour 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/heino-made-in-germany-vol-2-solo-tour-2027-alter-schlachthof-dresden-21588426/?affiliate=TUG"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4330",
+   "date": "2027-02-06",
+   "title": "FRONTM3N",
+   "detail": "An Exclusive Acoustic Evening with FRONTM3N - One For All - Tour 2027 Pete Lincoln, Mick Wilson & Peter Howarth live",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/frontm3n-one-for-all-tour-2027-alter-schlachthof-dresden-21282050/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4525",
+   "date": "2027-02-09",
+   "title": "Die Musik von Ennio Morricone",
+   "detail": "",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/die-musik-von-ennio-morricone-gespielt-von-lords-of-the-sound-alter-schlachthof-dresden-21437453/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Chemiefabrik",
    "id": "15141",
    "date": "2027-02-10",
@@ -2906,6 +3853,32 @@
    "hits": [],
    "cancelled": false,
    "new": true
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4435",
+   "date": "2027-02-12",
+   "title": "K-POP Live – Die Hits. Die Moves",
+   "detail": "K-POP LIVE -The Theatre Show",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "17:00",
+   "doors": "17:00",
+   "start": "18:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=K-POP+Live+%E2%80%93+Die+H,Dresden,12.02.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
   },
   {
    "club": "Beatpol",
@@ -3026,6 +3999,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4260",
+   "date": "2027-02-17",
+   "title": "Kokubu",
+   "detail": "The Drums of Japan ­",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Kokubu,Dresden,17.02.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5605",
    "date": "2027-02-17",
@@ -3114,6 +4113,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4445",
+   "date": "2027-02-19",
+   "title": "Forced to Mode",
+   "detail": "ULTRA: THE MISSING PIECE TOUR 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/forced-to-mode-ultra-the-missing-piece-tour-2027-alter-schlachthof-dresden-21730382/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -3252,6 +4277,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4374",
+   "date": "2027-02-21",
+   "title": "Freddy Ekué",
+   "detail": "MEIN TÖSTERLAND",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Freddyekue",
+     "url": "https://shop.freddyekue.de/catalog/tickets/94750-tickets-freddy-ekue-alter-schlachthof-dresden-am-21-02-2027"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Beatpol",
    "id": "ryan-sheridan-ie",
    "date": "2027-02-21",
@@ -3296,6 +4347,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4591",
+   "date": "2027-02-23",
+   "title": "Heavy Symphony",
+   "detail": "Ikonische Hits - Neu erlebt im Orchesterklang",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Heavy+Symphony,Dresden,23.02.2027&sort=d&dd=a&menu=events"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -3352,6 +4429,32 @@
    "hits": [],
    "cancelled": false,
    "new": true
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4527",
+   "date": "2027-02-24",
+   "title": "Bi2-Band",
+   "detail": "",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Chaika",
+     "url": "https://chaika.org/event/bi2-dresden/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
   },
   {
    "club": "Scheune",
@@ -3475,6 +4578,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4385",
+   "date": "2027-02-27",
+   "title": "Lucia Leona",
+   "detail": "Mord am Mittwoch – Die Crime Show 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Lucia+Leona,Dresden,27.02.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5529",
    "date": "2027-02-27",
@@ -3489,6 +4618,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4516",
+   "date": "2027-02-28",
+   "title": "HandmaDDe Markt",
+   "detail": "10:00 bis 18:00 Uhr",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "10:00",
+   "doors": "10:00",
+   "start": "10:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=HandmaDDe+Markt,Dresden,28.02.2027&sort=d&dd=a&menu=events"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -3513,6 +4668,32 @@
     {
      "name": "Eventim",
      "url": "https://www.eventim.de/event/senta-ich-bin-stark-tour-konzerte-fuer-kinder-und-familien-beatpol-21813082/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4413",
+   "date": "2027-03-01",
+   "title": "DIE SCHÖNE UND DAS BIEST – DAS NEUE MUSICAL",
+   "detail": "Das weltbekannte Märchen – neu erzählt!",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/die-schoene-und-das-biest-das-neue-musical-alter-schlachthof-dresden-21357178/?affiliate=NG6"
     }
    ],
    "soldout": false,
@@ -3592,6 +4773,32 @@
     {
      "name": "Eventim",
      "url": "https://www.eventim.de/event/endless-wellness-eine-tour-kommt-selten-allein-nochmal-de-tour-beatpol-22234086/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4487",
+   "date": "2027-03-04",
+   "title": "\"Vorwärts immer, rückwärts nimmer\" - DDR Comedy Tour",
+   "detail": "Vorwärts immer, rückwärts nimmer – DDR Comedy Tour 2026/27",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Showbuehne",
+     "url": "https://tickets.showbuehne.berlin/event/vorwarts-immer-ruckwarts-nimmer-ddr-comedy-tour--54ky6y"
     }
    ],
    "soldout": false,
@@ -3699,6 +4906,58 @@
    "new": true
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4486",
+   "date": "2027-03-05",
+   "title": "Dinotastic Live! Die Reise zum Feuervulkan",
+   "detail": "Erlebe das Abenteuer deines Lebens mit \"Dinotastic - 5 Freunde und ihre Reise zum Feuervulkan\"!",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "14:30",
+   "doors": "14:30",
+   "start": "15:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Dinotastic",
+     "url": "https://tickets.dinotastic.de/event/dinotastic-live-die-reise-zum-feuervulkan-dresde-jzge34"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4483",
+   "date": "2027-03-05",
+   "title": "SIXX PAXX Dreams",
+   "detail": "SIXX PAXX DREAMS TOUR 2026/27 – Number One in the Galaxy - Male Revue Show",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Sixxpaxx",
+     "url": "https://tickets.sixxpaxx.com/event/dreams-tour-26-27-dresden-yjvflz"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Beatpol",
    "id": "die-seilschaft-d",
    "date": "2027-03-05",
@@ -3784,6 +5043,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "3767",
+   "date": "2027-03-06",
+   "title": "The Simon & Garfunkel Story",
+   "detail": "Tour 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=The+Simon+%26+Garfunke,Dresden,06.03.2027&sort=d&dd=a&menu=events"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -3885,6 +5170,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4378",
+   "date": "2027-03-09",
+   "title": "Dr. Leon Windscheid",
+   "detail": "EINFACH SEIN Psychologie Live",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/dr-leon-windscheid-einfach-sein-alter-schlachthof-dresden-21321344/#tab="
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "10258-2027-03-09-antje-schomaker@groovestation.de",
    "date": "2027-03-09",
@@ -3899,6 +5210,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4315",
+   "date": "2027-03-10",
+   "title": "HUMORZONE - NIGHTWASH LIVE",
+   "detail": "Comedy ist LIVE am lustigsten! Humorzone",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/nightwash-live-tour-2026-alter-schlachthof-dresden-21125062/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -3941,6 +5278,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4305",
+   "date": "2027-03-11",
+   "title": "HUMORZONE - Mirja Regensburg",
+   "detail": "Tour: ALLES WIRD GUT!",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/mirja-regensburg-alles-wird-gut-alter-schlachthof-dresden-21008103/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4007,6 +5370,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4353",
+   "date": "2027-03-12",
+   "title": "HUMORZONE - Anna Mateur",
+   "detail": "HUMORZONE-SPEZIAL",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Reservix",
+     "url": "https://agentour-ticketshop.reservix.de/p/reservix/event/2518705"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4143,6 +5532,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4357",
+   "date": "2027-03-14",
+   "title": "HUMORZONE - Die Gala",
+   "detail": "Die Gala 2027 TV-Aufzeichnung",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "17:00",
+   "doors": "17:00",
+   "start": "18:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Reservix",
+     "url": "https://agentour-ticketshop.reservix.de/p/reservix/event/2534739"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "10354-2027-03-15-kickermontag@groovestation.de",
    "date": "2027-03-15",
@@ -4157,6 +5572,110 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4423",
+   "date": "2027-03-16",
+   "title": "Fantasy",
+   "detail": "30 Jahre Fantasy",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Fantasy,Dresden,16.03.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4346",
+   "date": "2027-03-18",
+   "title": "Old Shatterhand unter Kojoten",
+   "detail": "Mit Hardy Krüger Jr. und Luna Schweiger",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/old-shatterhand-unter-kojoten-hardy-krueger-jr-radiolivetheater-alter-schlachthof-dresden-21284681/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4524",
+   "date": "2027-03-19",
+   "title": "Die Nacht der Musicals",
+   "detail": "Die spektakulärste Musicalgala aller Zeiten mit den Stars der Musicalszene",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/noapp/event/die-nacht-der-musicals-die-erfolgreichste-musicalgala-aller-zeiten-alter-schlachthof-dresden-21946247/?affiliate=COF&utm_campaign=cofo.de&utm_source=COF&utm_medium=dp&referer_info=cofo.de"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4392",
+   "date": "2027-03-20",
+   "title": "MiA.",
+   "detail": "Euphorie & Alltag LIVE",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=MiA.,Dresden,20.03.2027&sort=d&dd=a&menu=events"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4505,6 +6024,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4439",
+   "date": "2027-04-01",
+   "title": "Sarah Engels",
+   "detail": "I'M ON FIRE - Tour",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/sarah-engels-im-on-fire-tour-2027-alter-schlachthof-dresden-21676805/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Beatpol",
    "id": "soen-s",
    "date": "2027-04-01",
@@ -4533,6 +6078,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4311",
+   "date": "2027-04-02",
+   "title": "Elena Uhlig & Fritz Karl",
+   "detail": "“Beziehungsstatus: erledigt”",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/elena-uhlig-fritz-karl-die-ehe-eine-feindliche-uebernahme-alter-schlachthof-dresden-21069448/?affiliate=KUE#tab="
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5639",
    "date": "2027-04-02",
@@ -4547,6 +6118,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4501",
+   "date": "2027-04-03",
+   "title": "Ein Abend mit Annette Frier und Maren Kroymann",
+   "detail": "Freundinnen müsste man sein",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Ein+Abend+mit+Annett,Dresden,03.04.2027&sort=d&dd=a&menu=events"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4645,6 +6242,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4422",
+   "date": "2027-04-07",
+   "title": "Team Scheisse",
+   "detail": "TEAM SCHEISSE HILFT EUCH AUS DER KRISE",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Teamscheisse",
+     "url": "https://tickets.teamscheisse.net/produkte/96185-tickets-team-scheisse-alter-schlachthof-dresden-am-07-04-2027"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "9505-2027-04-07-team-scheisse@groovestation.de",
    "date": "2027-04-07",
@@ -4664,6 +6287,32 @@
    "hits": [
     "punk"
    ],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4554",
+   "date": "2027-04-08",
+   "title": "ASP",
+   "detail": "Wunschgegner Tour 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=ASP,Dresden,08.04.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
    "cancelled": false,
    "new": false
   },
@@ -4799,6 +6448,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4537",
+   "date": "2027-04-10",
+   "title": "The Pineapple Thief",
+   "detail": "Far and Wide - European Tour 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=The+Pineapple+Thief,Dresden,10.04.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Beatpol",
    "id": "nouvelle-vague-f",
    "date": "2027-04-10",
@@ -4839,6 +6514,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4391",
+   "date": "2027-04-11",
+   "title": "DITTSCHE",
+   "detail": "live & solo 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=DITTSCHE,Dresden,11.04.2027&sort=d&dd=a&menu=events"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4948,6 +6649,32 @@
     "punk",
     "doom"
    ],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4394",
+   "date": "2027-04-17",
+   "title": "KEIMZEIT",
+   "detail": "Ach die Menschen Tour",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=KEIMZEIT,Dresden,17.04.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
    "cancelled": false,
    "new": false
   },
@@ -5086,6 +6813,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4424",
+   "date": "2027-04-22",
+   "title": "Osan Yaran",
+   "detail": "Wollen wir beginnen?!",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Osan+Yaran,Dresden,22.04.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Beatpol",
    "id": "shout-out-louds-s",
    "date": "2027-04-23",
@@ -5128,6 +6881,58 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4543",
+   "date": "2027-04-24",
+   "title": "Blutengel",
+   "detail": "Schatten : Welt - Tour 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Blutengel,Dresden,24.04.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4148",
+   "date": "2027-04-24",
+   "title": "Greenbeats",
+   "detail": "Momentum Tour Greenbeats wird vom Alten Schlachthof in die Messe Dresden hochverlegt.",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/greenbeats-momentum-tour-alter-schlachthof-dresden-20710744/#tab="
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -5201,6 +7006,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4370",
+   "date": "2027-04-25",
+   "title": "Björn Morgenstern",
+   "detail": "„Kreisverkehrfest“",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/bjoern-von-morgenstern-kreisverkehrfest-alter-schlachthof-dresden-21455455/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Beatpol",
    "id": "motorpsycho-no",
    "date": "2027-04-25",
@@ -5218,6 +7049,32 @@
     {
      "name": "Eventim",
      "url": "https://www.eventim.de/event/motorpsycho-taking-troendelag-to-the-people-tour-2027-beatpol-22275362/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4534",
+   "date": "2027-04-28",
+   "title": "Buntspecht",
+   "detail": "EINGANG / AUSGANG TOUR 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Saxticket",
+     "url": "https://www.saxticket.de/startseite/4643-buntspecht-a.html"
     }
    ],
    "soldout": false,
@@ -5277,6 +7134,58 @@
     {
      "name": "Landstreicher Konzerte",
      "url": "https://landstreicher-konzerte.de/konzerte/rapk-dd-26"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4480",
+   "date": "2027-04-29",
+   "title": "DIE HAPPY",
+   "detail": "EMPATHY IS NO WEAKNESS 2027 Presale ab dem 30.07. um 12:00 Uhr",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=DIE+HAPPY,Dresden,29.04.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4581",
+   "date": "2027-04-30",
+   "title": "Jennifer Rostock",
+   "detail": "ALLES MUSS MAN SELBER HASSEN TOUR 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Jennifer+Rostock,Dresden,30.04.2027&sort=d&dd=a&menu=events"
     }
    ],
    "soldout": false,
@@ -5612,6 +7521,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4528",
+   "date": "2027-05-10",
+   "title": "Leslie Mandoki",
+   "detail": "„SEHNSUCHT NACH FREIHEIT – CLUB SESSIONS“",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Leslie+Mandoki,Dresden,10.05.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Beatpol",
    "id": "birdpen-uk-2",
    "date": "2027-05-13",
@@ -5670,6 +7605,32 @@
    "hits": [
     "punk"
    ],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4477",
+   "date": "2027-05-15",
+   "title": "Cornamusa",
+   "detail": "World of Pipe Rock and Irish Dance - Das Flüstern der Steine",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Cornamusa,Dresden,15.05.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
    "cancelled": false,
    "new": false
   },
@@ -5737,6 +7698,136 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4573",
+   "date": "2027-05-19",
+   "title": "Duo Jatekok",
+   "detail": "Rammstein on the beach",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Duo+Jatekok,Dresden,19.05.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4379",
+   "date": "2027-05-22",
+   "title": "MICHAEL MITTERMEIER",
+   "detail": "OLDBOY ...sind wir bald da?",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/michael-mittermeier-oldboy-sind-wir-bald-da-alter-schlachthof-dresden-21413016/?affiliate=ET8"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4405",
+   "date": "2027-05-24",
+   "title": "Clara Lösel",
+   "detail": "ICH DACHTE, SOWAS FÜHL NUR ICH DIE TOUR ZUM NEUEN BUCH",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/clara-loesel-ich-dachte-sowas-fuehl-nur-ich-live-tour-2027-alter-schlachthof-dresden-21559520/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4530",
+   "date": "2027-05-29",
+   "title": "Wolfgang Trepper",
+   "detail": "Verlegt vom 03.09.2026 Bereits gekaufte Tickets behalten ihre Gültigkeit für den neuen Termin.",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Wolfgang+Trepper,Dresden,29.05.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4595",
+   "date": "2027-06-02",
+   "title": "BEE GEES BY MAINCOURSE",
+   "detail": "THE GREATEST BEE GEES TRIBUTE SHOW 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/bee-gees-by-maincourse-2027-alter-schlachthof-dresden-21853084/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "10330-2027-06-02-kauta@groovestation.de",
    "date": "2027-06-02",
@@ -5751,6 +7842,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4376",
+   "date": "2027-06-04",
+   "title": "Jerry Vsan",
+   "detail": "VENI VIDI VIXI - Live Tour 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Jerryvsan",
+     "url": "https://www.jerryvsan.shop/catalog/tickets/93961-tickets-jerry-vsan-alter-schlachthof-dresden-am-04-06-2027"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -6034,6 +8151,318 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4462",
+   "date": "2027-09-09",
+   "title": "Sebastian Fitzek",
+   "detail": "Die Einladung - Der Bestseller als packendes Theatererlebnis",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/sebastian-fitzek-die-einladung-der-bestseller-als-packendes-theatererlebnis-alter-schlachthof-dresden-21868365/#tab="
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4463",
+   "date": "2027-09-10",
+   "title": "Sebastian Fitzek",
+   "detail": "Die Einladung - Der Bestseller als packendes Theatererlebnis",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Sebastian+Fitzek,Dresden,10.09.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4464",
+   "date": "2027-09-11",
+   "title": "Sebastian Fitzek",
+   "detail": "Die Einladung - Der Bestseller als packendes Theatererlebnis",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "13:30",
+   "doors": "13:30",
+   "start": "14:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/die-einladung-nach-sebastian-fitzek-sebastian-fitzek-die-einladung-der-bestseller-als-packendes-theatererlebnis-alter-schlachthof-dresden-21861088/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4465",
+   "date": "2027-09-11",
+   "title": "Sebastian Fitzek",
+   "detail": "Die Einladung - Der Bestseller als packendes Theatererlebnis",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Sebastian+Fitzek,Dresden,11.09.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4466",
+   "date": "2027-09-12",
+   "title": "Sebastian Fitzek",
+   "detail": "Die Einladung - Der Bestseller als packendes Theatererlebnis",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "13:00",
+   "doors": "13:00",
+   "start": "14:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Sebastian+Fitzek,Dresden,12.09.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4553",
+   "date": "2027-09-13",
+   "title": "London Symphonic Rock Orchestra",
+   "detail": "Rockhymnen in neuer Dimension",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=London+Symphonic+Roc,Dresden,13.09.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4496",
+   "date": "2027-09-18",
+   "title": "Christin Stark",
+   "detail": "Tour 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/christin-stark-tour-2027-alter-schlachthof-dresden-21747236/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4607",
+   "date": "2027-10-05",
+   "title": "Der W",
+   "detail": "Tour 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Der+W,Dresden,05.10.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4570",
+   "date": "2027-10-08",
+   "title": "EISBRECHER",
+   "detail": "PROPAGANDA TOUR 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=EISBRECHER,Dresden,08.10.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4656",
+   "date": "2027-10-09",
+   "title": "Project Pitchfork",
+   "detail": "Epitaph III - Final Words 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Project+Pitchfork,Dresden,09.10.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4639",
+   "date": "2027-10-10",
+   "title": "Dämmerland",
+   "detail": "Live 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/daemmerland-live-2027-alter-schlachthof-dresden-22392328/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4475",
+   "date": "2027-10-15",
+   "title": "Nik P.",
+   "detail": "ECHT. NIK P. - 30 Jahre Jubiläums Tour",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Nik+P.,Dresden,15.10.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5626",
    "date": "2027-10-15",
@@ -6076,6 +8505,84 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4517",
+   "date": "2027-10-24",
+   "title": "HandmaDDe Markt",
+   "detail": "10:00 bis 18:00 Uhr",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "10:00",
+   "doors": "10:00",
+   "start": "10:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=HandmaDDe+Markt,Dresden,24.10.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4523",
+   "date": "2027-10-28",
+   "title": "Nico Stank",
+   "detail": "DADDY – das neue Live-Programm von Nico Stank Achtung!: Einlass erst ab 16 Jahren.",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Nico+Stank,Dresden,28.10.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4500",
+   "date": "2027-10-30",
+   "title": "Fäaschtbänkler",
+   "detail": "",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/faeaschtbaenkler-2027-alter-schlachthof-dresden-22021350/?affiliate=GMD#tab="
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "10360-2027-10-30-halloween-special@groovestation.de",
    "date": "2027-10-30",
@@ -6090,6 +8597,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4654",
+   "date": "2027-11-01",
+   "title": "Die Mönche des Shaolin Kung Fu",
+   "detail": "Der Heilige Berg - Die neue Show",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Die+M%C3%B6nche+des+Shao,Dresden,01.11.2027&sort=d&dd=a&menu=events"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -6148,6 +8681,110 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4636",
+   "date": "2027-11-09",
+   "title": "Tahnee",
+   "detail": "EIN TOUCH TOO MOUCH",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/tahnee-ein-touch-too-much-alter-schlachthof-dresden-22403183/#tab="
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4653",
+   "date": "2027-11-10",
+   "title": "Barclay james Harvest",
+   "detail": "Tour 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/barclay-james-harvest-feat-les-holroyd-alter-schlachthof-dresden-22453319/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4634",
+   "date": "2027-11-11",
+   "title": "MANFRED MANN´S EARTH BAND",
+   "detail": "TOUR 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/manfred-manns-earth-band-alter-schlachthof-dresden-22350012/#tab="
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4406",
+   "date": "2027-11-12",
+   "title": "Nico Stank",
+   "detail": "DADDY – das neue Live-Programm von Nico Stank Achtung!: Einlass erst ab 16 Jahren.",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Nico+Stank,Dresden,12.11.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5638",
    "date": "2027-11-12",
@@ -6162,6 +8799,60 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4631",
+   "date": "2027-11-13",
+   "title": "Cold Hearted Festival",
+   "detail": "International Cold Wave | Post Punk Convention",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "16:00",
+   "doors": "16:00",
+   "start": "17:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Cold+Hearted+Festiva,Dresden,13.11.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4610",
+   "date": "2027-11-16",
+   "title": "Gestört aber GeiL",
+   "detail": "",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/gestoert-aber-geil-alter-schlachthof-dresden-22350626/#tab="
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -6199,6 +8890,136 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4593",
+   "date": "2027-11-22",
+   "title": "Lydia Benecke",
+   "detail": "Die Psychologie der Manipulation - Von Hochstapelei, Betrug und Gaslighting",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Lydia+Benecke,Dresden,22.11.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4609",
+   "date": "2027-11-23",
+   "title": "Katrin Weber & Tom Pauls",
+   "detail": "Tom & Chérie Ein kabarettistisches Rendezvous!",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Katrin+Weber+%26+Tom+P,Dresden,23.11.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4556",
+   "date": "2027-11-25",
+   "title": "Stefanie Hertel & Wolfgang Trepper",
+   "detail": "\"Nutten, Koks und Edelweiß\" Das brandneue Programm - Runde 3",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Stefanie+Hertel+%26+Wo,Dresden,25.11.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4552",
+   "date": "2027-11-26",
+   "title": "Stahlzeit",
+   "detail": "Die spektakulärste RAMMSTEIN Tribute Show „WAS ICH LIEBE LIVE“",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Stahlzeit,Dresden,26.11.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4655",
+   "date": "2027-11-27",
+   "title": "Paradise Lost",
+   "detail": "„The Final Ascension“-Tour 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Paradise+Lost,Dresden,27.11.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "10537-2027-11-27-amewu@groovestation.de",
    "date": "2027-11-27",
@@ -6218,6 +9039,32 @@
    "hits": [],
    "cancelled": false,
    "new": true
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4492",
+   "date": "2027-11-28",
+   "title": "Markus Krebs",
+   "detail": "15 Jahre - Das Beste aus 6 Live Programmen",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Markus+Krebs,Dresden,28.11.2027&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
   },
   {
    "club": "Beatpol",
@@ -6276,6 +9123,84 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4488",
+   "date": "2027-12-06",
+   "title": "Sebastian Fitzek",
+   "detail": "Die Einladung - Der Bestseller als packendes Theatererlebnis",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/die-einladung-nach-sebastian-fitzek-sebastian-fitzek-die-einladung-der-bestseller-als-packendes-theatererlebnis-alter-schlachthof-dresden-21981351/#tab="
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4489",
+   "date": "2027-12-07",
+   "title": "Sebastian Fitzek",
+   "detail": "Die Einladung - Der Bestseller als packendes Theatererlebnis",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/die-einladung-nach-sebastian-fitzek-sebastian-fitzek-die-einladung-der-bestseller-als-packendes-theatererlebnis-alter-schlachthof-dresden-21981350/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4490",
+   "date": "2027-12-08",
+   "title": "Sebastian Fitzek",
+   "detail": "Die Einladung - Der Bestseller als packendes Theatererlebnis",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/die-einladung-nach-sebastian-fitzek-sebastian-fitzek-die-einladung-der-bestseller-als-packendes-theatererlebnis-alter-schlachthof-dresden-21981349/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "Beatpol",
    "id": "kafvka-d-3",
    "date": "2027-12-08",
@@ -6302,6 +9227,58 @@
    "new": true
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4491",
+   "date": "2027-12-12",
+   "title": "Princess Dreams",
+   "detail": "Die große märchenhafte Konzertshow",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "14:00",
+   "doors": "14:00",
+   "start": "15:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/princess-dreams-die-grosse-maerchenhafte-konzertshow-alter-schlachthof-dresden-21699243/?affiliate=GMD"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4455",
+   "date": "2028-03-09",
+   "title": "Roger G.",
+   "detail": "LIVE - Neues Programm Weitere Infos folgen!",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Reservix",
+     "url": "https://agentour-ticketshop.reservix.de/p/reservix/event/2578788"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "9600-2028-03-09-robert-alan@groovestation.de",
    "date": "2028-03-09",
@@ -6323,6 +9300,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4625",
+   "date": "2028-03-10",
+   "title": "Alain Frei",
+   "detail": "JETZT!",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Alain+Frei,Dresden,10.03.2028&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
    "club": "GrooveStation",
    "id": "10307-2028-03-11-seraphina-kalze@groovestation.de",
    "date": "2028-03-11",
@@ -6337,6 +9340,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4626",
+   "date": "2028-05-20",
+   "title": "Vanessa Mai",
+   "detail": "Tour 2028",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/vanessa-mai-tour-2028-alter-schlachthof-dresden-22303511/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
