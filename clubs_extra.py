@@ -244,3 +244,83 @@ def parse_beatpol_detail(html, genres=()):
         extra["genre_words"] = words
     return extra
   
+
+def parse_alter_schlachthof(text, base="https://www.alter-schlachthof.de/"):
+    """Liest die Termine aus dem Datenabruf (getEvents) des Alten Schlachthofs."""
+    import html as _html
+    import json as _json
+    data = _json.loads(text)
+    groups = data.get("events", {})
+    items = []
+    if isinstance(groups, dict):
+        for value in groups.values():
+            if isinstance(value, list):
+                items.extend(value)
+    elif isinstance(groups, list):
+        items = groups
+    events, seen_ids = [], set()
+    for item in items:
+        if not isinstance(item, dict):
+            continue
+        if norm(item.get("ort", "")).lower() != "alter schlachthof":
+            continue
+        m = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", item.get("datum", ""))
+        if not m or item.get("id") is None:
+            continue
+        try:
+            date = dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        except ValueError:
+            continue
+        event_id = str(item["id"])
+        if event_id in seen_ids:
+            continue
+        seen_ids.add(event_id)
+        title = norm(_html.unescape(item.get("titel", ""))) or "Termin"
+        teaser = BeautifulSoup(item.get("teaser", "") or "", "html.parser")
+        lines = [norm(x) for x in teaser.get_text("\n").split("\n")]
+        lines = [x for x in lines if x]
+        teaser_text = " ".join(lines)
+
+        lineup = []
+        for line in lines:
+            ms = re.match(r"^support\s*:?\s*(.+)$", line, re.I)
+            if ms:
+                for name in re.split(r"\s*(?:,|&|\+|\bund\b)\s*", ms.group(1)):
+                    name = name.strip(" .")
+                    if 1 < len(name) <= 60:
+                        lineup.append({"name": name, "info": ""})
+                break
+
+        extra = {}
+        m_e = re.search(r"\d{1,2}:\d{2}", item.get("einlass", "") or "")
+        m_b = re.search(r"\d{1,2}:\d{2}", item.get("beginn", "") or "")
+        if m_e:
+            extra["doors"] = m_e.group(0)
+        if m_b:
+            extra["start"] = m_b.group(0)
+        preis = norm(item.get("preis", ""))
+        if preis:
+            extra["vvk"] = preis
+        url = _html.unescape((item.get("tickets_url") or "").strip())
+        host = re.sub(r"^www\.", "", (urlparse(url).hostname or "").lower())
+        if url.startswith(("http://", "https://")) and host and host != "alter-schlachthof.de":
+            parts = host.split(".")
+            name = (parts[-2] if len(parts) >= 2 else host).replace("-", " ").title()
+            extra["tickets"] = [{"name": name or "Tickets", "url": url}]
+        if lineup:
+            extra["lineup"] = lineup
+
+        events.append({
+            "club": "Alter Schlachthof",
+            "id": event_id,
+            "date": date.isoformat(),
+            "title": title,
+            "detail": teaser_text[:160],
+            "url": base,
+            "text": f"{title} {teaser_text}",
+            "lineup": lineup,
+            "time": m_e.group(0) if m_e else "",
+            "extra": extra,
+        })
+    return events
+  
