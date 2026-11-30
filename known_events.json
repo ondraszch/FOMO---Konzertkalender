@@ -2,6 +2,10 @@
  "Beatpol:5702-2": {
   "d": {
    "doors": "20:00",
+   "f": "2026-11-30",
+   "genre_words": [
+    "punk"
+   ],
    "start": "21:00"
   },
   "date": "2026-12-05",
@@ -10,7 +14,25 @@
  "Beatpol:acht-eimer-huehnerherzen-d-3": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "punk"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/acht-eimer-huhnerherzen-dresden-EKGSO5I"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/acht-eimer-huehnerherzen-hearts-on-fire-2027-beatpol-21938727/"
+    },
+    {
+     "name": "Reservix",
+     "url": "https://www.reservix.de/tickets-acht-eimer-huehnerherzen-hearts-on-fire-2027-konzerttournee-in-dresden-beatpol-am-31-3-2027/e2589923"
+    }
+   ]
   },
   "date": "2027-03-31",
   "title": "ACHT EIMER HÜHNERHERZEN (D)"
@@ -26,7 +48,17 @@
  "Beatpol:anna-erhard-d": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "punk"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/anna-erhard-1000-sheep-tour-2027-ostpol-22188434/"
+    }
+   ]
   },
   "date": "2027-03-23",
   "title": "ANNA ERHARD (D)"
@@ -34,7 +66,18 @@
  "Beatpol:birdpen-uk-2": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/birdpen-think-nice-tour-dresden-EPSCZU3"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/birdpen-think-of-nice-things-tour-2027-beatpol-22399308/"
+    }
+   ]
   },
   "date": "2027-05-13",
   "seen": "2026-11-12",
@@ -43,7 +86,18 @@
  "Beatpol:black-sabbitch-usa": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/black-sabbitch-dresden-N2T40R"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/black-sabbitch-beatpol-21484483/?affiliate=ET4"
+    }
+   ]
   },
   "date": "2027-04-20",
   "title": "BLACK SABBITCH (USA)"
@@ -55,7 +109,14 @@
  "Beatpol:blackout-problems-d-3": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/blackout-problems-heal-tour-2027-beatpol-22283133/"
+    }
+   ]
   },
   "date": "2027-04-15",
   "title": "BLACKOUT PROBLEMS (D)"
@@ -63,7 +124,21 @@
  "Beatpol:colour-haze-d-3": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "stoner"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/colour-haze-dresden-QWADJC"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/colour-haze-tour-2027-beatpol-22028846/"
+    }
+   ]
   },
   "date": "2027-03-01",
   "title": "COLOUR HAZE (D)"
@@ -85,7 +160,18 @@
  "Beatpol:d-troit-dk": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/dtroit-beatpol-22031456/"
+    },
+    {
+     "name": "Reservix",
+     "url": "https://www.reservix.de/p/reservix/event/2604218"
+    }
+   ]
   },
   "date": "2027-11-05",
   "title": "D/TROIT (DK)"
@@ -107,7 +193,18 @@
  "Beatpol:de-staat-nl": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/de-staat-dresden-E2A6M5A"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/de-staat-tour-2027-beatpol-22277782/"
+    }
+   ]
   },
   "date": "2027-03-27",
   "title": "DE STAAT (NL)"
@@ -129,7 +226,18 @@
  "Beatpol:die-seilschaft-d": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/die-seilschaft-d-dresden-QGTXLU"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/die-seilschaft-beatpol-21695006/"
+    }
+   ]
   },
   "date": "2027-03-05",
   "title": "DIE SEILSCHAFT (D)"
@@ -137,6 +245,10 @@
  "Beatpol:dubioza-kolektiv-bih": {
   "d": {
    "doors": "19:00",
+   "f": "2026-11-30",
+   "genre_words": [
+    "punk"
+   ],
    "start": "20:00"
   },
   "date": "2026-12-18",
@@ -145,7 +257,14 @@
  "Beatpol:endless-wellness-a": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/endless-wellness-eine-tour-kommt-selten-allein-nochmal-de-tour-beatpol-22234086/"
+    }
+   ]
   },
   "date": "2027-03-02",
   "title": "ENDLESS WELLNESS (A)"
@@ -153,7 +272,14 @@
  "Beatpol:enno-bunger-d": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/enno-bunger-beatpol-21438285/?affiliate=ET4"
+    }
+   ]
   },
   "date": "2026-12-02",
   "title": "ENNO BUNGER (D)"
@@ -161,7 +287,14 @@
  "Beatpol:erdmoebel-d": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/erdmoebel-weihnachtstour-2025-beatpol-20281544/?affiliate=GMD&utm_source=google&utm_medium=cpc&utm_campaign=ar_Clubkonzerte&utm_agid=181321932719&utm_term=erdm%C3%B6bel%20dresden&creative=762378211605&device=c&placement=&gad_source=1&gad_campaignid=854342580&gbraid=0AAAAAD8gI54XuM3BJqhlOd3AO8CDL8fei&gclid=CjwKCAiA55rJBhByEiwAFkY1QIhTdPe9oejArUTO-OYp2jeATchjbjHV21hgG_m9lXIHqAxQTdg-mBoC01kQAvD_BwE"
+    }
+   ]
   },
   "date": "2026-12-19",
   "title": "ERDMÖBEL (D)"
@@ -169,7 +302,17 @@
  "Beatpol:fat-dog-uk": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "punk"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/fat-dog-cancel-me-im-tired-european-tour-2027-beatpol-22217404/"
+    }
+   ]
   },
   "date": "2027-03-22",
   "title": "FAT DOG (UK)"
@@ -177,7 +320,21 @@
  "Beatpol:fortuna-ehrenfeld-d-3": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "punk"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/fortuna-ehrenfeld-dresden-E5SKOUC"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/fortuna-ehrenfeld-jubilaeumstour-10-jahre-fortuna-beatpol-22081696/"
+    }
+   ]
   },
   "date": "2027-05-14",
   "title": "FORTUNA EHRENFELD (D)"
@@ -185,7 +342,21 @@
  "Beatpol:front-line-assembly-can-clock-dva-uk": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "punk"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/front-line-assembly-dva-dresden-EVUZG30"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/front-line-assembly-clock-dva-beatpol-22370896/"
+    }
+   ]
   },
   "date": "2027-03-06",
   "seen": "2026-11-06",
@@ -194,7 +365,17 @@
  "Beatpol:gisbert-zu-knyphausen-d": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "punk"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/gisbert-zu-knyphausen-beatpol-22453108/"
+    }
+   ]
   },
   "date": "2027-04-28",
   "seen": "2026-11-27",
@@ -203,7 +384,18 @@
  "Beatpol:glasperlenspiel-d-2": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/glasperlenspiel-club-tour-2027-beatpol-22026312/"
+    },
+    {
+     "name": "Reservix",
+     "url": "https://glasperlenspiel.reservix.de/p/reservix/event/2601093"
+    }
+   ]
   },
   "date": "2027-02-26",
   "title": "GLASPERLENSPIEL (D)"
@@ -211,7 +403,22 @@
  "Beatpol:greenleaf-s": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "sludge",
+    "stoner"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/greenleaf-dresden-VDRH0K"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/greenleaf-bait-tackle-tour-2026-beatpol-21876134/"
+    }
+   ]
   },
   "date": "2026-12-11",
   "title": "GREENLEAF (S)"
@@ -219,7 +426,18 @@
  "Beatpol:honig-d-meursault-uk": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/honig-meursault-dresden-5IZPJM"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/honig-meursault-ostpol-22021051/"
+    }
+   ]
   },
   "date": "2027-02-23",
   "title": "HONIG (D) + MEURSAULT (UK)"
@@ -243,7 +461,14 @@
  "Beatpol:josh": {
   "d": {
    "doors": "18:30",
-   "start": "19:30"
+   "f": "2026-11-30",
+   "start": "19:30",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/josh-vertikal-tour-2027-beatpol-21618564/"
+    }
+   ]
   },
   "date": "2027-04-08",
   "title": "JOSH."
@@ -251,7 +476,17 @@
  "Beatpol:kadavar-d": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "doom"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "http://www.eventim.de/event/kadavar-beatpol-21914020/"
+    }
+   ]
   },
   "date": "2026-12-12",
   "title": "KADAVAR (D)"
@@ -259,7 +494,14 @@
  "Beatpol:kafvka-d-3": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/kafvka-widerstand-tour-20272028-beatpol-22464556/"
+    }
+   ]
   },
   "date": "2027-12-08",
   "seen": "2026-11-27",
@@ -268,7 +510,21 @@
  "Beatpol:les-yeux-dla-tete-f-4": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "punk"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "http://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/les-yeux-dla-tete-dresden-GQX31O"
+    },
+    {
+     "name": "Eventim",
+     "url": "http://www.eventim.de"
+    }
+   ]
   },
   "date": "2027-02-20",
   "title": "LES YEUX D’LA TÊTE (F)"
@@ -276,6 +532,7 @@
  "Beatpol:madsen-d": {
   "d": {
    "doors": "19:00",
+   "f": "2026-11-30",
    "start": "20:00"
   },
   "date": "2027-05-08",
@@ -285,7 +542,18 @@
  "Beatpol:make-a-move-d-3": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/make-move-dresden-MJXHS5"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/make-a-move-beatpol-21999136/"
+    }
+   ]
   },
   "date": "2027-05-01",
   "title": "MAKE A MOVE (D)"
@@ -293,7 +561,18 @@
  "Beatpol:michelle-david-the-true-tones-usa-nl": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/michelle-david-true-dresden-8O8KX9"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/michelle-david-the-true-tones-beatpol-21646707/"
+    }
+   ]
   },
   "date": "2027-04-09",
   "title": "MICHELLE DAVID & THE TRUE-TONES (USA/NL)"
@@ -301,7 +580,14 @@
  "Beatpol:mono-jap": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/mono-snowdrop-european-tour-2027-beatpol-21523090/"
+    }
+   ]
   },
   "date": "2027-01-31",
   "title": "MONO (JAP)"
@@ -331,7 +617,14 @@
  "Beatpol:motorpsycho-no": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/motorpsycho-taking-troendelag-to-the-people-tour-2027-beatpol-22275362/"
+    }
+   ]
   },
   "date": "2027-04-25",
   "title": "MOTORPSYCHO (NO)"
@@ -339,7 +632,17 @@
  "Beatpol:mutabor-d-4": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "punk"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/artist/mutabor/mutabor-4028321/"
+    }
+   ]
   },
   "date": "2027-01-15",
   "title": "MUTABOR (D)"
@@ -347,7 +650,22 @@
  "Beatpol:naft-b-2": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/"
+    },
+    {
+     "name": "Eventim",
+     "url": "http://www.eventim.de/"
+    },
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/naft-dresden-ESUWODM"
+    }
+   ]
   },
   "date": "2027-02-12",
   "title": "NAFT (B)"
@@ -355,7 +673,14 @@
  "Beatpol:nouvelle-vague-f": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/nouvelle-vague-a-date-with-depeche-mode-beatpol-22293328/"
+    }
+   ]
   },
   "date": "2027-04-10",
   "title": "NOUVELLE VAGUE (F)"
@@ -363,7 +688,18 @@
  "Beatpol:oskar-haag-a": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/oskar-haag-dresden-LUVUZ1"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/oskar-haag-ostpol-21408234/?affiliate=ET4"
+    }
+   ]
   },
   "date": "2026-11-30",
   "title": "OSKAR HAAG (A)"
@@ -371,7 +707,14 @@
  "Beatpol:paulwetz-d": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/paulwetz-tour-2027-beatpol-21071296/"
+    }
+   ]
   },
   "date": "2027-02-24",
   "title": "PAULWETZ (D)"
@@ -379,7 +722,18 @@
  "Beatpol:pokey-lafarge-his-band": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/pokey-lafarge-rent-money-tour-2027-beatpol-21864848/"
+    },
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/pokey-lafarge-his-band-dresden-LCEK2G"
+    }
+   ]
   },
   "date": "2027-03-21",
   "title": "POKEY LAFARGE & HIS BAND"
@@ -387,7 +741,20 @@
  "Beatpol:prong-usa": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "hardcore",
+    "metal",
+    "punk",
+    "thrash"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/prong-uprising-euro-tour-202627-beatpol-22432696/"
+    }
+   ]
   },
   "date": "2027-06-17",
   "seen": "2026-11-27",
@@ -396,7 +763,18 @@
  "Beatpol:quivers-aus-2": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/quivers-dresden-EMM1EQ0"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/quivers-ostpol-22361256/"
+    }
+   ]
   },
   "date": "2027-05-04",
   "seen": "2026-11-05",
@@ -405,7 +783,18 @@
  "Beatpol:rantanplan-d-2": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/rantanplan-live-2027-beatpol-22397959/"
+    },
+    {
+     "name": "Reservix",
+     "url": "https://www.reservix.de/tickets-rantanplan-auf-apokalyptischer-reise-in-dresden-beatpol-am-30-4-2027/e2638050"
+    }
+   ]
   },
   "date": "2027-04-30",
   "seen": "2026-11-12",
@@ -414,7 +803,18 @@
  "Beatpol:ryan-sheridan-ie": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/ryan-sheridan-beatpol-22151106/"
+    },
+    {
+     "name": "Reservix",
+     "url": "https://www.reservix.de/p/reservix/event/2616831"
+    }
+   ]
   },
   "date": "2027-02-21",
   "title": "RYAN SHERIDAN (IE)"
@@ -422,6 +822,7 @@
  "Beatpol:sarah-lesch-d-2": {
   "d": {
    "doors": "19:00",
+   "f": "2026-11-30",
    "start": "20:00"
   },
   "date": "2026-12-10",
@@ -430,7 +831,14 @@
  "Beatpol:senta-d": {
   "d": {
    "doors": "15:00",
-   "start": "16:00"
+   "f": "2026-11-30",
+   "start": "16:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/senta-ich-bin-stark-tour-konzerte-fuer-kinder-und-familien-beatpol-21813082/"
+    }
+   ]
   },
   "date": "2027-02-28",
   "title": "SENTA (D)"
@@ -446,7 +854,17 @@
  "Beatpol:shout-out-louds-s": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "punk"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/shout-out-louds-beatpol-22364729/"
+    }
+   ]
   },
   "date": "2027-04-23",
   "seen": "2026-11-06",
@@ -455,7 +873,18 @@
  "Beatpol:skuppin-d": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/skuppin-musee-tour-2027-dresden-E1A3GMH"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/skuppin-musee-sentimental-tour-2027-ostpol-22326132/"
+    }
+   ]
   },
   "date": "2027-11-16",
   "title": "SKUPPIN (D)"
@@ -463,7 +892,17 @@
  "Beatpol:soen-s": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "metal"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/soen-reliance-europe-2027-beatpol-22187592/"
+    }
+   ]
   },
   "date": "2027-04-01",
   "title": "SOEN (S)"
@@ -485,7 +924,18 @@
  "Beatpol:the-doors-alive-uk-nl": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/the-doors-alive-dresden-EVAXO1A"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/the-doors-alive-beatpol-22388528/"
+    }
+   ]
   },
   "date": "2027-12-03",
   "seen": "2026-11-10",
@@ -494,7 +944,21 @@
  "Beatpol:the-molotovs-uk": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "punk"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/the-molotovs-beatpol-22346708/"
+    },
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/the-molotovs-dresden-E865RTK"
+    }
+   ]
   },
   "date": "2027-02-18",
   "title": "THE MOLOTOVS (UK)"
@@ -524,6 +988,7 @@
  "Beatpol:the-rasmus-fin": {
   "d": {
    "doors": "19:00",
+   "f": "2026-11-30",
    "start": "20:00"
   },
   "date": "2027-02-19",
@@ -532,7 +997,14 @@
  "Beatpol:the-slow-show-uk-2": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/the-slow-show-tour-2027-beatpol-22388472/"
+    }
+   ]
   },
   "date": "2027-04-03",
   "seen": "2026-11-13",
@@ -541,7 +1013,18 @@
  "Beatpol:the-walking-who-aus": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/the-walking-who-dresden-3VC4UO"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/artist/the-walking-who/"
+    }
+   ]
   },
   "date": "2027-04-30",
   "title": "THE WALKING WHO (AUS)"
@@ -549,7 +1032,18 @@
  "Beatpol:to-athena-ch-2": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/to-athena-dresden-F5MJJY"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/to-athena-have-i-lost-my-magic-tour-beatpol-21556485/"
+    }
+   ]
   },
   "date": "2027-03-04",
   "title": "TO ATHENA (CH)"
@@ -557,7 +1051,18 @@
  "Beatpol:voodoo-beach-d": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/voodoo-beach-dresden-E5BPEVX"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/voodoo-beach-ostpol-22277899/"
+    }
+   ]
   },
   "date": "2027-03-31",
   "title": "VOODOO BEACH (D)"
@@ -565,7 +1070,21 @@
  "Beatpol:wednesday-13-usa-the-birthday-massacre-can": {
   "d": {
    "doors": "18:00",
-   "start": "19:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "punk"
+   ],
+   "start": "19:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/wednesday-13-the-birthday-massacre-beatpol-21752702/"
+    },
+    {
+     "name": "Reservix",
+     "url": "https://www.reservix.de/tickets-wednesday-13-cursed-blessings-tour-in-dresden-beatpol-am-4-12-2026/e2574371"
+    }
+   ]
   },
   "date": "2026-12-04",
   "title": "WEDNESDAY 13 (USA) + THE BIRTHDAY MASSACRE (CAN)"
@@ -573,7 +1092,21 @@
  "Beatpol:yeahrs-d": {
   "d": {
    "doors": "19:00",
-   "start": "20:00"
+   "f": "2026-11-30",
+   "genre_words": [
+    "punk"
+   ],
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/yeahrs-dresden-EKXNHJ2"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/yeahrs-ostpol-22388578/"
+    }
+   ]
   },
   "date": "2027-02-02",
   "seen": "2026-11-12",
@@ -2628,12 +3161,22 @@
   "date": "2027-02-24",
   "title": "Hinnerk Köhn"
  },
+ "Scheune:Scheune-Veranstaltungen-5494": {
+  "date": "2027-02-23",
+  "seen": "2026-11-30",
+  "title": "Betreutes Singen"
+ },
  "Scheune:Scheune-Veranstaltungen-5496": {
   "date": "2026-11-03",
   "title": "Betreutes Singen"
  },
  "Scheune:Scheune-Veranstaltungen-5498": {
   "date": "2027-01-26",
+  "seen": "2026-11-30",
+  "title": "Betreutes Singen"
+ },
+ "Scheune:Scheune-Veranstaltungen-5499": {
+  "date": "2027-03-23",
   "seen": "2026-11-30",
   "title": "Betreutes Singen"
  },

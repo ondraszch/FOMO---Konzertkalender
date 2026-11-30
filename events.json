@@ -15,7 +15,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/oskar-haag-dresden-LUVUZ1"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/oskar-haag-ostpol-21408234/?affiliate=ET4"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -29,27 +38,6 @@
    "title": "Kickermontag",
    "detail": "",
    "url": "https://www.groovestation.de/event/2026-11-30-kickermontag",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Scheune",
-   "id": "Scheune-Veranstaltungen-5444",
-   "date": "2026-11-30",
-   "title": "Betreutes Singen on Ice",
-   "detail": "",
-   "url": "https://scheune.org/show/5444/betreutes-singen-on-ice.html",
    "lineup": [],
    "time": "",
    "doors": "",
@@ -141,7 +129,12 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/enno-bunger-beatpol-21438285/?affiliate=ET4"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -225,10 +218,21 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/wednesday-13-the-birthday-massacre-beatpol-21752702/"
+    },
+    {
+     "name": "Reservix",
+     "url": "https://www.reservix.de/tickets-wednesday-13-cursed-blessings-tour-in-dresden-beatpol-am-4-12-2026/e2574371"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -339,8 +343,10 @@
    "ak": "",
    "tickets": [],
    "soldout": true,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -722,10 +728,22 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/greenleaf-dresden-VDRH0K"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/greenleaf-bait-tackle-tour-2026-beatpol-21876134/"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "sludge",
+    "stoner"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -801,10 +819,17 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "http://www.eventim.de/event/kadavar-beatpol-21914020/"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "doom"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -1109,8 +1134,10 @@
    "ak": "",
    "tickets": [],
    "soldout": true,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -1191,7 +1218,12 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/erdmoebel-weihnachtstour-2025-beatpol-20281544/?affiliate=GMD&utm_source=google&utm_medium=cpc&utm_campaign=ar_Clubkonzerte&utm_agid=181321932719&utm_term=erdm%C3%B6bel%20dresden&creative=762378211605&device=c&placement=&gad_source=1&gad_campaignid=854342580&gbraid=0AAAAAD8gI54XuM3BJqhlOd3AO8CDL8fei&gclid=CjwKCAiA55rJBhByEiwAFkY1QIhTdPe9oejArUTO-OYp2jeATchjbjHV21hgG_m9lXIHqAxQTdg-mBoC01kQAvD_BwE"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -2079,10 +2111,17 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/artist/mutabor/mutabor-4028321/"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -2614,7 +2653,12 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/mono-snowdrop-european-tour-2027-beatpol-21523090/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -2656,10 +2700,21 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/yeahrs-dresden-EKXNHJ2"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/yeahrs-ostpol-22388578/"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -2866,7 +2921,20 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/"
+    },
+    {
+     "name": "Eventim",
+     "url": "http://www.eventim.de/"
+    },
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/naft-dresden-ESUWODM"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -2992,10 +3060,21 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/the-molotovs-beatpol-22346708/"
+    },
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/the-molotovs-dresden-E865RTK"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -3133,10 +3212,21 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "http://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/les-yeux-dla-tete-dresden-GQX31O"
+    },
+    {
+     "name": "Eventim",
+     "url": "http://www.eventim.de"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -3175,7 +3265,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/ryan-sheridan-beatpol-22151106/"
+    },
+    {
+     "name": "Reservix",
+     "url": "https://www.reservix.de/p/reservix/event/2616831"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -3217,12 +3316,42 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/honig-meursault-dresden-5IZPJM"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/honig-meursault-ostpol-22021051/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Scheune",
+   "id": "Scheune-Veranstaltungen-5494",
+   "date": "2027-02-23",
+   "title": "Betreutes Singen",
+   "detail": "",
+   "url": "https://scheune.org/show/5494/betreutes-singen.html",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Scheune",
@@ -3259,7 +3388,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/glasperlenspiel-club-tour-2027-beatpol-22026312/"
+    },
+    {
+     "name": "Reservix",
+     "url": "https://glasperlenspiel.reservix.de/p/reservix/event/2601093"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -3371,7 +3509,12 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/senta-ich-bin-stark-tour-konzerte-fuer-kinder-und-familien-beatpol-21813082/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -3392,10 +3535,21 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/colour-haze-dresden-QWADJC"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/colour-haze-tour-2027-beatpol-22028846/"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "stoner"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -3434,7 +3588,12 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/endless-wellness-eine-tour-kommt-selten-allein-nochmal-de-tour-beatpol-22234086/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -3455,7 +3614,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/to-athena-dresden-F5MJJY"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/to-athena-have-i-lost-my-magic-tour-beatpol-21556485/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -3544,7 +3712,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/die-seilschaft-d-dresden-QGTXLU"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/die-seilschaft-beatpol-21695006/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -3627,10 +3804,21 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/front-line-assembly-dva-dresden-EVUZG30"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/front-line-assembly-clock-dva-beatpol-22370896/"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -4010,7 +4198,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/pokey-lafarge-rent-money-tour-2027-beatpol-21864848/"
+    },
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/pokey-lafarge-his-band-dresden-LCEK2G"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4031,10 +4228,17 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/fat-dog-cancel-me-im-tired-european-tour-2027-beatpol-22217404/"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -4106,12 +4310,40 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/anna-erhard-1000-sheep-tour-2027-ostpol-22188434/"
+    }
+   ],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Scheune",
+   "id": "Scheune-Veranstaltungen-5499",
+   "date": "2027-03-23",
+   "title": "Betreutes Singen",
+   "detail": "",
+   "url": "https://scheune.org/show/5499/betreutes-singen.html",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
    "tickets": [],
    "soldout": false,
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": false
+   "new": true
   },
   {
    "club": "GrooveStation",
@@ -4148,7 +4380,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/de-staat-dresden-E2A6M5A"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/de-staat-tour-2027-beatpol-22277782/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4211,10 +4452,25 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/acht-eimer-huhnerherzen-dresden-EKGSO5I"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/acht-eimer-huehnerherzen-hearts-on-fire-2027-beatpol-21938727/"
+    },
+    {
+     "name": "Reservix",
+     "url": "https://www.reservix.de/tickets-acht-eimer-huehnerherzen-hearts-on-fire-2027-konzerttournee-in-dresden-beatpol-am-31-3-2027/e2589923"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -4232,7 +4488,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/voodoo-beach-dresden-E5BPEVX"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/voodoo-beach-ostpol-22277899/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4253,10 +4518,17 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/soen-reliance-europe-2027-beatpol-22187592/"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "metal"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -4295,7 +4567,12 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/the-slow-show-tour-2027-beatpol-22388472/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4404,7 +4681,12 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/josh-vertikal-tour-2027-beatpol-21618564/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4446,7 +4728,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/michelle-david-true-dresden-8O8KX9"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/michelle-david-the-true-tones-beatpol-21646707/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4521,7 +4812,12 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/nouvelle-vague-a-date-with-depeche-mode-beatpol-22293328/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4605,7 +4901,12 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/blackout-problems-heal-tour-2027-beatpol-22283133/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4716,7 +5017,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/black-sabbitch-dresden-N2T40R"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/black-sabbitch-beatpol-21484483/?affiliate=ET4"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4789,10 +5099,17 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/shout-out-louds-beatpol-22364729/"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -4897,7 +5214,12 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/motorpsycho-taking-troendelag-to-the-people-tour-2027-beatpol-22275362/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4918,10 +5240,17 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/gisbert-zu-knyphausen-beatpol-22453108/"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": true
   },
@@ -4970,7 +5299,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/rantanplan-live-2027-beatpol-22397959/"
+    },
+    {
+     "name": "Reservix",
+     "url": "https://www.reservix.de/tickets-rantanplan-auf-apokalyptischer-reise-in-dresden-beatpol-am-30-4-2027/e2638050"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -4991,7 +5329,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/the-walking-who-dresden-3VC4UO"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/artist/the-walking-who/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -5077,7 +5424,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/make-move-dresden-MJXHS5"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/make-a-move-beatpol-21999136/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -5098,7 +5454,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/quivers-dresden-EMM1EQ0"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/quivers-ostpol-22361256/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -5260,7 +5625,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/birdpen-think-nice-tour-dresden-EPSCZU3"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/birdpen-think-of-nice-things-tour-2027-beatpol-22399308/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -5281,10 +5655,21 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/fortuna-ehrenfeld-dresden-E5SKOUC"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/fortuna-ehrenfeld-jubilaeumstour-10-jahre-fortuna-beatpol-22081696/"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -5386,10 +5771,20 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/prong-uprising-euro-tour-202627-beatpol-22432696/"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "metal",
+    "hardcore",
+    "punk",
+    "thrash"
+   ],
    "cancelled": false,
    "new": true
   },
@@ -5715,7 +6110,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/dtroit-beatpol-22031456/"
+    },
+    {
+     "name": "Reservix",
+     "url": "https://www.reservix.de/p/reservix/event/2604218"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -5778,7 +6182,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/skuppin-musee-tour-2027-dresden-E1A3GMH"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/skuppin-musee-sentimental-tour-2027-ostpol-22326132/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -5820,7 +6233,12 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/paulwetz-tour-2027-beatpol-21071296/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -5841,7 +6259,16 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/the-doors-alive-dresden-EVAXO1A"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/the-doors-alive-beatpol-22388528/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -5862,7 +6289,12 @@
    "vvk": "",
    "vvk_note": "",
    "ak": "",
-   "tickets": [],
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/kafvka-widerstand-tour-20272028-beatpol-22464556/"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
