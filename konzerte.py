@@ -270,7 +270,7 @@ def enrich_beatpol(events, known, today, genres):
         details[key] = merge_beatpol(e.get("extra"), data)
     print(f"Beatpol-Detailseiten: {fetched} abgerufen, {failed} fehlgeschlagen")
     return details
-    
+
 
 SOURCES = [
     ("Chemiefabrik", lambda: parse_chemiefabrik(get("https://www.chemiefabrik.info/"))),
@@ -350,16 +350,19 @@ def main(today=None):
         events.extend(got)
 
     details = enrich_chemiefabrik(events, known, today)
+    details.update(enrich_beatpol(events, known, today, genres))
 
     new_hits, initial, out = [], {}, []
     for e in events:
         key = f"{e['club']}:{e['id']}"
-        hits = find_hits(e["text"], genres, bands)
+        entry = known.get(key)
+        extra = details.get(key) or e.get("extra") or (entry or {}).get("d") or {}
+        lineup_names = " ".join(x["name"] for x in extra.get("lineup", []))
+        genre_words = " ".join(extra.get("genre_words", []))
+        hits = find_hits(f"{e['text']} {lineup_names} {genre_words}", genres, bands)
         low = e["text"].lower()
         cancelled = any(w in low for w in CANCEL_WORDS)
         is_hit = bool(hits) and not cancelled
-        entry = known.get(key)
-        extra = details.get(key) or e.get("extra") or (entry or {}).get("d") or {}
         if entry is None:
             entry = {"title": e["title"], "date": e["date"]}
             known[key] = entry
@@ -383,7 +386,7 @@ def main(today=None):
             "title": e["title"],
             "detail": e.get("detail", "")[:160],
             "url": e.get("url", ""),
-            "lineup": e.get("lineup", []),
+            "lineup": e.get("lineup") or extra.get("lineup", []),
             "time": e.get("time", ""),
             "doors": extra.get("doors", ""),
             "start": extra.get("start", ""),
