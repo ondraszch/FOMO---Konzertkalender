@@ -11,7 +11,7 @@ from urllib.parse import urljoin
 
 import requests
 from bs4 import BeautifulSoup
-from clubs_extra import parse_beatpol, parse_puschkin
+from clubs_extra import parse_beatpol, parse_beatpol_detail, parse_puschkin
 
 ROOT = Path(__file__).resolve().parent
 STATE_FILE = ROOT / "known_events.json"
@@ -220,6 +220,57 @@ def enrich_chemiefabrik(events, known, today):
     print(f"Chemiefabrik-Detailseiten: {fetched} abgerufen, {failed} fehlgeschlagen")
     return details
 
+
+def merge_beatpol(listing, detail):
+    """Führt Angaben der Programmseite und der Detailseite zusammen (Ticketlinks ohne Doppelte)."""
+    listing = listing or {}
+    data = dict(listing)
+    data.update({k: v for k, v in detail.items() if k != "tickets"})
+    tickets, urls = [], set()
+    for t in listing.get("tickets", []) + detail.get("tickets", []):
+        if t["url"] not in urls:
+            urls.add(t["url"])
+            tickets.append(t)
+    if tickets:
+        data["tickets"] = tickets
+    return data
+
+
+def enrich_beatpol(events, known, today, genres):
+    """Holt Beatpol-Detailseiten (mit Pause), führt sie mit der Programmseite zusammen und merkt sich das Ergebnis."""
+    details, fetched, failed = {}, 0, 0
+    for e in events:
+        if e["club"] != "Beatpol":
+            continue
+        if any(w in e["text"].lower() for w in CANCEL_WORDS):
+            continue
+        key = f"{e['club']}:{e['id']}"
+        cached = (known.get(key) or {}).get("d")
+        if cached and "f" in cached:
+            age = (today - dt.date.fromisoformat(cached["f"])).days
+            if age < DETAIL_MAX_AGE_DAYS:
+                details[key] = merge_beatpol(e.get("extra"), cached)
+                continue
+        if fetched >= DETAIL_MAX_FETCHES:
+            if cached and "f" in cached:
+                details[key] = merge_beatpol(e.get("extra"), cached)
+            continue
+        if fetched:
+            time.sleep(DETAIL_PAUSE)
+        fetched += 1
+        try:
+            data = parse_beatpol_detail(get(e["url"]), genres)
+        except Exception as exc:  # noqa: BLE001
+            failed += 1
+            print(f"Beatpol-Detailseite {e['id']}: {type(exc).__name__}")
+            if cached and "f" in cached:
+                details[key] = merge_beatpol(e.get("extra"), cached)
+            continue
+        data["f"] = today.isoformat()
+        details[key] = merge_beatpol(e.get("extra"), data)
+    print(f"Beatpol-Detailseiten: {fetched} abgerufen, {failed} fehlgeschlagen")
+    return details
+    
 
 SOURCES = [
     ("Chemiefabrik", lambda: parse_chemiefabrik(get("https://www.chemiefabrik.info/"))),
