@@ -1,55 +1,6 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "events": [
-  {
-   "club": "Beatpol",
-   "id": "anda-morts-a",
-   "date": "2026-11-29",
-   "title": "ANDA MORTS A",
-   "detail": "",
-   "url": "https://beatpol.de/anda-morts-a/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Chemiefabrik",
-   "id": "15074",
-   "date": "2026-11-29",
-   "title": "PROTEX",
-   "detail": "",
-   "url": "https://www.chemiefabrik.info/gigs/15074/",
-   "lineup": [
-    {
-     "name": "PROTEX",
-     "info": "77`s Punk / IRL, Belfast"
-    }
-   ],
-   "time": "18:00",
-   "doors": "18:00",
-   "start": "19:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "16,00 €",
-   "tickets": [],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "punk"
-   ],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Beatpol",
    "id": "oskar-haag-a",
@@ -1146,7 +1097,7 @@
    "club": "Beatpol",
    "id": "dubioza-kolektiv-bih",
    "date": "2026-12-18",
-   "title": "DUBIOZA KOLEKTIV BIH",
+   "title": "DUBIOZA KOLEKTIV BIH ! Ausverkauft !",
    "detail": "",
    "url": "https://beatpol.de/dubioza-kolektiv-bih/",
    "lineup": [],
@@ -1157,7 +1108,7 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
-   "soldout": false,
+   "soldout": true,
    "hit": false,
    "hits": [],
    "cancelled": false,
@@ -1251,8 +1202,8 @@
    "club": "Chemiefabrik",
    "id": "10354",
    "date": "2026-12-19",
-   "title": "SKINSECTS + SQUELETTE + CNB",
-   "detail": "SKINSECTS, Squelette, Carry No Banners",
+   "title": "LUMPENPACK #4: SKINSECTS, STREET HAMMER, CARRY NO BANNERS,RASIERAPPARAT",
+   "detail": "SKINSECTS, STREET HAMMER, CARRY NO BANNERS, RASIERAPPARAT",
    "url": "https://www.chemiefabrik.info/gigs/10354/",
    "lineup": [
     {
@@ -1260,15 +1211,19 @@
      "info": "Punk,Oi! / Dresden"
     },
     {
-     "name": "Squelette",
-     "info": "Oi-Punk / Paris"
+     "name": "STREET HAMMER",
+     "info": "HC / Dresden"
     },
     {
-     "name": "Carry No Banners",
+     "name": "CARRY NO BANNERS",
      "info": "Oi-Punk / Dresden"
+    },
+    {
+     "name": "RASIERAPPARAT",
+     "info": "Rotz Oi! / Dresden"
     }
    ],
-   "time": "20:00",
+   "time": "19:00",
    "doors": "20:00",
    "start": "21:00",
    "vvk": "20,00 €",
@@ -2453,6 +2408,27 @@
    "new": false
   },
   {
+   "club": "Scheune",
+   "id": "Scheune-Veranstaltungen-5498",
+   "date": "2027-01-26",
+   "title": "Betreutes Singen",
+   "detail": "",
+   "url": "https://scheune.org/show/5498/betreutes-singen.html",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "GrooveStation",
    "id": "10364-2027-01-27-poetry-slam@groovestation.de",
    "date": "2027-01-27",
@@ -2744,6 +2720,27 @@
    ],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Scheune",
+   "id": "Scheune-Veranstaltungen-5421",
+   "date": "2027-02-04",
+   "title": "Livelyrix Poetry Slam",
+   "detail": "",
+   "url": "https://scheune.org/show/5421/livelyrix-poetry-slam.html",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Chemiefabrik",
@@ -3511,6 +3508,27 @@
    ],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Scheune",
+   "id": "Scheune-Veranstaltungen-5422",
+   "date": "2027-03-04",
+   "title": "Livelyrix Poetry Slam",
+   "detail": "",
+   "url": "https://scheune.org/show/5422/livelyrix-poetry-slam.html",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Beatpol",
@@ -5144,7 +5162,7 @@
    "club": "Beatpol",
    "id": "madsen-d",
    "date": "2027-05-08",
-   "title": "MADSEN D",
+   "title": "MADSEN D ! Ausverkauft !",
    "detail": "",
    "url": "https://beatpol.de/madsen-d/",
    "lineup": [],
@@ -5155,7 +5173,7 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
-   "soldout": false,
+   "soldout": true,
    "hit": false,
    "hits": [],
    "cancelled": false,
