@@ -1,120 +1,6 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "events": [
-  {
-   "club": "Beatpol",
-   "id": "oskar-haag-a",
-   "date": "2026-11-30",
-   "title": "OSKAR HAAG A",
-   "detail": "",
-   "url": "https://beatpol.de/oskar-haag-a/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Loveyourartist",
-     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/oskar-haag-dresden-LUVUZ1"
-    },
-    {
-     "name": "Eventim",
-     "url": "https://www.eventim.de/event/oskar-haag-ostpol-21408234/?affiliate=ET4"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10288-2026-11-30-kickermontag@groovestation.de",
-   "date": "2026-11-30",
-   "title": "Kickermontag",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-11-30-kickermontag",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10315-2026-12-01-groovequiz@groovestation.de",
-   "date": "2026-12-01",
-   "title": "GrooveQuiz",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-01-groovequiz",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Scheune",
-   "id": "Scheune-Veranstaltungen-5663",
-   "date": "2026-12-01",
-   "title": "Chess Fanatics",
-   "detail": "",
-   "url": "https://scheune.org/show/5663/chess-fanatics.html",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Scheune",
-   "id": "Scheune-Veranstaltungen-5725",
-   "date": "2026-12-01",
-   "title": "Food & Folks",
-   "detail": "",
-   "url": "https://scheune.org/show/5725/food-folks.html",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4313",
@@ -2328,7 +2214,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -2396,7 +2282,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Scheune",
@@ -3594,6 +3480,27 @@
    "title": "GrooveQuiz",
    "detail": "",
    "url": "https://www.groovestation.de/event/2027-02-02-groovequiz",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Scheune",
+   "id": "Scheune-Veranstaltungen-5686",
+   "date": "2027-02-02",
+   "title": "Food & Folks",
+   "detail": "",
+   "url": "https://scheune.org/show/5686/food-folks.html",
    "lineup": [],
    "time": "",
    "doors": "",
@@ -5353,7 +5260,7 @@
     "metal"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -6291,6 +6198,27 @@
    "new": false
   },
   {
+   "club": "Scheune",
+   "id": "Scheune-Veranstaltungen-5746",
+   "date": "2027-04-07",
+   "title": "Fast Boy",
+   "detail": "",
+   "url": "https://scheune.org/show/5746/fast-boy.html",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Alter Schlachthof",
    "id": "4554",
    "date": "2027-04-08",
@@ -6677,6 +6605,36 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Beatpol",
+   "id": "andre-herzberg-band-d",
+   "date": "2027-04-17",
+   "title": "ANDRÉ HERZBERG & BAND D",
+   "detail": "",
+   "url": "https://beatpol.de/andre-herzberg-band-d/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/events/andre-herzberg-band-ich-dresden-E9E4R37?via=profile:beatpol-dresden-ev-TYWO2Z"
+    },
+    {
+     "name": "Eventim",
+     "url": "http://www.eventim.de"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Chemiefabrik",
@@ -8333,6 +8291,36 @@
    "new": false
   },
   {
+   "club": "Beatpol",
+   "id": "thorbjorn-risager-the-black-tornado-dk",
+   "date": "2027-10-02",
+   "title": "THORBJØRN RISAGER & THE BLACK TORNADO DK",
+   "detail": "",
+   "url": "https://beatpol.de/thorbjorn-risager-the-black-tornado-dk/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/events/thorbjorn-risager-black-dresden-EPY4WRS?via=profile:beatpol-dresden-ev-TYWO2Z"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/thorbjoern-risager-the-black-tornado-live-and-furious-2027-tour-beatpol-22476317/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Alter Schlachthof",
    "id": "4607",
    "date": "2027-10-05",
@@ -8888,6 +8876,32 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4657",
+   "date": "2027-11-19",
+   "title": "FAUN",
+   "detail": "Balladenreise 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/faun-balladenreise-2027-alter-schlachthof-dresden-22469753/?affiliate=GMD"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",

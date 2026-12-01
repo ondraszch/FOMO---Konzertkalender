@@ -1633,6 +1633,21 @@
   "date": "2027-10-09",
   "title": "Project Pitchfork"
  },
+ "Alter Schlachthof:4657": {
+  "d": {
+   "doors": "19:00",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/faun-balladenreise-2027-alter-schlachthof-dresden-22469753/?affiliate=GMD"
+    }
+   ]
+  },
+  "date": "2027-11-19",
+  "seen": "2026-12-01",
+  "title": "FAUN"
+ },
  "Beatpol:5702-2": {
   "d": {
    "doors": "20:00",
@@ -1678,6 +1693,26 @@
   },
   "date": "2026-11-29",
   "title": "ANDA MORTS (A)"
+ },
+ "Beatpol:andre-herzberg-band-d": {
+  "d": {
+   "doors": "19:00",
+   "f": "2026-12-01",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/events/andre-herzberg-band-ich-dresden-E9E4R37?via=profile:beatpol-dresden-ev-TYWO2Z"
+    },
+    {
+     "name": "Eventim",
+     "url": "http://www.eventim.de"
+    }
+   ]
+  },
+  "date": "2027-04-17",
+  "seen": "2026-12-01",
+  "title": "ANDRÉ HERZBERG & BAND D"
  },
  "Beatpol:anna-erhard-d": {
   "d": {
@@ -2663,6 +2698,26 @@
   "date": "2027-04-30",
   "title": "THE WALKING WHO (AUS)"
  },
+ "Beatpol:thorbjorn-risager-the-black-tornado-dk": {
+  "d": {
+   "doors": "19:00",
+   "f": "2026-12-01",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/events/thorbjorn-risager-black-dresden-EPY4WRS?via=profile:beatpol-dresden-ev-TYWO2Z"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/thorbjoern-risager-the-black-tornado-live-and-furious-2027-tour-beatpol-22476317/"
+    }
+   ]
+  },
+  "date": "2027-10-02",
+  "seen": "2026-12-01",
+  "title": "THORBJØRN RISAGER & THE BLACK TORNADO DK"
+ },
  "Beatpol:to-athena-ch-2": {
   "d": {
    "doors": "19:00",
@@ -3209,7 +3264,7 @@
   "d": {
    "ak": "15,00 €",
    "doors": "19:00",
-   "f": "2026-11-24",
+   "f": "2026-12-01",
    "start": "20:00"
   },
   "date": "2026-12-20",
@@ -3315,7 +3370,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:30",
-   "f": "2026-11-24",
+   "f": "2026-12-01",
    "start": "20:30",
    "tickets": [
     {
@@ -3843,7 +3898,7 @@
  "Chemiefabrik:15226": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-24",
+   "f": "2026-12-01",
    "start": "20:00",
    "tickets": [
     {
@@ -4999,6 +5054,11 @@
   "date": "2026-10-20",
   "title": "Food & Folks"
  },
+ "Scheune:Scheune-Veranstaltungen-5686": {
+  "date": "2027-02-02",
+  "seen": "2026-12-01",
+  "title": "Food & Folks"
+ },
  "Scheune:Scheune-Veranstaltungen-5689": {
   "date": "2027-04-09",
   "title": "Jan-Philipp Zymny"
@@ -5050,6 +5110,11 @@
  "Scheune:Scheune-Veranstaltungen-5735": {
   "date": "2026-11-07",
   "title": "How to Podcast? Part 2: Mit einfachen Mitteln zum eigenen Podcast"
+ },
+ "Scheune:Scheune-Veranstaltungen-5746": {
+  "date": "2027-04-07",
+  "seen": "2026-12-01",
+  "title": "Fast Boy"
  },
  "Scheune:Scheune-Veranstaltungen-5747": {
   "date": "2026-11-07",
