@@ -2804,7 +2804,7 @@
  "Chemiefabrik:10063": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:00",
    "tickets": [
     {
@@ -2822,7 +2822,7 @@
   "d": {
    "ak": "30,00 €",
    "doors": "19:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:00",
    "tickets": [
     {
@@ -3087,13 +3087,17 @@
  "Chemiefabrik:10354": {
   "d": {
    "ak": "25,00 €",
-   "doors": "20:00",
-   "f": "2026-11-25",
-   "start": "21:00",
+   "doors": "19:00",
+   "f": "2026-12-03",
+   "start": "20:00",
    "tickets": [
     {
      "name": "TixforGigs",
      "url": "https://www.tixforgigs.com/de-DE/Event/73954"
+    },
+    {
+     "name": "SaxTicket",
+     "url": "https://www.saxticket.de/alle-tickets/6104-lumpenpack-in-der-nachbarschaft.html"
     }
    ],
    "vvk": "20,00 €",
@@ -3128,7 +3132,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "20:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "21:00",
    "tickets": [
     {
@@ -3150,7 +3154,7 @@
   "d": {
    "ak": "45,00 €",
    "doors": "17:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "18:00",
    "tickets": [
     {
@@ -3168,7 +3172,7 @@
   "d": {
    "ak": "35,00 €",
    "doors": "17:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "18:00",
    "tickets": [
     {
@@ -3190,7 +3194,7 @@
   "d": {
    "ak": "22,00 €",
    "doors": "20:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "21:00",
    "tickets": [
     {
@@ -3211,7 +3215,7 @@
  "Chemiefabrik:10454": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:00"
   },
   "date": "2027-05-05",
@@ -3221,7 +3225,7 @@
  "Chemiefabrik:10458": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:00",
    "tickets": [
     {
@@ -3242,7 +3246,7 @@
  "Chemiefabrik:10459": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:00",
    "tickets": [
     {
@@ -3300,7 +3304,7 @@
  "Chemiefabrik:10483": {
   "d": {
    "doors": "19:30",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:30"
   },
   "date": "2026-12-11",
@@ -3309,7 +3313,7 @@
  "Chemiefabrik:10484": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:00"
   },
   "date": "2026-12-18",
@@ -3348,7 +3352,7 @@
   "d": {
    "ak": "20,00 €",
    "doors": "20:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "21:00",
    "tickets": [
     {
@@ -3442,7 +3446,7 @@
  "Chemiefabrik:15040": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:00",
    "tickets": [
     {
@@ -3460,7 +3464,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "20:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "21:00",
    "tickets": [
     {
@@ -3498,7 +3502,7 @@
  "Chemiefabrik:15052": {
   "d": {
    "doors": "20:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "21:00"
   },
   "date": "2027-02-19",
@@ -3514,6 +3518,24 @@
   "date": "2026-11-11",
   "title": "Drawn and Quartered Death Metal / Seattle, USA Noroth Death "
  },
+ "Chemiefabrik:15071": {
+  "d": {
+   "doors": "20:00",
+   "f": "2026-12-03",
+   "start": "21:00",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://www.tixforgigs.com/Event/78655"
+    }
+   ],
+   "vvk": "80,00 €",
+   "vvk_note": "zzgl. Gebühren"
+  },
+  "date": "2027-05-21",
+  "seen": "2026-12-03",
+  "title": "OVER THE EDGE FEST"
+ },
  "Chemiefabrik:15074": {
   "d": {
    "ak": "16,00 €",
@@ -3523,6 +3545,17 @@
   },
   "date": "2026-11-29",
   "title": "Protex: 1978 gegründet - die ersten Pioniere der Belfast Pun"
+ },
+ "Chemiefabrik:15079": {
+  "d": {
+   "ak": "25 €",
+   "doors": "20:00",
+   "f": "2026-12-03",
+   "start": "21:00"
+  },
+  "date": "2027-01-30",
+  "seen": "2026-12-03",
+  "title": "Total Vokal"
  },
  "Chemiefabrik:15084": {
   "d": {
@@ -3587,7 +3620,7 @@
  "Chemiefabrik:15096": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:00",
    "tickets": [
     {
@@ -3618,7 +3651,7 @@
  },
  "Chemiefabrik:15102": {
   "d": {
-   "f": "2026-11-25"
+   "f": "2026-12-03"
   },
   "date": "2027-07-02",
   "title": "Infos folgen … Open Air Die ART Postpunk, New Wave, Experime"
@@ -3626,7 +3659,7 @@
  "Chemiefabrik:15103": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:00",
    "tickets": [
     {
@@ -3644,7 +3677,7 @@
   "d": {
    "ak": "20,00 €",
    "doors": "19:00",
-   "f": "2026-11-26",
+   "f": "2026-12-03",
    "start": "20:00",
    "tickets": [
     {
@@ -3663,7 +3696,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:00",
    "tickets": [
     {
@@ -3734,7 +3767,7 @@
   "d": {
    "ak": "27,00 €",
    "doors": "19:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:00",
    "tickets": [
     {
@@ -3752,7 +3785,7 @@
   "d": {
    "ak": "35,00 €",
    "doors": "18:30",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "19:30",
    "tickets": [
     {
@@ -3783,7 +3816,7 @@
   "d": {
    "ak": "28,00 €",
    "doors": "20:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "21:00",
    "tickets": [
     {
@@ -3804,7 +3837,7 @@
  "Chemiefabrik:15187": {
   "d": {
    "doors": "15:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "16:00",
    "tickets": [
     {
@@ -3843,9 +3876,9 @@
  },
  "Chemiefabrik:15199": {
   "d": {
-   "doors": "18:00",
-   "f": "2026-11-25",
-   "start": "19:00",
+   "doors": "19:00",
+   "f": "2026-12-03",
+   "start": "19:30",
    "tickets": [
     {
      "name": "Rausgegangen",
@@ -3862,7 +3895,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:00",
    "tickets": [
     {
@@ -3880,7 +3913,7 @@
   "d": {
    "ak": "20,00 €",
    "doors": "19:00",
-   "f": "2026-11-26",
+   "f": "2026-12-03",
    "start": "20:00",
    "tickets": [
     {
@@ -3928,7 +3961,7 @@
   "d": {
    "ak": "15,00 €",
    "doors": "19:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:00",
    "tickets": [
     {
@@ -3945,7 +3978,7 @@
  "Chemiefabrik:15248": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "20:00",
    "tickets": [
     {
@@ -3962,7 +3995,7 @@
   "d": {
    "ak": "38,00 €",
    "doors": "20:00",
-   "f": "2026-11-25",
+   "f": "2026-12-03",
    "start": "21:00",
    "tickets": [
     {
@@ -3980,7 +4013,7 @@
  "Chemiefabrik:15264": {
   "d": {
    "doors": "20:00",
-   "f": "2026-11-26",
+   "f": "2026-12-03",
    "start": "21:00",
    "tickets": [
     {
@@ -4009,11 +4042,30 @@
   "seen": "2026-10-31",
   "title": "+ Barraumshow +"
  },
+ "Chemiefabrik:15284": {
+  "d": {
+   "ak": "21,00 €",
+   "doors": "19:00",
+   "f": "2026-12-03",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://www.tixforgigs.com/Event/78695"
+    }
+   ],
+   "vvk": "18,00 €",
+   "vvk_note": "zzgl. Gebühren"
+  },
+  "date": "2027-04-08",
+  "seen": "2026-12-03",
+  "title": "TIME X HEIST + MODERN GUILT + CLEARXCUT"
+ },
  "Chemiefabrik:15287": {
   "d": {
    "ak": "25,00 €",
    "doors": "18:00",
-   "f": "2026-11-26",
+   "f": "2026-12-03",
    "start": "19:00"
   },
   "date": "2026-12-13",
@@ -4022,7 +4074,7 @@
  },
  "Chemiefabrik:15293": {
   "d": {
-   "f": "2026-11-26"
+   "f": "2026-12-03"
   },
   "date": "2027-05-15",
   "seen": "2026-11-05",
@@ -4068,6 +4120,32 @@
   "date": "2027-03-11",
   "seen": "2026-11-23",
   "title": "ELLENDE + SUNKEN + DUIR"
+ },
+ "Chemiefabrik:15305": {
+  "d": {
+   "f": "2026-12-03"
+  },
+  "date": "2027-02-07",
+  "seen": "2026-12-03",
+  "title": "One Step Closer + Turn of Phrase + Never Yours"
+ },
+ "Chemiefabrik:15334": {
+  "d": {
+   "doors": "20:00",
+   "f": "2026-12-03",
+   "start": "21:00",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://www.tixforgigs.com/Event/78655"
+    }
+   ],
+   "vvk": "80,00 €",
+   "vvk_note": "zzgl. Gebühren"
+  },
+  "date": "2027-05-22",
+  "seen": "2026-12-03",
+  "title": "OVER THE EDGE FEST"
  },
  "Chemiefabrik:9603": {
   "d": {
@@ -4659,6 +4737,11 @@
   "seen": "2026-11-24",
   "title": "Das GrooveQuiz STAR WARS Spezial"
  },
+ "GrooveStation:10380-2027-05-29-tusker@groovestation.de": {
+  "date": "2027-05-29",
+  "seen": "2026-12-03",
+  "title": "Tusker"
+ },
  "GrooveStation:10537-2027-11-27-amewu@groovestation.de": {
   "date": "2027-11-27",
   "seen": "2026-11-28",
@@ -5086,6 +5169,11 @@
  "Scheune:Scheune-Veranstaltungen-5708": {
   "date": "2026-11-07",
   "title": "PISSY - der Missy Magazine Podcast"
+ },
+ "Scheune:Scheune-Veranstaltungen-5719": {
+  "date": "2027-10-23",
+  "seen": "2026-12-03",
+  "title": "Hundreds"
  },
  "Scheune:Scheune-Veranstaltungen-5725": {
   "date": "2026-12-01",

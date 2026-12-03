@@ -1,79 +1,6 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "events": [
-  {
-   "club": "Alter Schlachthof",
-   "id": "4313",
-   "date": "2026-12-02",
-   "title": "Addnfahrer",
-   "detail": "Lausbuam Gschicht'n",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Eventim",
-     "url": "https://www.eventim.de/event/addnfahrer-lausbuam-gschichtn-alter-schlachthof-dresden-20562772/"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Beatpol",
-   "id": "enno-bunger-d",
-   "date": "2026-12-02",
-   "title": "ENNO BUNGER D",
-   "detail": "",
-   "url": "https://beatpol.de/enno-bunger-d/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Eventim",
-     "url": "https://www.eventim.de/event/enno-bunger-beatpol-21438285/?affiliate=ET4"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10304-2026-12-02-poetry-slam@groovestation.de",
-   "date": "2026-12-02",
-   "title": "Poetry Slam",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-02-poetry-slam",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4460",
@@ -682,9 +609,9 @@
    "detail": "",
    "url": "https://www.chemiefabrik.info/gigs/15199/",
    "lineup": [],
-   "time": "18:00",
-   "doors": "18:00",
-   "start": "19:00",
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "19:30",
    "vvk": "5,90 €",
    "vvk_note": "zzgl. Gebühren",
    "ak": "",
@@ -827,20 +754,20 @@
    "id": "10483",
    "date": "2026-12-11",
    "title": "11. Heartbreakgeburtstag",
-   "detail": "BUNTSPECHT, UNIVERSUM, S.U.G.A.R.",
+   "detail": "UNIVERSUM, S.U.G.A.R., BUNTSPETCHEN",
    "url": "https://www.chemiefabrik.info/gigs/10483/",
    "lineup": [
-    {
-     "name": "BUNTSPECHT",
-     "info": "Heartbreak Allstars / Dresden"
-    },
     {
      "name": "UNIVERSUM",
      "info": "Heavy Metal / Dresden"
     },
     {
      "name": "S.U.G.A.R.",
-     "info": "Garage Punk / Berlin"
+     "info": "Garage Proto-Punk / Berlin"
+    },
+    {
+     "name": "BUNTSPETCHEN",
+     "info": "Heartbreak Allstars / Dresden"
     }
    ],
    "time": "19:30",
@@ -1513,8 +1440,8 @@
     }
    ],
    "time": "19:00",
-   "doors": "20:00",
-   "start": "21:00",
+   "doors": "19:00",
+   "start": "20:00",
    "vvk": "20,00 €",
    "vvk_note": "zzgl. Gebühren",
    "ak": "25,00 €",
@@ -1522,6 +1449,10 @@
     {
      "name": "TixforGigs",
      "url": "https://www.tixforgigs.com/de-DE/Event/73954"
+    },
+    {
+     "name": "SaxTicket",
+     "url": "https://www.saxticket.de/alle-tickets/6104-lumpenpack-in-der-nachbarschaft.html"
     }
    ],
    "soldout": false,
@@ -3285,6 +3216,36 @@
    "new": false
   },
   {
+   "club": "Chemiefabrik",
+   "id": "15079",
+   "date": "2027-01-30",
+   "title": "Total Vokal",
+   "detail": "B-GLEITBAND: All-Inclusive-Orchestra, Dj Handgepäck",
+   "url": "https://www.chemiefabrik.info/gigs/15079/",
+   "lineup": [
+    {
+     "name": "B-GLEITBAND: All-Inclusive-Orchestra",
+     "info": "QUER BEET / Dresden"
+    },
+    {
+     "name": "Dj Handgepäck",
+     "info": "Dresden"
+    }
+   ],
+   "time": "20:00",
+   "doors": "20:00",
+   "start": "21:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "25 €",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Club Puschkin",
    "id": "kupfergold",
    "date": "2027-01-30",
@@ -3624,6 +3585,43 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Chemiefabrik",
+   "id": "15305",
+   "date": "2027-02-07",
+   "title": "One Step Closer + Turn of Phrase + Never Yours",
+   "detail": "One Step Closer, Turn of Phrase, Never Yours",
+   "url": "https://www.chemiefabrik.info/gigs/15305/",
+   "lineup": [
+    {
+     "name": "One Step Closer",
+     "info": "Melodic-Hardcore / USA"
+    },
+    {
+     "name": "Turn of Phrase",
+     "info": "Melodic-Hardcore, Emo / UK"
+    },
+    {
+     "name": "Never Yours",
+     "info": "Lovely Emopunk / Nürnberg"
+    }
+   ],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "hardcore",
+    "punk"
+   ],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",
@@ -5608,7 +5606,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Beatpol",
@@ -6269,6 +6267,47 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Chemiefabrik",
+   "id": "15284",
+   "date": "2027-04-08",
+   "title": "TIME X HEIST + MODERN GUILT + CLEARXCUT",
+   "detail": "TIME X HEIST, MODERN GUILT, CLEARXCUT",
+   "url": "https://www.chemiefabrik.info/gigs/15284/",
+   "lineup": [
+    {
+     "name": "TIME X HEIST",
+     "info": "Straight Edge Hardcore / USA"
+    },
+    {
+     "name": "MODERN GUILT",
+     "info": "Straight Edge Hardcore / Schweden"
+    },
+    {
+     "name": "CLEARXCUT",
+     "info": "Vegan Straight Edge Hardcore / Leipzig"
+    }
+   ],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "18,00 €",
+   "vvk_note": "zzgl. Gebühren",
+   "ak": "21,00 €",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://www.tixforgigs.com/Event/78695"
+    }
+   ],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "hardcore"
+   ],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "GrooveStation",
@@ -7356,7 +7395,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Chemiefabrik",
@@ -7682,6 +7721,32 @@
    "new": false
   },
   {
+   "club": "Chemiefabrik",
+   "id": "15071",
+   "date": "2027-05-21",
+   "title": "OVER THE EDGE FEST",
+   "detail": "",
+   "url": "https://www.chemiefabrik.info/gigs/15071/",
+   "lineup": [],
+   "time": "20:00",
+   "doors": "20:00",
+   "start": "21:00",
+   "vvk": "80,00 €",
+   "vvk_note": "zzgl. Gebühren",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://www.tixforgigs.com/Event/78655"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Alter Schlachthof",
    "id": "4379",
    "date": "2027-05-22",
@@ -7706,6 +7771,32 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Chemiefabrik",
+   "id": "15334",
+   "date": "2027-05-22",
+   "title": "OVER THE EDGE FEST",
+   "detail": "",
+   "url": "https://www.chemiefabrik.info/gigs/15334/",
+   "lineup": [],
+   "time": "20:00",
+   "doors": "20:00",
+   "start": "21:00",
+   "vvk": "80,00 €",
+   "vvk_note": "zzgl. Gebühren",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://www.tixforgigs.com/Event/78655"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",
@@ -7758,6 +7849,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10380-2027-05-29-tusker@groovestation.de",
+   "date": "2027-05-29",
+   "title": "Tusker",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-05-29-tusker",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",
@@ -8491,6 +8603,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Scheune",
+   "id": "Scheune-Veranstaltungen-5719",
+   "date": "2027-10-23",
+   "title": "Hundreds",
+   "detail": "",
+   "url": "https://scheune.org/show/5719/hundreds.html",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",
