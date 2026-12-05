@@ -366,7 +366,7 @@ def parse_tixforgigs(items, bands):
         if m.group(4):
             extra["start"] = m.group(4)
         events.append({
-            "club": "Tixforgigs",
+            "club": "RADAR",
             "id": event_id,
             "date": date.isoformat(),
             "title": title or "Termin",
