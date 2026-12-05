@@ -1,155 +1,6 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "events": [
-  {
-   "club": "Alter Schlachthof",
-   "id": "4196",
-   "date": "2026-12-04",
-   "title": "ELIF",
-   "detail": "+++Abgesagt+++ LIVE TOUR 2026",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "18:30",
-   "doors": "18:30",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=ELIF,Dresden,04.12.2026&sort=d&dd=a&menu=events"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": true,
-   "new": false
-  },
-  {
-   "club": "Beatpol",
-   "id": "wednesday-13-usa-the-birthday-massacre-can",
-   "date": "2026-12-04",
-   "title": "WEDNESDAY 13 USA + THE BIRTHDAY MASSACRE CAN",
-   "detail": "",
-   "url": "https://beatpol.de/wednesday-13-usa-the-birthday-massacre-can/",
-   "lineup": [],
-   "time": "18:00",
-   "doors": "18:00",
-   "start": "19:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Eventim",
-     "url": "https://www.eventim.de/event/wednesday-13-the-birthday-massacre-beatpol-21752702/"
-    },
-    {
-     "name": "Reservix",
-     "url": "https://www.reservix.de/tickets-wednesday-13-cursed-blessings-tour-in-dresden-beatpol-am-4-12-2026/e2574371"
-    }
-   ],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "punk"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Chemiefabrik",
-   "id": "10364",
-   "date": "2026-12-04",
-   "title": "PUNISHABLE ACT",
-   "detail": "New Hate Rising, Out Of Step, Mein Herz in Flammen",
-   "url": "https://www.chemiefabrik.info/gigs/10364/",
-   "lineup": [
-    {
-     "name": "Punishable Act",
-     "info": "Hardcore / Berlin"
-    },
-    {
-     "name": "New Hate Rising",
-     "info": "Hardcore / Stendal"
-    },
-    {
-     "name": "Out Of Step",
-     "info": "Hardcore / Hamburg"
-    },
-    {
-     "name": "Mein Herz in Flammen",
-     "info": "Hardcore / Altmark"
-    }
-   ],
-   "time": "20:00",
-   "doors": "20:00",
-   "start": "21:00",
-   "vvk": "20,00 €",
-   "vvk_note": "zzgl. Gebühren",
-   "ak": "25,00 €",
-   "tickets": [
-    {
-     "name": "TixforGigs",
-     "url": "https://www.tixforgigs.com/Event/71977"
-    },
-    {
-     "name": "SaxTicket",
-     "url": "https://www.saxticket.de/index.php?id_product=2922&rewrite=punishable-act-d-record-release&controller=product&fbclid=IwY2xjawREqvdleHRuA2FlbQIxMABicmlkETFtbGs2cnhkdTREbGN3U3lzc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHuMEmz6JtjiG7MRqQ_q68swokJ2tEVJY9XpAuwpugGU0mBoVuXQyfIuZCMQA_aem_m8ZeSB86Jz4pbhZPj74t7w"
-    }
-   ],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "hardcore"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10319-2026-12-04-zurueck-in-die-zukunft@groovestation.de",
-   "date": "2026-12-04",
-   "title": "Zurück in die Zukunft",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-04-zurueck-in-die-zukunft",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Scheune",
-   "id": "Scheune-Veranstaltungen-5567",
-   "date": "2026-12-04",
-   "title": "La Boum - Das große Wunschkonzert",
-   "detail": "",
-   "url": "https://scheune.org/show/5567/la-boum-das-grosse-wunschkonzert.html",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4191",
@@ -2007,7 +1858,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=J.B.O.,Dresden,30.12.2026&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/j-b-o-dresden-alter-schlachthof-2026-tickets-80966.html"
     }
    ],
    "soldout": false,
@@ -3159,7 +3010,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Toni+Krahl,Dresden,30.01.2027&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/toni-krahl-und-die-kinx-vom-prenzlauer-berg-dresden-alter-schlachthof-2027-tickets-81036.html"
     }
    ],
    "soldout": false,
@@ -4945,7 +4796,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=The+Simon+%26+Garfunke,Dresden,06.03.2027&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/the-simon-garfunkel-story-dresden-alter-schlachthof-2027-tickets-81512.html"
     }
    ],
    "soldout": false,
@@ -5474,7 +5325,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Fantasy,Dresden,16.03.2027&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/fantasy-dresden-alter-schlachthof-2027-tickets-81201.html"
     }
    ],
    "soldout": false,
@@ -6405,7 +6256,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=The+Pineapple+Thief,Dresden,10.04.2027&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/the-pineapple-thief-dresden-alter-schlachthof-2027-tickets-83446.html"
     }
    ],
    "soldout": false,
@@ -6505,6 +6356,43 @@
    "soldout": false,
    "hit": false,
    "hits": [],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "RADAR",
+   "id": "78305",
+   "date": "2027-04-13",
+   "title": "Witch Club Satan - Hard Healing Tour",
+   "detail": "UT Connewitz, Leipzig - Supports: Otay:Onii + Krøyer",
+   "url": "https://www.tixforgigs.com/de-de/Event/78305/witch-club-satan-hard-healing-tour-ut-connewitz-leipzig",
+   "lineup": [
+    {
+     "name": "Otay:Onii",
+     "info": ""
+    },
+    {
+     "name": "Krøyer",
+     "info": ""
+    }
+   ],
+   "time": "",
+   "doors": "",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Tixforgigs",
+     "url": "https://www.tixforgigs.com/de-de/Event/78305/witch-club-satan-hard-healing-tour-ut-connewitz-leipzig"
+    }
+   ],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "Witch Club Satan"
+   ],
    "cancelled": false,
    "new": false
   },
@@ -6610,7 +6498,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=KEIMZEIT,Dresden,17.04.2027&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/keimzeit-dresden-alter-schlachthof-2027-tickets-81516.html"
     }
    ],
    "soldout": false,
@@ -6875,7 +6763,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Blutengel,Dresden,24.04.2027&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/blutengel-dresden-alter-schlachthof-2027-tickets-83227.html"
     }
    ],
    "soldout": false,
@@ -6909,6 +6797,38 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Beatpol",
+   "id": "gothminister-nor",
+   "date": "2027-04-24",
+   "title": "GOTHMINISTER NOR",
+   "detail": "",
+   "url": "https://beatpol.de/gothminister-nor/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/events/gothminister-dresden-EF4IT4I?via=profile:beatpol-dresden-ev-TYWO2Z"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/gothminister-we-are-all-demons-tour-2027-beatpol-22476374/"
+    }
+   ],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "metal"
+   ],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Chemiefabrik",
@@ -7080,7 +7000,7 @@
     "punk"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Chemiefabrik",
@@ -7130,7 +7050,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=DIE+HAPPY,Dresden,29.04.2027&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/die-happy-dresden-alter-schlachthof-2027-tickets-82635.html"
     }
    ],
    "soldout": false,
@@ -7968,7 +7888,7 @@
     "thrash"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -8521,8 +8441,8 @@
    "ak": "",
    "tickets": [
     {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Project+Pitchfork,Dresden,09.10.2027&sort=d&dd=a&menu=events"
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/project-pitchfork-epitaph-iii-final-words-2027-alter-schlachthof-dresden-22485277/"
     }
    ],
    "soldout": false,
@@ -8671,6 +8591,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10540-2027-10-24-glengang-030@groovestation.de",
+   "date": "2027-10-24",
+   "title": "GlenGang 030",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-10-24-glengang-030",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",
@@ -9434,7 +9375,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -9461,6 +9402,32 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4669",
+   "date": "2028-02-05",
+   "title": "Eure Mütter",
+   "detail": "Oberhalb der Gürteltiere VVK-Start: 05.12.2026 10:00 Uhr",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Reservix",
+     "url": "https://agentour-ticketshop.reservix.de/p/reservix/event/2650445"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",

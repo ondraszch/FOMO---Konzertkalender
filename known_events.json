@@ -6,7 +6,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=The+Simon+%26+Garfunke,Dresden,06.03.2027&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/the-simon-garfunkel-story-dresden-alter-schlachthof-2027-tickets-81512.html"
     }
    ]
   },
@@ -278,7 +278,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=J.B.O.,Dresden,30.12.2026&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/j-b-o-dresden-alter-schlachthof-2026-tickets-80966.html"
     }
    ]
   },
@@ -482,7 +482,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=KEIMZEIT,Dresden,17.04.2027&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/keimzeit-dresden-alter-schlachthof-2027-tickets-81516.html"
     }
    ]
   },
@@ -590,7 +590,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Toni+Krahl,Dresden,30.01.2027&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/toni-krahl-und-die-kinx-vom-prenzlauer-berg-dresden-alter-schlachthof-2027-tickets-81036.html"
     }
    ]
   },
@@ -632,7 +632,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Fantasy,Dresden,16.03.2027&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/fantasy-dresden-alter-schlachthof-2027-tickets-81201.html"
     }
    ]
   },
@@ -870,7 +870,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=DIE+HAPPY,Dresden,29.04.2027&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/die-happy-dresden-alter-schlachthof-2027-tickets-82635.html"
     }
    ]
   },
@@ -1206,7 +1206,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=The+Pineapple+Thief,Dresden,10.04.2027&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/the-pineapple-thief-dresden-alter-schlachthof-2027-tickets-83446.html"
     }
    ]
   },
@@ -1220,7 +1220,7 @@
    "tickets": [
     {
      "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Blutengel,Dresden,24.04.2027&sort=d&dd=a&menu=events"
+     "url": "http://www.konzertkasse-dresden.de/event/blutengel-dresden-alter-schlachthof-2027-tickets-83227.html"
     }
    ]
   },
@@ -1625,8 +1625,8 @@
    "start": "20:00",
    "tickets": [
     {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Project+Pitchfork,Dresden,09.10.2027&sort=d&dd=a&menu=events"
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/project-pitchfork-epitaph-iii-final-words-2027-alter-schlachthof-dresden-22485277/"
     }
    ]
   },
@@ -1662,6 +1662,21 @@
   "date": "2027-09-26",
   "seen": "2026-12-04",
   "title": "Der kleine Drache Kokosnuss reist um die Welt"
+ },
+ "Alter Schlachthof:4669": {
+  "d": {
+   "doors": "18:30",
+   "start": "19:30",
+   "tickets": [
+    {
+     "name": "Reservix",
+     "url": "https://agentour-ticketshop.reservix.de/p/reservix/event/2650445"
+    }
+   ]
+  },
+  "date": "2028-02-05",
+  "seen": "2026-12-05",
+  "title": "Eure Mütter"
  },
  "Beatpol:5702-2": {
   "d": {
@@ -2083,6 +2098,29 @@
   },
   "date": "2027-02-26",
   "title": "GLASPERLENSPIEL (D)"
+ },
+ "Beatpol:gothminister-nor": {
+  "d": {
+   "doors": "18:00",
+   "f": "2026-12-05",
+   "genre_words": [
+    "metal"
+   ],
+   "start": "19:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/events/gothminister-dresden-EF4IT4I?via=profile:beatpol-dresden-ev-TYWO2Z"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/gothminister-we-are-all-demons-tour-2027-beatpol-22476374/"
+    }
+   ]
+  },
+  "date": "2027-04-24",
+  "seen": "2026-12-05",
+  "title": "GOTHMINISTER NOR"
  },
  "Beatpol:greenleaf-s": {
   "d": {
@@ -3870,7 +3908,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:00",
-   "f": "2026-11-28",
+   "f": "2026-12-05",
    "start": "20:00",
    "tickets": [
     {
@@ -4099,7 +4137,7 @@
   "d": {
    "ak": "17,00 €",
    "doors": "17:00",
-   "f": "2026-11-28",
+   "f": "2026-12-05",
    "start": "18:00",
    "tickets": [
     {
@@ -4767,6 +4805,11 @@
   "seen": "2026-12-04",
   "title": "DUEJA"
  },
+ "GrooveStation:10540-2027-10-24-glengang-030@groovestation.de": {
+  "date": "2027-10-24",
+  "seen": "2026-12-05",
+  "title": "GlenGang 030"
+ },
  "GrooveStation:9385-2026-10-25-leftovers@groovestation.de": {
   "date": "2026-10-25",
   "title": "LEFTOVERS"
@@ -4838,6 +4881,19 @@
  "GrooveStation:9603-2026-10-16-der-weg-einer-freiheit@groovestation.de": {
   "date": "2026-10-16",
   "title": "Der Weg einer Freiheit"
+ },
+ "RADAR:78305": {
+  "d": {
+   "start": "19:30",
+   "tickets": [
+    {
+     "name": "Tixforgigs",
+     "url": "https://www.tixforgigs.com/de-de/Event/78305/witch-club-satan-hard-healing-tour-ut-connewitz-leipzig"
+    }
+   ]
+  },
+  "date": "2027-04-13",
+  "title": "Witch Club Satan - Hard Healing Tour"
  },
  "Scheune:Scheune-Veranstaltungen-5220": {
   "date": "2026-11-12",
