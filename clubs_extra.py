@@ -324,3 +324,97 @@ def parse_alter_schlachthof(text, base="https://www.alter-schlachthof.de/"):
         })
     return events
   
+TIXFORGIGS_URL = "https://www.tixforgigs.com/de-de/Data/SearchEvents"
+
+
+def parse_tixforgigs(items, bands):
+    """Wählt aus den Suchergebnissen Termine, bei denen ein Radar-Bandname in Titel oder Support steht."""
+    import html as _html
+    patterns = [re.compile(r"(?<!\w)" + re.escape(b.lower()) + r"(?!\w)") for b in bands if b]
+    events, seen_ids = [], set()
+    for item in items:
+        if not isinstance(item, dict) or item.get("eventId") is None:
+            continue
+        event_id = str(item["eventId"])
+        if event_id in seen_ids:
+            continue
+        title = norm(_html.unescape(item.get("title", "") or ""))
+        title2 = norm(_html.unescape(item.get("title2", "") or ""))
+        low = f"{title} {title2}".lower()
+        if not any(p.search(low) for p in patterns):
+            continue
+        m = re.match(r"(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}:\d{2}))?", item.get("beginsAt", "") or "")
+        if not m:
+            continue
+        try:
+            date = dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+        except ValueError:
+            continue
+        seen_ids.add(event_id)
+        slug = item.get("urlSlug", "") or ""
+        url = f"https://www.tixforgigs.com/de-de/Event/{event_id}" + (f"/{slug}" if slug else "")
+        place = ", ".join(x for x in (norm(item.get("locationName", "")), norm(item.get("city", ""))) if x)
+        lineup = []
+        ms = re.match(r"^supports?\s*:?\s*(.+)$", title2, re.I)
+        if ms:
+            for name in re.split(r"\s*(?:\+|&|,|\bund\b)\s*", ms.group(1)):
+                name = name.strip(" .")
+                if 1 < len(name) <= 60:
+                    lineup.append({"name": name, "info": ""})
+        detail = place + (f" - {title2}" if title2 else "")
+        extra = {"tickets": [{"name": "Tixforgigs", "url": url}]}
+        if m.group(4):
+            extra["start"] = m.group(4)
+        events.append({
+            "club": "Tixforgigs",
+            "id": event_id,
+            "date": date.isoformat(),
+            "title": title or "Termin",
+            "detail": detail[:160],
+            "url": url,
+            "text": f"{title} {title2}",
+            "lineup": lineup,
+            "time": "",
+            "extra": extra,
+        })
+    return events
+
+
+def fetch_tixforgigs(bands, pause=1.0):
+    """Sucht jede Radar-Band einzeln bei Tixforgigs (mit Pause) und liefert die passenden Termine."""
+    import time
+    import requests
+    headers = {
+        "User-Agent": "Konzertkalender-privat/1.0 (privates Hobbyprojekt)",
+        "Accept": "application/json, text/plain, */*",
+        "X-Requested-With": "XMLHttpRequest",
+        "Referer": "https://www.tixforgigs.com/de-de",
+    }
+    items, failed = [], 0
+    for i, band in enumerate(bands):
+        if i:
+            time.sleep(pause)
+        start = 0
+        try:
+            for _ in range(3):
+                r = requests.post(
+                    TIXFORGIGS_URL,
+                    json={"searchText": band, "maximumRows": 12, "startRowIndex": start},
+                    headers=headers,
+                    timeout=30,
+                )
+                r.raise_for_status()
+                data = r.json()
+                rows = data.get("items") or []
+                items.extend(rows)
+                start += 12
+                if not rows or start >= (data.get("totalRows") or 0):
+                    break
+                time.sleep(pause)
+        except Exception as exc:  # noqa: BLE001
+            failed += 1
+            print(f"Tixforgigs-Suche {i + 1}: {type(exc).__name__}")
+    print(f"Tixforgigs: {len(bands)} Bands gesucht, {failed} fehlgeschlagen")
+    if bands and failed == len(bands):
+        raise RuntimeError("Tixforgigs: alle Suchen fehlgeschlagen")
+    return parse_tixforgigs(items, bands)
