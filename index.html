@@ -47,6 +47,7 @@
   }
   .chip[aria-pressed=true] { background: var(--accent); border-color: var(--accent); color: #fff; }
   .chip.off { opacity: .45; }
+  .chip.fresh:not([aria-pressed=true]) { background: var(--new); border-color: var(--new); color: #fff; }
   .count { color: var(--muted); font-size: .85rem; margin: 10px 0 0; }
   h2 {
     font-size: .95rem; text-transform: uppercase; letter-spacing: .06em;
@@ -240,7 +241,8 @@
   var DOW = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
 
   var data = [];
-  var state = { onlyHits: false, q: "", localBands: [], saved: {} };
+  var state = { onlyHits: false, onlyRadar: false, q: "", localBands: [], saved: {} };
+  var FRESH_DAYS = 2;
   var liveByKey = {};
   var serverBands = [];
 
@@ -252,6 +254,7 @@
       if (raw) {
         var s = JSON.parse(raw);
         state.onlyHits = !!s.onlyHits;
+        state.onlyRadar = !!s.onlyRadar;
       }
     } catch (e) { /* ohne Speicher weiterarbeiten */ }
   }
@@ -259,7 +262,7 @@
   function saveState() {
     try {
       localStorage.setItem("konzertkalender-filter",
-        JSON.stringify({ onlyHits: state.onlyHits }));
+        JSON.stringify({ onlyHits: state.onlyHits, onlyRadar: state.onlyRadar }));
     } catch (e) { /* ignorieren */ }
   }
 
@@ -963,11 +966,25 @@
     } else { fail(); }
   }
 
+  function isFresh(e) {
+    if (!e.seen || e.cancelled) return false;
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(e.seen);
+    if (!m) return false;
+    var t = new Date();
+    var today = new Date(t.getFullYear(), t.getMonth(), t.getDate());
+    var seen = new Date(+m[1], +m[2] - 1, +m[3]);
+    var days = Math.round((today - seen) / 86400000);
+    return days >= 0 && days <= FRESH_DAYS;
+  }
+
   function buildChips() {
     var box = $("chips");
     box.replaceChildren();
 
-    var hitBtn = el("button", "chip", "My taste");
+    var hitFresh = data.some(function (e) { return isFresh(e) && (e.hit || localMatches(e).length); });
+    var radarFresh = data.some(function (e) { return isFresh(e) && e.club === "RADAR"; });
+
+    var hitBtn = el("button", "chip" + (hitFresh ? " fresh" : ""), "My taste");
     hitBtn.type = "button";
     hitBtn.setAttribute("aria-pressed", state.onlyHits ? "true" : "false");
     hitBtn.addEventListener("click", function () {
@@ -975,6 +992,15 @@
       saveState(); buildChips(); render();
     });
     box.appendChild(hitBtn);
+
+    var radarBtn = el("button", "chip" + (radarFresh ? " fresh" : ""), "RADAR");
+    radarBtn.type = "button";
+    radarBtn.setAttribute("aria-pressed", state.onlyRadar ? "true" : "false");
+    radarBtn.addEventListener("click", function () {
+      state.onlyRadar = !state.onlyRadar;
+      saveState(); buildChips(); render();
+    });
+    box.appendChild(radarBtn);
   }
 
   function render() {
@@ -984,6 +1010,7 @@
 
     var shown = data.filter(function (e) {
       if (state.onlyHits && !(e.hit || localMatches(e).length)) return false;
+      if (state.onlyRadar && e.club !== "RADAR") return false;
       if (q) {
         var hay = (e.title + " " + (e.detail || "") + " " + e.club).toLowerCase();
         if (hay.indexOf(q) < 0) return false;
