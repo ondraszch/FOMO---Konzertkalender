@@ -418,3 +418,67 @@ def fetch_tixforgigs(bands, pause=1.0):
     if bands and failed == len(bands):
         raise RuntimeError("Tixforgigs: alle Suchen fehlgeschlagen")
     return parse_tixforgigs(items, bands)
+
+
+def parse_tante_ju(html, today=None, base="https://beta.tanteju.com/"):
+    """Liest die Terminliste von Tante JU (Beta-Seite). Status kommt aus den CSS-Klassen der Termin-Kachel."""
+    soup = BeautifulSoup(html, "html.parser")
+    events, seen_urls = [], set()
+    for link in soup.select("h2 a[href]"):
+        href = link.get("href", "")
+        if "/konzerte/" not in href or href in seen_urls:
+            continue
+        box = link
+        while box is not None and "e-parent" not in (box.get("class") or []):
+            box = box.parent
+        if box is None:
+            continue
+        date = None
+        for cell in box.select(".jet-listing-dynamic-field__content"):
+            m = re.search(r"(\d{1,2})\.(\d{1,2})\.(\d{4})", cell.get_text(" "))
+            if m:
+                try:
+                    date = dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+                except ValueError:
+                    date = None
+                break
+        slug = [p for p in urlparse(href).path.split("/") if p]
+        if date is None or not slug:
+            continue
+        seen_urls.add(href)
+        title = norm(link.get_text(" "))
+        if not title:
+            continue
+        genres = []
+        for a in box.select("a.jet-listing-dynamic-terms__link"):
+            g = norm(a.get_text(" "))
+            if g and g not in genres:
+                genres.append(g)
+        prices = {}
+        for cell in box.select(".jet-listing-dynamic-field__content"):
+            txt = norm(cell.get_text(" "))
+            m = re.match(r"^(VB|VVK)\s*:\s*(.+)$", txt, re.I)
+            if m:
+                prices[m.group(1).upper()] = norm(m.group(2)).replace("€ €", "€")
+        classes = " ".join(box.get("class") or []).lower()
+        status = [w for w in ("abgesagt", "ausverkauft", "verlegt") if w in classes]
+        price_text = " · ".join(f"{k} {v}" for k, v in sorted(prices.items()))
+        detail = ", ".join(genres)
+        if price_text:
+            detail = f"{detail} · {price_text}" if detail else price_text
+        extra = {}
+        if "VVK" in prices:
+            extra["vvk"] = prices["VVK"]
+        events.append({
+            "club": "Tante JU",
+            "id": slug[-1],
+            "date": date.isoformat(),
+            "title": title,
+            "detail": detail[:160],
+            "url": href if href.startswith("http") else base.rstrip("/") + "/" + href.lstrip("/"),
+            "text": f"{title} {' '.join(genres)} {' '.join(status)}",
+            "lineup": [],
+            "time": "",
+            "extra": extra,
+        })
+    return events
