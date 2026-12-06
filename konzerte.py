@@ -11,7 +11,7 @@ from urllib.parse import urljoin
 
 import requests
 from bs4 import BeautifulSoup
-from clubs_extra import fetch_tixforgigs, parse_alter_schlachthof, parse_beatpol, parse_beatpol_detail, parse_puschkin
+from clubs_extra import fetch_tixforgigs, parse_alter_schlachthof, parse_beatpol, parse_beatpol_detail, parse_puschkin, parse_tante_ju
 
 ROOT = Path(__file__).resolve().parent
 STATE_FILE = ROOT / "known_events.json"
@@ -283,6 +283,7 @@ SOURCES.append(("Beatpol", lambda: parse_beatpol(get("https://beatpol.de/"))))
 SOURCES.append(("Club Puschkin", lambda: parse_puschkin(get("https://www.clubpuschkin.de/veranstaltungen/"))))
 SOURCES.append(("Alter Schlachthof", lambda: parse_alter_schlachthof(get("https://www.alter-schlachthof.de/api/getEvents"))))
 SOURCES.append(("RADAR", lambda: fetch_tixforgigs(read_list("bands.txt"))))
+SOURCES.append(("Tante JU", lambda: parse_tante_ju(get("https://beta.tanteju.com/termine/"))))
 
 
 def find_hits(text, genres, bands):
