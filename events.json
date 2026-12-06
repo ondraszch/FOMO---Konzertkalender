@@ -1,190 +1,6 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "events": [
-  {
-   "club": "Alter Schlachthof",
-   "id": "4191",
-   "date": "2026-12-05",
-   "title": "SWISS & DIE ANDERN",
-   "detail": "PUNK LEBT TOUR 2026 Support: MOONKID",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [
-    {
-     "name": "MOONKID",
-     "info": ""
-    }
-   ],
-   "time": "18:30",
-   "doors": "18:30",
-   "start": "19:30",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=SWISS+%26+DIE+ANDERN,Dresden,05.12.2026&sort=d&dd=a&menu=events"
-    }
-   ],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "punk"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Beatpol",
-   "id": "5702-2",
-   "date": "2026-12-05",
-   "title": "BEATPOL KICKS! Party mit DJ !MAUF ! Ausverkauft !",
-   "detail": "",
-   "url": "https://beatpol.de/5702-2/",
-   "lineup": [],
-   "time": "20:00",
-   "doors": "20:00",
-   "start": "21:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": true,
-   "hit": true,
-   "hits": [
-    "punk"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Chemiefabrik",
-   "id": "10425",
-   "date": "2026-12-05",
-   "title": "Tunnelblick Fest No.1",
-   "detail": "DIE SELEKTION, Die Tödin, Das Kinn, DIAF, Elende Leiber, Kostenfalle, Lee (DJ), Seb (DJ)",
-   "url": "https://www.chemiefabrik.info/gigs/10425/",
-   "lineup": [
-    {
-     "name": "DIE SELEKTION",
-     "info": "Cold Wave/EBM / Stuttgart/Luzern"
-    },
-    {
-     "name": "Die Tödin",
-     "info": "Darkwave / Gelsenkirchen"
-    },
-    {
-     "name": "Das Kinn",
-     "info": "Minimal / Synthwave / Avantgarde / Frankfurt/M."
-    },
-    {
-     "name": "DIAF",
-     "info": "NDW aus der Hölle / Landshut"
-    },
-    {
-     "name": "Elende Leiber",
-     "info": "Postpunk/Darkwave/Industrial / Leipzig"
-    },
-    {
-     "name": "Kostenfalle",
-     "info": "Hamburg / Electro-Wave-Punk-Duo"
-    },
-    {
-     "name": "Lee (DJ)",
-     "info": ""
-    },
-    {
-     "name": "Seb (DJ)",
-     "info": ""
-    }
-   ],
-   "time": "17:00",
-   "doors": "17:00",
-   "start": "18:00",
-   "vvk": "30,00 €",
-   "vvk_note": "zzgl. Gebühren",
-   "ak": "35,00 €",
-   "tickets": [
-    {
-     "name": "TixforGigs",
-     "url": "https://www.tixforgigs.com/Event/73726"
-    },
-    {
-     "name": "SaxTicket",
-     "url": "https://www.saxticket.de/index.php?id_product=7632&rewrite=the-real-mckenzies-can&controller=product"
-    }
-   ],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "punk"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10365-2026-12-05-gluehmarkt-by-schoener-tag-kollektiv@groovestation.de",
-   "date": "2026-12-05",
-   "title": "Glühmarkt by Schöner Tag Kollektiv",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-05-gluehmarkt-by-schoener-tag-kollektiv",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10366-2026-12-05-tanzvergnuegen-by-schoener-tag-kollektiv@groovestation.de",
-   "date": "2026-12-05",
-   "title": "Tanzvergnügen by Schöner Tag Kollektiv",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-05-tanzvergnuegen-by-schoener-tag-kollektiv",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Scheune",
-   "id": "Scheune-Veranstaltungen-5563",
-   "date": "2026-12-05",
-   "title": "25 Jahre Banda Comunale",
-   "detail": "",
-   "url": "https://scheune.org/show/5563/25-jahre-banda-comunale.html",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5629",
@@ -8614,6 +8430,37 @@
    "new": true
   },
   {
+   "club": "Chemiefabrik",
+   "id": "15254",
+   "date": "2027-10-26",
+   "title": "BIS KEINER MEHR KANN TOUR 2027",
+   "detail": "BRUCHBUDE",
+   "url": "https://www.chemiefabrik.info/gigs/15254/",
+   "lineup": [
+    {
+     "name": "BRUCHBUDE",
+     "info": "Indie-Rock / Dortmund"
+    }
+   ],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "34,90 €",
+   "vvk_note": "zzgl. Gebühren",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Krasser Stoff",
+     "url": "https://landstreicher-konzerte.de/konzerte/bruchbude-dd-27"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Alter Schlachthof",
    "id": "4523",
    "date": "2027-10-28",
@@ -9189,7 +9036,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
