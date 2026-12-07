@@ -1648,6 +1648,21 @@
   "seen": "2026-12-01",
   "title": "FAUN"
  },
+ "Alter Schlachthof:4663": {
+  "d": {
+   "doors": "19:00",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "D2Mberlin",
+     "url": "https://d2mberlin.de/veranstaltung/kreisverkehrfest/ticket/84453/"
+    }
+   ]
+  },
+  "date": "2027-04-20",
+  "seen": "2026-12-07",
+  "title": "Björn von Morgenstern"
+ },
  "Alter Schlachthof:4664": {
   "d": {
    "doors": "13:00",
@@ -1678,6 +1693,36 @@
   "seen": "2026-12-05",
   "title": "Eure Mütter"
  },
+ "Alter Schlachthof:4670": {
+  "d": {
+   "doors": "18:00",
+   "start": "19:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/mord-im-orientexpress-der-kult-krimi-von-agatha-christie-alter-schlachthof-dresden-22354909/?srsltid=AY6E963RuythoVApsxA2iS05jOrAdaX71WRdAc1C-fWANHRz_Hd6OUyq"
+    }
+   ]
+  },
+  "date": "2028-06-24",
+  "seen": "2026-12-07",
+  "title": "Mord im Orientexpress"
+ },
+ "Alter Schlachthof:4671": {
+  "d": {
+   "doors": "18:00",
+   "start": "19:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/mord-im-orientexpress-der-kult-krimi-von-agatha-christie-alter-schlachthof-dresden-22354908/?affiliate=TUG#tab="
+    }
+   ]
+  },
+  "date": "2028-06-23",
+  "seen": "2026-12-07",
+  "title": "Mord im Orientexpress"
+ },
  "Beatpol:5702-2": {
   "d": {
    "doors": "20:00",
@@ -1693,7 +1738,7 @@
  "Beatpol:acht-eimer-huehnerherzen-d-3": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "punk"
    ],
@@ -1747,7 +1792,7 @@
  "Beatpol:anna-erhard-d": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "punk"
    ],
@@ -1765,7 +1810,7 @@
  "Beatpol:birdpen-uk-2": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -1785,7 +1830,7 @@
  "Beatpol:black-sabbitch-usa": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -1808,7 +1853,7 @@
  "Beatpol:blackout-problems-d-3": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -1820,10 +1865,30 @@
   "date": "2027-04-15",
   "title": "BLACKOUT PROBLEMS (D)"
  },
+ "Beatpol:christian-kjellvander-s": {
+  "d": {
+   "doors": "19:00",
+   "f": "2026-12-07",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/events/christian-kjellvander-dresden-ELD5Y4H?via=profile:beatpol-dresden-ev-TYWO2Z"
+    },
+    {
+     "name": "Eventim",
+     "url": "http://www.eventim.de"
+    }
+   ]
+  },
+  "date": "2027-04-18",
+  "seen": "2026-12-07",
+  "title": "CHRISTIAN KJELLVANDER S"
+ },
  "Beatpol:colour-haze-d-3": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "stoner"
    ],
@@ -1859,7 +1924,7 @@
  "Beatpol:d-troit-dk": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -1892,7 +1957,7 @@
  "Beatpol:de-staat-nl": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -1925,7 +1990,7 @@
  "Beatpol:die-seilschaft-d": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -1944,7 +2009,7 @@
  "Beatpol:dubioza-kolektiv-bih": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "punk"
    ],
@@ -1956,7 +2021,7 @@
  "Beatpol:endless-wellness-a": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -1986,7 +2051,7 @@
  "Beatpol:erdmoebel-d": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2001,7 +2066,7 @@
  "Beatpol:fat-dog-uk": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "punk"
    ],
@@ -2019,7 +2084,7 @@
  "Beatpol:fortuna-ehrenfeld-d-3": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "punk"
    ],
@@ -2041,7 +2106,7 @@
  "Beatpol:front-line-assembly-can-clock-dva-uk": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "punk"
    ],
@@ -2064,7 +2129,7 @@
  "Beatpol:gisbert-zu-knyphausen-d": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "punk"
    ],
@@ -2083,7 +2148,7 @@
  "Beatpol:glasperlenspiel-d-2": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2125,7 +2190,7 @@
  "Beatpol:greenleaf-s": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "sludge",
     "stoner"
@@ -2148,7 +2213,7 @@
  "Beatpol:honig-d-meursault-uk": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2183,7 +2248,7 @@
  "Beatpol:josh": {
   "d": {
    "doors": "18:30",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "19:30",
    "tickets": [
     {
@@ -2198,7 +2263,7 @@
  "Beatpol:kadavar-d": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "doom"
    ],
@@ -2216,7 +2281,7 @@
  "Beatpol:kafvka-d-3": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2232,7 +2297,7 @@
  "Beatpol:les-yeux-dla-tete-f-4": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "punk"
    ],
@@ -2254,7 +2319,7 @@
  "Beatpol:madsen-d": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00"
   },
   "date": "2027-05-08",
@@ -2264,7 +2329,7 @@
  "Beatpol:make-a-move-d-3": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2283,7 +2348,7 @@
  "Beatpol:michelle-david-the-true-tones-usa-nl": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2302,7 +2367,7 @@
  "Beatpol:mono-jap": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2339,7 +2404,7 @@
  "Beatpol:motorpsycho-no": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2354,7 +2419,7 @@
  "Beatpol:mutabor-d-4": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "punk"
    ],
@@ -2372,7 +2437,7 @@
  "Beatpol:naft-b-2": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2395,7 +2460,7 @@
  "Beatpol:nouvelle-vague-f": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2429,7 +2494,7 @@
  "Beatpol:paulwetz-d": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2444,7 +2509,7 @@
  "Beatpol:pokey-lafarge-his-band": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2463,7 +2528,7 @@
  "Beatpol:prong-usa": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "hardcore",
     "metal",
@@ -2485,7 +2550,7 @@
  "Beatpol:quivers-aus-2": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2505,7 +2570,7 @@
  "Beatpol:rantanplan-d-2": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2525,7 +2590,7 @@
  "Beatpol:ryan-sheridan-ie": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2544,7 +2609,7 @@
  "Beatpol:sarah-lesch-d-2": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00"
   },
   "date": "2026-12-10",
@@ -2553,7 +2618,7 @@
  "Beatpol:senta-d": {
   "d": {
    "doors": "15:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "16:00",
    "tickets": [
     {
@@ -2576,7 +2641,7 @@
  "Beatpol:shout-out-louds-s": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "punk"
    ],
@@ -2595,7 +2660,7 @@
  "Beatpol:skuppin-d": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2614,7 +2679,7 @@
  "Beatpol:soen-s": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "metal"
    ],
@@ -2646,7 +2711,7 @@
  "Beatpol:the-doors-alive-uk-nl": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2666,7 +2731,7 @@
  "Beatpol:the-molotovs-uk": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "punk"
    ],
@@ -2710,7 +2775,7 @@
  "Beatpol:the-rasmus-fin": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00"
   },
   "date": "2027-02-19",
@@ -2719,7 +2784,7 @@
  "Beatpol:the-slow-show-uk-2": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2735,7 +2800,7 @@
  "Beatpol:the-walking-who-aus": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2774,7 +2839,7 @@
  "Beatpol:to-athena-ch-2": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2793,7 +2858,7 @@
  "Beatpol:voodoo-beach-d": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "20:00",
    "tickets": [
     {
@@ -2834,7 +2899,7 @@
  "Beatpol:yeahrs-d": {
   "d": {
    "doors": "19:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "genre_words": [
     "punk"
    ],
@@ -3797,7 +3862,7 @@
   "d": {
    "ak": "28,00 €",
    "doors": "20:00",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "21:00",
    "tickets": [
     {
@@ -4173,7 +4238,7 @@
  "Chemiefabrik:15304": {
   "d": {
    "doors": "18:01",
-   "f": "2026-11-30",
+   "f": "2026-12-07",
    "start": "19:10",
    "tickets": [
     {
@@ -4817,6 +4882,11 @@
   "date": "2027-11-27",
   "seen": "2026-11-28",
   "title": "Amewu"
+ },
+ "GrooveStation:10538-2027-10-16-fayan@groovestation.de": {
+  "date": "2027-10-16",
+  "seen": "2026-12-07",
+  "title": "FAYAN"
  },
  "GrooveStation:10539-2027-11-25-dueja@groovestation.de": {
   "date": "2027-11-25",

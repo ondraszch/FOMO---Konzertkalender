@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "events": [
   {
    "club": "GrooveStation",
@@ -1132,7 +1132,7 @@
    "id": "pulse-the-best-of-pink-floyd-2026",
    "date": "2026-12-19",
    "title": "PULSE | The Best of Pink Floyd",
-   "detail": "Indie & Rock · VVK 35,00 €",
+   "detail": "Indie & Rock · VB 40,00 € · VVK 35,00 €",
    "url": "https://beta.tanteju.com/konzerte/pulse-the-best-of-pink-floyd-2026/",
    "lineup": [],
    "time": "",
@@ -6702,6 +6702,36 @@
    "new": false
   },
   {
+   "club": "Beatpol",
+   "id": "christian-kjellvander-s",
+   "date": "2027-04-18",
+   "title": "CHRISTIAN KJELLVANDER S",
+   "detail": "",
+   "url": "https://beatpol.de/christian-kjellvander-s/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/events/christian-kjellvander-dresden-ELD5Y4H?via=profile:beatpol-dresden-ev-TYWO2Z"
+    },
+    {
+     "name": "Eventim",
+     "url": "http://www.eventim.de"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "GrooveStation",
    "id": "10322-2027-04-18-carla-ahad@groovestation.de",
    "date": "2027-04-18",
@@ -6742,6 +6772,32 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4663",
+   "date": "2027-04-20",
+   "title": "Björn von Morgenstern",
+   "detail": "„Kreisverkehrfest“",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "D2Mberlin",
+     "url": "https://d2mberlin.de/veranstaltung/kreisverkehrfest/ticket/84453/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Beatpol",
@@ -7054,7 +7110,7 @@
    "club": "Alter Schlachthof",
    "id": "4370",
    "date": "2027-04-25",
-   "title": "Björn Morgenstern",
+   "title": "Björn von Morgenstern",
    "detail": "„Kreisverkehrfest“",
    "url": "https://www.alter-schlachthof.de/",
    "lineup": [],
@@ -7758,12 +7814,16 @@
    "id": "15294",
    "date": "2027-05-16",
    "title": "LOS FASTIDIOS",
-   "detail": "",
+   "detail": "Rude Hi Fi & the Toadville Rockers",
    "url": "https://www.chemiefabrik.info/gigs/15294/",
    "lineup": [
     {
      "name": "LOS FASTIDIOS",
      "info": "Antifashist Oi! / Italien"
+    },
+    {
+     "name": "Rude Hi Fi & the Toadville Rockers",
+     "info": ""
     }
    ],
    "time": "17:00",
@@ -8740,6 +8800,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10538-2027-10-16-fayan@groovestation.de",
+   "date": "2027-10-16",
+   "title": "FAYAN",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-10-16-fayan",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Tante JU",
@@ -9859,6 +9940,58 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4671",
+   "date": "2028-06-23",
+   "title": "Mord im Orientexpress",
+   "detail": "Der Kult-Krimi von Agatha Christie",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/mord-im-orientexpress-der-kult-krimi-von-agatha-christie-alter-schlachthof-dresden-22354908/?affiliate=TUG#tab="
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4670",
+   "date": "2028-06-24",
+   "title": "Mord im Orientexpress",
+   "detail": "Der Kult-Krimi von Agatha Christie",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/mord-im-orientexpress-der-kult-krimi-von-agatha-christie-alter-schlachthof-dresden-22354909/?srsltid=AY6E963RuythoVApsxA2iS05jOrAdaX71WRdAc1C-fWANHRz_Hd6OUyq"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   }
  ]
 }
