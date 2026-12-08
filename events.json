@@ -1,48 +1,6 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "events": [
-  {
-   "club": "GrooveStation",
-   "id": "10289-2026-12-07-kickermontag@groovestation.de",
-   "date": "2026-12-07",
-   "title": "Kickermontag",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-07-kickermontag",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "9515-2026-12-07-paulk@groovestation.de",
-   "date": "2026-12-07",
-   "title": "PaulK",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-07-paulk",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "GrooveStation",
    "id": "10336-2026-12-08-billard-bar@groovestation.de",
@@ -140,8 +98,8 @@
    "detail": "LICHTERKINDER LIVE - Die große Familienparty!",
    "url": "https://www.alter-schlachthof.de/",
    "lineup": [],
-   "time": "15:30",
-   "doors": "15:30",
+   "time": "15:00",
+   "doors": "15:00",
    "start": "16:30",
    "vvk": "",
    "vvk_note": "",
@@ -2534,9 +2492,9 @@
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5736",
    "date": "2027-01-22",
-   "title": "Eazi",
+   "title": "Regio Tales w/ Eazi",
    "detail": "",
-   "url": "https://scheune.org/show/5736/eazi.html",
+   "url": "https://scheune.org/show/5736/regio-tales-w-eazi.html",
    "lineup": [],
    "time": "",
    "doors": "",
@@ -2709,7 +2667,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -3236,7 +3194,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -4123,7 +4081,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -4598,7 +4556,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -5641,7 +5599,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -6640,7 +6598,7 @@
     },
     {
      "name": "Eventim",
-     "url": "http://www.eventim.de"
+     "url": "https://www.eventim.de/event/andre-herzberg-andre-herzberg-band-beatpol-22484375/"
     }
    ],
    "soldout": false,
@@ -7814,7 +7772,7 @@
    "id": "15294",
    "date": "2027-05-16",
    "title": "LOS FASTIDIOS",
-   "detail": "Rude Hi Fi & the Toadville Rockers",
+   "detail": "RUDE HI FI & THE TOADVILLE ROCKERS",
    "url": "https://www.chemiefabrik.info/gigs/15294/",
    "lineup": [
     {
@@ -7822,8 +7780,8 @@
      "info": "Antifashist Oi! / Italien"
     },
     {
-     "name": "Rude Hi Fi & the Toadville Rockers",
-     "info": ""
+     "name": "RUDE HI FI & THE TOADVILLE ROCKERS",
+     "info": "Reggae, Rocksteady, Ska / Dresden"
     }
    ],
    "time": "17:00",

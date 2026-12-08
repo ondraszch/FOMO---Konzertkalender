@@ -309,7 +309,7 @@
  },
  "Alter Schlachthof:4352": {
   "d": {
-   "doors": "15:30",
+   "doors": "15:00",
    "start": "16:30",
    "tickets": [
     {
@@ -1772,7 +1772,7 @@
  "Beatpol:andre-herzberg-band-d": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-01",
+   "f": "2026-12-08",
    "start": "20:00",
    "tickets": [
     {
@@ -1781,7 +1781,7 @@
     },
     {
      "name": "Eventim",
-     "url": "http://www.eventim.de"
+     "url": "https://www.eventim.de/event/andre-herzberg-andre-herzberg-band-beatpol-22484375/"
     }
    ]
   },
@@ -2819,7 +2819,7 @@
  "Beatpol:thorbjorn-risager-the-black-tornado-dk": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-01",
+   "f": "2026-12-08",
    "start": "20:00",
    "tickets": [
     {
@@ -3386,7 +3386,7 @@
   "d": {
    "ak": "15,00 €",
    "doors": "19:00",
-   "f": "2026-12-01",
+   "f": "2026-12-08",
    "start": "20:00"
   },
   "date": "2026-12-20",
@@ -3492,7 +3492,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:30",
-   "f": "2026-12-01",
+   "f": "2026-12-08",
    "start": "20:30",
    "tickets": [
     {
@@ -4049,7 +4049,7 @@
  "Chemiefabrik:15226": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-01",
+   "f": "2026-12-08",
    "start": "20:00",
    "tickets": [
     {
