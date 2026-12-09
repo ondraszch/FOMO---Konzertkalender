@@ -1723,6 +1723,66 @@
   "seen": "2026-12-07",
   "title": "Mord im Orientexpress"
  },
+ "Alter Schlachthof:4673": {
+  "d": {
+   "doors": "19:00",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://www.konzertkasse-dresden.de/event/timon-krause-dresden-alter-schlachthof-2027-tickets-76258.html"
+    }
+   ]
+  },
+  "date": "2027-10-14",
+  "seen": "2026-12-09",
+  "title": "Timon Krause"
+ },
+ "Alter Schlachthof:4674": {
+  "d": {
+   "doors": "19:00",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/one-night-of-dire-straits-tribute-show-alter-schlachthof-dresden-21252967/#tab="
+    }
+   ]
+  },
+  "date": "2027-10-23",
+  "seen": "2026-12-09",
+  "title": "One Night of Dire Straits"
+ },
+ "Alter Schlachthof:4675": {
+  "d": {
+   "doors": "19:00",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/kings-of-floyd-dark-side-tour-alter-schlachthof-dresden-21358154/?affiliate=GMD#tab="
+    }
+   ]
+  },
+  "date": "2027-10-16",
+  "seen": "2026-12-09",
+  "title": "Kings Of Floyd"
+ },
+ "Alter Schlachthof:4677": {
+  "d": {
+   "doors": "19:00",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Die+Musik+von+Hans+Z,Dresden,26.10.2027&sort=d&dd=a&menu=events"
+    }
+   ]
+  },
+  "date": "2027-10-26",
+  "seen": "2026-12-09",
+  "title": "Die Musik von Hans Zimmer"
+ },
  "Beatpol:5702-2": {
   "d": {
    "doors": "20:00",

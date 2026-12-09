@@ -1,48 +1,6 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "events": [
-  {
-   "club": "GrooveStation",
-   "id": "10336-2026-12-08-billard-bar@groovestation.de",
-   "date": "2026-12-08",
-   "title": "Billard & Bar",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-08-billard-bar",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Scheune",
-   "id": "Scheune-Veranstaltungen-5470",
-   "date": "2026-12-08",
-   "title": "Spite House + Prize Horse + Wrong Man + Paper Grit",
-   "detail": "",
-   "url": "https://scheune.org/show/5470/spite-house-prize-horse-wrong-man-paper-grit.html",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4404",
@@ -861,7 +819,7 @@
    "id": "10484",
    "date": "2026-12-18",
    "title": "Weihnachten Ohne Familie",
-   "detail": "FIFFI & THE KIDS, EMPTY PINT AND THE HOT SHOTS, ATRAPPE, WAVEPUNX",
+   "detail": "FIFFI & THE KIDS, EMPTY PINT AND THE HOT SHOTS, WAVEPUNX, ATRAPPE",
    "url": "https://www.chemiefabrik.info/gigs/10484/",
    "lineup": [
     {
@@ -873,12 +831,12 @@
      "info": "Rocksdeady, 2Tone, Reggae / DD"
     },
     {
-     "name": "ATRAPPE",
-     "info": "Garagenpunk / Dresden"
-    },
-    {
      "name": "WAVEPUNX",
      "info": "Punk, Wave / Dresden"
+    },
+    {
+     "name": "ATRAPPE",
+     "info": "Garagenpunk / Dresden"
     }
    ],
    "time": "19:00",
@@ -3136,7 +3094,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Chemiefabrik",
@@ -6046,7 +6004,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -6605,7 +6563,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Chemiefabrik",
@@ -8606,7 +8564,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -8714,6 +8672,32 @@
   },
   {
    "club": "Alter Schlachthof",
+   "id": "4673",
+   "date": "2027-10-14",
+   "title": "Timon Krause",
+   "detail": "HAPPY - Live 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://www.konzertkasse-dresden.de/event/timon-krause-dresden-alter-schlachthof-2027-tickets-76258.html"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
+   "club": "Alter Schlachthof",
    "id": "4475",
    "date": "2027-10-15",
    "title": "Nik P.",
@@ -8758,6 +8742,32 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4675",
+   "date": "2027-10-16",
+   "title": "Kings Of Floyd",
+   "detail": "Dark Side Tour",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/kings-of-floyd-dark-side-tour-alter-schlachthof-dresden-21358154/?affiliate=GMD#tab="
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "GrooveStation",
@@ -8844,6 +8854,32 @@
    "new": false
   },
   {
+   "club": "Alter Schlachthof",
+   "id": "4674",
+   "date": "2027-10-23",
+   "title": "One Night of Dire Straits",
+   "detail": "Tribute Show Tour 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/one-night-of-dire-straits-tribute-show-alter-schlachthof-dresden-21252967/#tab="
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5719",
    "date": "2027-10-23",
@@ -8905,6 +8941,32 @@
    "vvk_note": "",
    "ak": "",
    "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4677",
+   "date": "2027-10-26",
+   "title": "Die Musik von Hans Zimmer",
+   "detail": "The Orchestra Lords of Sounds",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Die+Musik+von+Hans+Z,Dresden,26.10.2027&sort=d&dd=a&menu=events"
+    }
+   ],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -9346,7 +9408,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
