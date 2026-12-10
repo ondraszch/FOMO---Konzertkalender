@@ -1,53 +1,6 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "events": [
-  {
-   "club": "Alter Schlachthof",
-   "id": "4404",
-   "date": "2026-12-09",
-   "title": "Weihnachten bei den Thalbachs",
-   "detail": "Ist wirklich schon wieder Weihnachten?",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "18:00",
-   "doors": "18:00",
-   "start": "19:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Eventim",
-     "url": "https://www.eventim.de/event/katharina-thalbach-weihnachten-bei-familie-thalbach-ist-wirklich-schon-wieder-weihnachten-alter-schlachthof-dresden-21553124/"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10369-2026-12-09-midi-w-souphle-jun-choi@groovestation.de",
-   "date": "2026-12-09",
-   "title": "MiDi w/ Souphlé & Jun Choi",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-09-midi-w-souphle-jun-choi",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4352",
@@ -725,7 +678,7 @@
    "time": "19:00",
    "doors": "19:00",
    "start": "20:00",
-   "vvk": "12,00 €",
+   "vvk": "13,00 €",
    "vvk_note": "zzgl. Gebühren",
    "ak": "15,00 €",
    "tickets": [
@@ -1711,6 +1664,27 @@
   },
   {
    "club": "GrooveStation",
+   "id": "10381-2027-01-04-handreicher-indie@groovestation.de",
+   "date": "2027-01-04",
+   "title": "Handreicher • Indie",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-04-handreicher-indie",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
+   "club": "GrooveStation",
    "id": "10341-2027-01-04-kickermontag@groovestation.de",
    "date": "2027-01-04",
    "title": "Kickermontag",
@@ -1868,9 +1842,9 @@
    "time": "19:00",
    "doors": "19:00",
    "start": "20:00",
-   "vvk": "35,00 €",
+   "vvk": "25,00 €",
    "vvk_note": "zzgl. Gebühren",
-   "ak": "",
+   "ak": "30,00 €",
    "tickets": [
     {
      "name": "TixforGigs",
@@ -1947,9 +1921,9 @@
    "time": "19:00",
    "doors": "19:00",
    "start": "20:00",
-   "vvk": "35,00 €",
+   "vvk": "25,00 €",
    "vvk_note": "zzgl. Gebühren",
-   "ak": "",
+   "ak": "30,00 €",
    "tickets": [
     {
      "name": "TixforGigs",
@@ -1989,6 +1963,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10382-2027-01-11-handreicher-hip-hop-urban@groovestation.de",
+   "date": "2027-01-11",
+   "title": "Handreicher • Hip Hop & Urban",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-11-handreicher-hip-hop-urban",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "GrooveStation",
@@ -2340,6 +2335,27 @@
   },
   {
    "club": "GrooveStation",
+   "id": "10383-2027-01-18-handreicher-pop-singer-songwriter@groovestation.de",
+   "date": "2027-01-18",
+   "title": "Handreicher • Pop & Singer-Songwriter",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-18-handreicher-pop-singer-songwriter",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
+   "club": "GrooveStation",
    "id": "10343-2027-01-18-kickermontag@groovestation.de",
    "date": "2027-01-18",
    "title": "Kickermontag",
@@ -2584,6 +2600,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10384-2027-01-25-handreicher-rock-alternative@groovestation.de",
+   "date": "2027-01-25",
+   "title": "Handreicher • Rock & Alternative",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-25-handreicher-rock-alternative",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "GrooveStation",
@@ -4087,6 +4124,36 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Beatpol",
+   "id": "giant-sand-the-desoto-caucus-us-dk",
+   "date": "2027-02-25",
+   "title": "GIANT SAND & THE DESOTO CAUCUS US/DK",
+   "detail": "",
+   "url": "https://beatpol.de/giant-sand-the-desoto-caucus-us-dk/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/events/giant-sand-desoto-caucus-dresden-EATI182?via=profile:beatpol-dresden-ev-TYWO2Z"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/giant-sand-the-desoto-caucus-beatpol-22511655/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Beatpol",
@@ -6323,6 +6390,37 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Chemiefabrik",
+   "id": "15109",
+   "date": "2027-04-11",
+   "title": "MONSTERS OF LIEDERMACHING",
+   "detail": "",
+   "url": "https://www.chemiefabrik.info/gigs/15109/",
+   "lineup": [
+    {
+     "name": "MONSTERS OF LIEDERMACHING",
+     "info": "Akustik / D"
+    }
+   ],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "30,00 €",
+   "vvk_note": "zzgl. Gebühren",
+   "ak": "38,00 €",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://tixforgigs.shop/de/events/78981"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Tante JU",

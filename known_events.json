@@ -2186,6 +2186,26 @@
   "seen": "2026-11-06",
   "title": "FRONT LINE ASSEMBLY (CAN) + CLOCK DVA (UK)"
  },
+ "Beatpol:giant-sand-the-desoto-caucus-us-dk": {
+  "d": {
+   "doors": "19:00",
+   "f": "2026-12-10",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/events/giant-sand-desoto-caucus-dresden-EATI182?via=profile:beatpol-dresden-ev-TYWO2Z"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/giant-sand-the-desoto-caucus-beatpol-22511655/"
+    }
+   ]
+  },
+  "date": "2027-02-25",
+  "seen": "2026-12-10",
+  "title": "GIANT SAND & THE DESOTO CAUCUS US/DK"
+ },
  "Beatpol:gisbert-zu-knyphausen-d": {
   "d": {
    "doors": "19:00",
@@ -2982,7 +3002,7 @@
  "Chemiefabrik:10063": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -3000,7 +3020,7 @@
   "d": {
    "ak": "30,00 €",
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -3266,7 +3286,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -3332,7 +3352,7 @@
   "d": {
    "ak": "45,00 €",
    "doors": "17:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "18:00",
    "tickets": [
     {
@@ -3372,7 +3392,7 @@
   "d": {
    "ak": "22,00 €",
    "doors": "20:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "21:00",
    "tickets": [
     {
@@ -3393,7 +3413,7 @@
  "Chemiefabrik:10454": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00"
   },
   "date": "2027-05-05",
@@ -3402,8 +3422,9 @@
  },
  "Chemiefabrik:10458": {
   "d": {
+   "ak": "30,00 €",
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -3415,7 +3436,7 @@
      "url": "https://www.saxticket.de/index.php?id_product=3152&id_product_attribute=9654&rewrite=neujahrs-mosh-3&controller=product&fbclid=IwY2xjawSdvlNleHRuA2FlbQIxMABicmlkETFoc0FOWThXZWg1TzFTSm9kc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHq6eVMD6vVY2yc9nOxcrqWbkO6crSEPHk0JitPTBCe1IRlMaCNYIgGdjqhHA_aem_mbtr58pTj0pvhpXni10ysQ#/95-wochenendticket_tagesticket-wochenendticket"
     }
    ],
-   "vvk": "35,00 €",
+   "vvk": "25,00 €",
    "vvk_note": "zzgl. Gebühren"
   },
   "date": "2027-01-08",
@@ -3423,8 +3444,9 @@
  },
  "Chemiefabrik:10459": {
   "d": {
+   "ak": "30,00 €",
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -3436,7 +3458,7 @@
      "url": "https://www.saxticket.de/index.php?id_product=3152&id_product_attribute=9654&rewrite=neujahrs-mosh-3&controller=product&fbclid=IwY2xjawSdvlNleHRuA2FlbQIxMABicmlkETFoc0FOWThXZWg1TzFTSm9kc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHq6eVMD6vVY2yc9nOxcrqWbkO6crSEPHk0JitPTBCe1IRlMaCNYIgGdjqhHA_aem_mbtr58pTj0pvhpXni10ysQ#/95-wochenendticket_tagesticket-wochenendticket"
     }
    ],
-   "vvk": "35,00 €",
+   "vvk": "25,00 €",
    "vvk_note": "zzgl. Gebühren"
   },
   "date": "2027-01-09",
@@ -3482,7 +3504,7 @@
  "Chemiefabrik:10483": {
   "d": {
    "doors": "19:30",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:30"
   },
   "date": "2026-12-11",
@@ -3491,7 +3513,7 @@
  "Chemiefabrik:10484": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00"
   },
   "date": "2026-12-18",
@@ -3530,7 +3552,7 @@
   "d": {
    "ak": "20,00 €",
    "doors": "20:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "21:00",
    "tickets": [
     {
@@ -3624,7 +3646,7 @@
  "Chemiefabrik:15040": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -3642,7 +3664,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "20:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "21:00",
    "tickets": [
     {
@@ -3680,7 +3702,7 @@
  "Chemiefabrik:15052": {
   "d": {
    "doors": "20:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "21:00"
   },
   "date": "2027-02-19",
@@ -3699,7 +3721,7 @@
  "Chemiefabrik:15071": {
   "d": {
    "doors": "20:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "21:00",
    "tickets": [
     {
@@ -3728,7 +3750,7 @@
   "d": {
    "ak": "25 €",
    "doors": "20:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "21:00"
   },
   "date": "2027-01-30",
@@ -3798,7 +3820,7 @@
  "Chemiefabrik:15096": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -3829,7 +3851,7 @@
  },
  "Chemiefabrik:15102": {
   "d": {
-   "f": "2026-12-03"
+   "f": "2026-12-10"
   },
   "date": "2027-07-02",
   "title": "Infos folgen … Open Air Die ART Postpunk, New Wave, Experime"
@@ -3837,7 +3859,7 @@
  "Chemiefabrik:15103": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -3851,11 +3873,30 @@
   "date": "2027-04-16",
   "title": "Infos folgen … THE GOOD THE BAD THE ZUGLY"
  },
+ "Chemiefabrik:15109": {
+  "d": {
+   "ak": "38,00 €",
+   "doors": "18:00",
+   "f": "2026-12-10",
+   "start": "19:00",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://tixforgigs.shop/de/events/78981"
+    }
+   ],
+   "vvk": "30,00 €",
+   "vvk_note": "zzgl. Gebühren"
+  },
+  "date": "2027-04-11",
+  "seen": "2026-12-10",
+  "title": "MONSTERS OF LIEDERMACHING"
+ },
  "Chemiefabrik:15114": {
   "d": {
    "ak": "20,00 €",
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -3874,7 +3915,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -3945,7 +3986,7 @@
   "d": {
    "ak": "27,00 €",
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -3963,7 +4004,7 @@
   "d": {
    "ak": "35,00 €",
    "doors": "18:30",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "19:30",
    "tickets": [
     {
@@ -3994,7 +4035,7 @@
   "d": {
    "ak": "28,00 €",
    "doors": "20:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "21:00",
    "tickets": [
     {
@@ -4015,7 +4056,7 @@
  "Chemiefabrik:15187": {
   "d": {
    "doors": "15:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "16:00",
    "tickets": [
     {
@@ -4055,7 +4096,7 @@
  "Chemiefabrik:15199": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "19:30",
    "tickets": [
     {
@@ -4073,7 +4114,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -4091,7 +4132,7 @@
   "d": {
    "ak": "20,00 €",
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -4139,7 +4180,7 @@
   "d": {
    "ak": "15,00 €",
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -4147,7 +4188,7 @@
      "url": "https://www.tixforgigs.com/Event/77003"
     }
    ],
-   "vvk": "12,00 €",
+   "vvk": "13,00 €",
    "vvk_note": "zzgl. Gebühren"
   },
   "date": "2026-12-17",
@@ -4156,7 +4197,7 @@
  "Chemiefabrik:15248": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -4191,7 +4232,7 @@
   "d": {
    "ak": "38,00 €",
    "doors": "20:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "21:00",
    "tickets": [
     {
@@ -4209,7 +4250,7 @@
  "Chemiefabrik:15264": {
   "d": {
    "doors": "20:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "21:00",
    "tickets": [
     {
@@ -4242,7 +4283,7 @@
   "d": {
    "ak": "21,00 €",
    "doors": "19:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "20:00",
    "tickets": [
     {
@@ -4261,7 +4302,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "18:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "19:00"
   },
   "date": "2026-12-13",
@@ -4270,7 +4311,7 @@
  },
  "Chemiefabrik:15293": {
   "d": {
-   "f": "2026-12-03"
+   "f": "2026-12-10"
   },
   "date": "2027-05-15",
   "seen": "2026-11-05",
@@ -4319,7 +4360,7 @@
  },
  "Chemiefabrik:15305": {
   "d": {
-   "f": "2026-12-03"
+   "f": "2026-12-10"
   },
   "date": "2027-02-07",
   "seen": "2026-12-03",
@@ -4328,7 +4369,7 @@
  "Chemiefabrik:15334": {
   "d": {
    "doors": "20:00",
-   "f": "2026-12-03",
+   "f": "2026-12-10",
    "start": "21:00",
    "tickets": [
     {
@@ -4937,6 +4978,26 @@
   "date": "2027-05-29",
   "seen": "2026-12-03",
   "title": "Tusker"
+ },
+ "GrooveStation:10381-2027-01-04-handreicher-indie@groovestation.de": {
+  "date": "2027-01-04",
+  "seen": "2026-12-10",
+  "title": "Handreicher • Indie"
+ },
+ "GrooveStation:10382-2027-01-11-handreicher-hip-hop-urban@groovestation.de": {
+  "date": "2027-01-11",
+  "seen": "2026-12-10",
+  "title": "Handreicher • Hip Hop & Urban"
+ },
+ "GrooveStation:10383-2027-01-18-handreicher-pop-singer-songwriter@groovestation.de": {
+  "date": "2027-01-18",
+  "seen": "2026-12-10",
+  "title": "Handreicher • Pop & Singer-Songwriter"
+ },
+ "GrooveStation:10384-2027-01-25-handreicher-rock-alternative@groovestation.de": {
+  "date": "2027-01-25",
+  "seen": "2026-12-10",
+  "title": "Handreicher • Rock & Alternative"
  },
  "GrooveStation:10537-2027-11-27-amewu@groovestation.de": {
   "date": "2027-11-27",
