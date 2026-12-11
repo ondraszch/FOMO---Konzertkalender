@@ -1,142 +1,6 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "events": [
-  {
-   "club": "Alter Schlachthof",
-   "id": "4352",
-   "date": "2026-12-10",
-   "title": "LICHTERKINDER",
-   "detail": "LICHTERKINDER LIVE - Die große Familienparty!",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "15:00",
-   "doors": "15:00",
-   "start": "16:30",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Mawi Concert",
-     "url": "https://www.mawi-concert.de/konzerte/lichterkinder-mitmach-konzerte-2026-dresden-2026-12-10-e27244-v387958"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Beatpol",
-   "id": "sarah-lesch-d-2",
-   "date": "2026-12-10",
-   "title": "SARAH LESCH D",
-   "detail": "",
-   "url": "https://beatpol.de/sarah-lesch-d-2/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Chemiefabrik",
-   "id": "15199",
-   "date": "2026-12-10",
-   "title": "LAUT MUSIKVIDEOS GUCKEN #5",
-   "detail": "",
-   "url": "https://www.chemiefabrik.info/gigs/15199/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "19:30",
-   "vvk": "5,90 €",
-   "vvk_note": "zzgl. Gebühren",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Rausgegangen",
-     "url": "https://l.facebook.com/l.php?u=https%3A%2F%2Frausgegangen.de%2Fevents%2Flaut-musikvideos-gucken-5-0%2F&h=AUCZ7dALxgw1Tvu2QD3k6L2-R-j6MP0uYVmiqz_E81kbR0b1RwV3yJdVdE-5Xeu-iifUAJRgtExwuu0mlYLkxaO0YFnzmM2hr7K17ZFuffdUD53eFIAk4JCsm8YSDdMvEeydveZmeNdUsamMn0lXbXc-pUhvDTRrThr6wc88dVzSVvXnf0J2Ug&__tn__=q&c[0]=AUCPNzkCC0OyhTtjJnlezkHp88gMnCBDfVs3qIy7FSBMATLsZtvZNhXSqQv47rAqLP2ag0B6zZ9ovgLWdFMeT9Rfv7wi6Nm2pKTVcjSrJ6ICGOglZx5pQe2u6VWnXIAfddQLmJjXfyxs3koHBKvL6TxK3UG0_cPR2wU"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10337-2026-12-10-billard-bar@groovestation.de",
-   "date": "2026-12-10",
-   "title": "Billard & Bar",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-10-billard-bar",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Scheune",
-   "id": "Scheune-Veranstaltungen-5396",
-   "date": "2026-12-10",
-   "title": "Ana Lucia",
-   "detail": "",
-   "url": "https://scheune.org/show/5396/ana-lucia.html",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Scheune",
-   "id": "Scheune-Veranstaltungen-5603",
-   "date": "2026-12-10",
-   "title": "Sax Royal - Die Dresdner Lesebühne",
-   "detail": "",
-   "url": "https://scheune.org/show/5603/sax-royal-die-dresdner-lesebhne.html",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4167",
@@ -253,6 +117,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Tante JU",
+   "id": "drunken-masters",
+   "date": "2026-12-11",
+   "title": "Drunken Masters",
+   "detail": "Electronic, HipHop & Black · VVK 34,30€",
+   "url": "https://beta.tanteju.com/konzerte/drunken-masters/",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "34,30€",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": true,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",
@@ -886,7 +771,7 @@
    "club": "Chemiefabrik",
    "id": "10354",
    "date": "2026-12-19",
-   "title": "LUMPENPACK #4: SKINSECTS, STREET HAMMER, CARRY NO BANNERS,RASIERAPPARAT",
+   "title": "LUMPENPACK #4",
    "detail": "SKINSECTS, STREET HAMMER, CARRY NO BANNERS, RASIERAPPARAT",
    "url": "https://www.chemiefabrik.info/gigs/10354/",
    "lineup": [
@@ -1595,6 +1480,27 @@
    "new": false
   },
   {
+   "club": "Chemiefabrik",
+   "id": "15309",
+   "date": "2026-12-31",
+   "title": "Hang the Dj",
+   "detail": "",
+   "url": "https://www.chemiefabrik.info/gigs/15309/",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "GrooveStation",
    "id": "10321-2026-12-31-silvester@groovestation.de",
    "date": "2026-12-31",
@@ -1614,6 +1520,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10542-2027-01-01-billard-bar@groovestation.de",
+   "date": "2027-01-01",
+   "title": "Billard & Bar",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-01-billard-bar",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "GrooveStation",
@@ -1864,6 +1791,27 @@
    "new": false
   },
   {
+   "club": "GrooveStation",
+   "id": "10543-2027-01-08-best-of-2026-w-ms-lightning@groovestation.de",
+   "date": "2027-01-08",
+   "title": "BEST OF 2026 w/ Ms. Lightning",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-08-best-of-2026-w-ms-lightning",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Alter Schlachthof",
    "id": "4288",
    "date": "2027-01-09",
@@ -1942,6 +1890,30 @@
    ],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10544-2027-01-09-alternative-block-party@groovestation.de",
+   "date": "2027-01-09",
+   "title": "Alternative Block Party",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-09-alternative-block-party",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "metal",
+    "punk"
+   ],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Scheune",
@@ -2376,6 +2348,48 @@
    "new": false
   },
   {
+   "club": "GrooveStation",
+   "id": "10547-2027-01-19-billard-bar@groovestation.de",
+   "date": "2027-01-19",
+   "title": "Billard & Bar",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-19-billard-bar",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10548-2027-01-21-cantine-band-sucht-saengerinnen@groovestation.de",
+   "date": "2027-01-21",
+   "title": "Cantine - Band sucht Sänger*innen!",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-21-cantine-band-sucht-saengerinnen",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5467",
    "date": "2027-01-21",
@@ -2513,7 +2527,7 @@
    "club": "Chemiefabrik",
    "id": "15115",
    "date": "2027-01-23",
-   "title": "KNIFE – GAME OVER – CATBREATH - GÖLTZSCH",
+   "title": "KNIFE+GAME OVER+CATBREATH+GÖLTZSCH",
    "detail": "KNIFE, GAME OVER, CATBREATH, GÖLTZSCH",
    "url": "https://www.chemiefabrik.info/gigs/15115/",
    "lineup": [
@@ -2644,6 +2658,27 @@
    "new": false
   },
   {
+   "club": "GrooveStation",
+   "id": "10550-2027-01-26-billard-bar@groovestation.de",
+   "date": "2027-01-26",
+   "title": "Billard & Bar",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-26-billard-bar",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5498",
    "date": "2027-01-26",
@@ -2731,6 +2766,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10551-2027-01-28-billard-bar@groovestation.de",
+   "date": "2027-01-28",
+   "title": "Billard & Bar",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-28-billard-bar",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Scheune",
@@ -2826,6 +2882,27 @@
    "new": false
   },
   {
+   "club": "GrooveStation",
+   "id": "10552-2027-01-29-die-90er-party@groovestation.de",
+   "date": "2027-01-29",
+   "title": "Die 90er Party",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-29-die-90er-party",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Tante JU",
    "id": "tim-peters",
    "date": "2027-01-29",
@@ -2900,7 +2977,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Club Puschkin",
@@ -2922,6 +2999,29 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10553-2027-01-30-farewell-youth-party@groovestation.de",
+   "date": "2027-01-30",
+   "title": "Farewell Youth Party",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-30-farewell-youth-party",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "GrooveStation",
@@ -3218,6 +3318,27 @@
    "new": false
   },
   {
+   "club": "Chemiefabrik",
+   "id": "15308",
+   "date": "2027-02-05",
+   "title": "Termin",
+   "detail": "",
+   "url": "https://www.chemiefabrik.info/gigs/15308/",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Tante JU",
    "id": "bad-company-legacy-feat-dave-colwell-robert-hart",
    "date": "2027-02-05",
@@ -3263,6 +3384,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Chemiefabrik",
+   "id": "15165",
+   "date": "2027-02-06",
+   "title": "Termin",
+   "detail": "",
+   "url": "https://www.chemiefabrik.info/gigs/15165/",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Scheune",
@@ -3319,6 +3461,27 @@
     "hardcore",
     "punk"
    ],
+   "cancelled": false,
+   "new": false
+  },
+  {
+   "club": "Scheune",
+   "id": "Scheune-Veranstaltungen-5783",
+   "date": "2027-02-07",
+   "title": "Glitzerkids",
+   "detail": "",
+   "url": "https://scheune.org/show/5783/glitzerkids.html",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
    "cancelled": false,
    "new": true
   },
@@ -5939,6 +6102,39 @@
    "new": false
   },
   {
+   "club": "Chemiefabrik",
+   "id": "15137",
+   "date": "2027-04-03",
+   "title": "FREUNDE DER ITALIENISCHEN OPER",
+   "detail": "",
+   "url": "https://www.chemiefabrik.info/gigs/15137/",
+   "lineup": [
+    {
+     "name": "FREUNDE DER ITALIENISCHEN OPER",
+     "info": "Dark Wave, Postpunk, Indierock, Chanson Noir / Dresden"
+    }
+   ],
+   "time": "20:00",
+   "doors": "20:00",
+   "start": "21:00",
+   "vvk": "27,00 €",
+   "vvk_note": "zzgl. Gebühren",
+   "ak": "30,00 €",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://tixforgigs.shop/de/events/79095"
+    }
+   ],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "GrooveStation",
    "id": "10368-2027-04-03-teenage-dream@groovestation.de",
    "date": "2027-04-03",
@@ -6129,7 +6325,7 @@
    "club": "Chemiefabrik",
    "id": "15284",
    "date": "2027-04-08",
-   "title": "TIME X HEIST + MODERN GUILT + CLEARXCUT",
+   "title": "TIME X HEIST - MODERN GUILT - CLEARXCUT",
    "detail": "TIME X HEIST, MODERN GUILT, CLEARXCUT",
    "url": "https://www.chemiefabrik.info/gigs/15284/",
    "lineup": [
@@ -6164,7 +6360,7 @@
     "hardcore"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -7908,7 +8104,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -7960,7 +8156,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -8033,7 +8229,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -8562,6 +8758,27 @@
    "new": false
   },
   {
+   "club": "GrooveStation",
+   "id": "10554-2027-09-17-rokko-weissensee-blend@groovestation.de",
+   "date": "2027-09-17",
+   "title": "Rokko Weissensee & Blend",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-09-17-rokko-weissensee-blend",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Alter Schlachthof",
    "id": "4496",
    "date": "2027-09-18",
@@ -8741,6 +8958,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Tante JU",
+   "id": "physical-graffiti-2027",
+   "date": "2027-10-09",
+   "title": "PHYSICAL GRAFFITI",
+   "detail": "Jazz & Blues, Hard & Heavy · VB 35,00 € · VVK 30,00 €",
+   "url": "https://beta.tanteju.com/konzerte/physical-graffiti-2027/",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "30,00 €",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",
@@ -8931,6 +9169,27 @@
    "new": false
   },
   {
+   "club": "Tante JU",
+   "id": "stoppok-solo",
+   "date": "2027-10-18",
+   "title": "STOPPOK SOLO",
+   "detail": "Jazz & Blues, Indie & Rock",
+   "url": "https://beta.tanteju.com/konzerte/stoppok-solo/",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "GrooveStation",
    "id": "10323-2027-10-21-tonbandgeraet@groovestation.de",
    "date": "2027-10-21",
@@ -8996,7 +9255,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -9608,6 +9867,27 @@
    "new": true
   },
   {
+   "club": "Tante JU",
+   "id": "manntra-2",
+   "date": "2027-11-25",
+   "title": "Manntra",
+   "detail": "Indie & Rock, Hard & Heavy · VVK 34,95 €",
+   "url": "https://beta.tanteju.com/konzerte/manntra-2/",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "34,95 €",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Alter Schlachthof",
    "id": "4552",
    "date": "2027-11-26",
@@ -9894,6 +10174,32 @@
   },
   {
    "club": "Alter Schlachthof",
+   "id": "4681",
+   "date": "2027-12-19",
+   "title": "Subway To Sally's Eisheilige Nacht 2027",
+   "detail": "Lumpen, Laster, Lichterglanz!",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "17:00",
+   "doors": "17:00",
+   "start": "18:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/subway-to-sally-eisheilige-nacht-2027-alter-schlachthof-dresden-22520432/"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
+   "club": "Alter Schlachthof",
    "id": "4669",
    "date": "2028-02-05",
    "title": "Eure Mütter",
@@ -9912,6 +10218,27 @@
      "url": "https://agentour-ticketshop.reservix.de/p/reservix/event/2650445"
     }
    ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
+   "club": "Tante JU",
+   "id": "henrik-freischlader",
+   "date": "2028-02-18",
+   "title": "Henrik Freischlader",
+   "detail": "Jazz & Blues, Indie & Rock · VVK 30,00 €",
+   "url": "https://beta.tanteju.com/konzerte/henrik-freischlader/",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "30,00 €",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -10032,6 +10359,32 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4676",
+   "date": "2028-03-18",
+   "title": "Camouflage",
+   "detail": "UNDARK",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Camouflage,Dresden,18.03.2028&sort=d&dd=a&menu=events"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",

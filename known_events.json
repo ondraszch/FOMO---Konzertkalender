@@ -1768,6 +1768,21 @@
   "seen": "2026-12-09",
   "title": "Kings Of Floyd"
  },
+ "Alter Schlachthof:4676": {
+  "d": {
+   "doors": "19:00",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "Konzertkasse Dresden",
+     "url": "https://konzertkasse-dresden.de/?search=Camouflage,Dresden,18.03.2028&sort=d&dd=a&menu=events"
+    }
+   ]
+  },
+  "date": "2028-03-18",
+  "seen": "2026-12-11",
+  "title": "Camouflage"
+ },
  "Alter Schlachthof:4677": {
   "d": {
    "doors": "19:00",
@@ -1782,6 +1797,21 @@
   "date": "2027-10-26",
   "seen": "2026-12-09",
   "title": "Die Musik von Hans Zimmer"
+ },
+ "Alter Schlachthof:4681": {
+  "d": {
+   "doors": "17:00",
+   "start": "18:00",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/subway-to-sally-eisheilige-nacht-2027-alter-schlachthof-dresden-22520432/"
+    }
+   ]
+  },
+  "date": "2027-12-19",
+  "seen": "2026-12-11",
+  "title": "Subway To Sally's Eisheilige Nacht 2027"
  },
  "Beatpol:5702-2": {
   "d": {
@@ -3523,7 +3553,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:00",
-   "f": "2026-12-04",
+   "f": "2026-12-11",
    "start": "20:00",
    "tickets": [
     {
@@ -3842,7 +3872,7 @@
   "d": {
    "ak": "20,00 €",
    "doors": "19:00",
-   "f": "2026-12-04",
+   "f": "2026-12-11",
    "start": "20:00"
   },
   "date": "2027-01-16",
@@ -3933,10 +3963,6 @@
   "date": "2027-01-23",
   "title": "Dark Gospel Over Germany KNIFE Speed-Metal / D GAME OVER Thr"
  },
- "Chemiefabrik:15118": {
-  "date": "2026-10-11",
-  "title": "INTEGRITY Hardcore Ringworm Hardcore World I Hate Hardcore"
- },
  "Chemiefabrik:15129": {
   "d": {
    "ak": "25,00 €",
@@ -3981,6 +4007,25 @@
   "date": "2027-03-12",
   "seen": "2026-11-02",
   "title": "PESTPOCKEN • RAWSIDE • DORFTERROR"
+ },
+ "Chemiefabrik:15137": {
+  "d": {
+   "ak": "30,00 €",
+   "doors": "20:00",
+   "f": "2026-12-11",
+   "start": "21:00",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://tixforgigs.shop/de/events/79095"
+    }
+   ],
+   "vvk": "27,00 €",
+   "vvk_note": "zzgl. Gebühren"
+  },
+  "date": "2027-04-03",
+  "seen": "2026-12-11",
+  "title": "FREUNDE DER ITALIENISCHEN OPER"
  },
  "Chemiefabrik:15141": {
   "d": {
@@ -4052,6 +4097,14 @@
   },
   "date": "2027-03-06",
   "title": "spielen The ADVERTS, das Useless Album und viel mehr!!! TV S"
+ },
+ "Chemiefabrik:15165": {
+  "d": {
+   "f": "2026-12-11"
+  },
+  "date": "2027-02-06",
+  "seen": "2026-12-11",
+  "title": "Termin"
  },
  "Chemiefabrik:15187": {
   "d": {
@@ -4365,6 +4418,22 @@
   "date": "2027-02-07",
   "seen": "2026-12-03",
   "title": "One Step Closer + Turn of Phrase + Never Yours"
+ },
+ "Chemiefabrik:15308": {
+  "d": {
+   "f": "2026-12-11"
+  },
+  "date": "2027-02-05",
+  "seen": "2026-12-11",
+  "title": "Termin"
+ },
+ "Chemiefabrik:15309": {
+  "d": {
+   "f": "2026-12-11"
+  },
+  "date": "2026-12-31",
+  "seen": "2026-12-11",
+  "title": "Hang the Dj"
  },
  "Chemiefabrik:15334": {
   "d": {
@@ -5019,6 +5088,56 @@
   "seen": "2026-12-05",
   "title": "GlenGang 030"
  },
+ "GrooveStation:10542-2027-01-01-billard-bar@groovestation.de": {
+  "date": "2027-01-01",
+  "seen": "2026-12-11",
+  "title": "Billard & Bar"
+ },
+ "GrooveStation:10543-2027-01-08-best-of-2026-w-ms-lightning@groovestation.de": {
+  "date": "2027-01-08",
+  "seen": "2026-12-11",
+  "title": "BEST OF 2026 w/ Ms. Lightning"
+ },
+ "GrooveStation:10544-2027-01-09-alternative-block-party@groovestation.de": {
+  "date": "2027-01-09",
+  "seen": "2026-12-11",
+  "title": "Alternative Block Party"
+ },
+ "GrooveStation:10547-2027-01-19-billard-bar@groovestation.de": {
+  "date": "2027-01-19",
+  "seen": "2026-12-11",
+  "title": "Billard & Bar"
+ },
+ "GrooveStation:10548-2027-01-21-cantine-band-sucht-saengerinnen@groovestation.de": {
+  "date": "2027-01-21",
+  "seen": "2026-12-11",
+  "title": "Cantine - Band sucht Sänger*innen!"
+ },
+ "GrooveStation:10550-2027-01-26-billard-bar@groovestation.de": {
+  "date": "2027-01-26",
+  "seen": "2026-12-11",
+  "title": "Billard & Bar"
+ },
+ "GrooveStation:10551-2027-01-28-billard-bar@groovestation.de": {
+  "date": "2027-01-28",
+  "seen": "2026-12-11",
+  "title": "Billard & Bar"
+ },
+ "GrooveStation:10552-2027-01-29-die-90er-party@groovestation.de": {
+  "date": "2027-01-29",
+  "seen": "2026-12-11",
+  "title": "Die 90er Party"
+ },
+ "GrooveStation:10553-2027-01-30-farewell-youth-party@groovestation.de": {
+  "date": "2027-01-30",
+  "seen": "2026-12-11",
+  "title": "Farewell Youth Party"
+ },
+ "GrooveStation:10554-2027-09-17-rokko-weissensee-blend@groovestation.de": {
+  "date": "2027-09-17",
+  "seen": "2026-12-11",
+  "title": "Rokko Weissensee & Blend"
+ },
  "GrooveStation:9385-2026-10-25-leftovers@groovestation.de": {
   "date": "2026-10-25",
   "title": "LEFTOVERS"
@@ -5554,6 +5673,11 @@
   "seen": "2026-12-04",
   "title": "Dancing with Myself"
  },
+ "Scheune:Scheune-Veranstaltungen-5783": {
+  "date": "2027-02-07",
+  "seen": "2026-12-11",
+  "title": "Glitzerkids"
+ },
  "Tante JU:and-one": {
   "d": {
    "vvk": "42,75 €"
@@ -5567,6 +5691,14 @@
   },
   "date": "2027-02-05",
   "title": "BAD COMPANY Legacy feat. Dave Colwell & Robert Hart"
+ },
+ "Tante JU:drunken-masters": {
+  "d": {
+   "vvk": "34,30€"
+  },
+  "date": "2026-12-11",
+  "seen": "2026-12-11",
+  "title": "Drunken Masters"
  },
  "Tante JU:focus": {
   "d": {
@@ -5596,6 +5728,14 @@
   "date": "2028-02-19",
   "title": "Frida Gold"
  },
+ "Tante JU:henrik-freischlader": {
+  "d": {
+   "vvk": "30,00 €"
+  },
+  "date": "2028-02-18",
+  "seen": "2026-12-11",
+  "title": "Henrik Freischlader"
+ },
  "Tante JU:joe-a-tribute-to-cocker-2027": {
   "d": {
    "vvk": "25,00 €"
@@ -5624,6 +5764,14 @@
   "date": "2027-06-19",
   "title": "LIFT Rockballaden"
  },
+ "Tante JU:manntra-2": {
+  "d": {
+   "vvk": "34,95 €"
+  },
+  "date": "2027-11-25",
+  "seen": "2026-12-11",
+  "title": "Manntra"
+ },
  "Tante JU:martin-kohlstedt": {
   "d": {
    "vvk": "50,50€"
@@ -5634,6 +5782,14 @@
  "Tante JU:mytallica-deutschlands-gefragteste-metallica-tribute-show": {
   "date": "2027-02-13",
   "title": "MY’TALLICA | Deutschlands gefragteste Metallica Tribute Show"
+ },
+ "Tante JU:physical-graffiti-2027": {
+  "d": {
+   "vvk": "30,00 €"
+  },
+  "date": "2027-10-09",
+  "seen": "2026-12-11",
+  "title": "PHYSICAL GRAFFITI"
  },
  "Tante JU:pulse-the-best-of-pink-floyd-2026": {
   "d": {
@@ -5669,6 +5825,11 @@
   },
   "date": "2027-01-16",
   "title": "Seattle Grunge Evening & friends"
+ },
+ "Tante JU:stoppok-solo": {
+  "date": "2027-10-18",
+  "seen": "2026-12-11",
+  "title": "STOPPOK SOLO"
  },
  "Tante JU:the-jailbreakers-the-early-years-of-ac-dc-2026": {
   "d": {
