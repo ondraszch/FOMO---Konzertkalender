@@ -2277,7 +2277,7 @@
  "Beatpol:gothminister-nor": {
   "d": {
    "doors": "18:00",
-   "f": "2026-12-05",
+   "f": "2026-12-12",
    "genre_words": [
     "metal"
    ],
@@ -4127,7 +4127,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:00",
-   "f": "2026-12-05",
+   "f": "2026-12-12",
    "start": "20:00",
    "tickets": [
     {
@@ -4374,7 +4374,7 @@
   "d": {
    "ak": "17,00 €",
    "doors": "17:00",
-   "f": "2026-12-05",
+   "f": "2026-12-12",
    "start": "18:00",
    "tickets": [
     {
@@ -4622,10 +4622,6 @@
  "GrooveStation:10279-2026-10-31-halloween-special@groovestation.de": {
   "date": "2026-10-31",
   "title": "Halloween Special"
- },
- "GrooveStation:10281-2026-10-12-kickermontag@groovestation.de": {
-  "date": "2026-10-12",
-  "title": "Kickermontag"
  },
  "GrooveStation:10282-2026-10-19-kickermontag@groovestation.de": {
   "date": "2026-10-19",

@@ -1,144 +1,6 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "events": [
-  {
-   "club": "Alter Schlachthof",
-   "id": "4167",
-   "date": "2026-12-11",
-   "title": "Markus Krebs",
-   "detail": "\"DAS BESTE AUS 15 JAHREN\" Das Beste aus 6 Live Programmen",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Ticketmaster",
-     "url": "https://www.ticketmaster.de/event/15-jahre-markus-krebs-das-beste-aus-6-live-programmen-tickets/1358812419"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Beatpol",
-   "id": "greenleaf-s",
-   "date": "2026-12-11",
-   "title": "GREENLEAF S",
-   "detail": "",
-   "url": "https://beatpol.de/greenleaf-s/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Loveyourartist",
-     "url": "https://loveyourartist.com/de/profiles/beatpol-dresden-ev-TYWO2Z/events/greenleaf-dresden-VDRH0K"
-    },
-    {
-     "name": "Eventim",
-     "url": "https://www.eventim.de/event/greenleaf-bait-tackle-tour-2026-beatpol-21876134/"
-    }
-   ],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "sludge",
-    "stoner"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Chemiefabrik",
-   "id": "10483",
-   "date": "2026-12-11",
-   "title": "11. Heartbreakgeburtstag",
-   "detail": "UNIVERSUM, S.U.G.A.R., BUNTSPETCHEN",
-   "url": "https://www.chemiefabrik.info/gigs/10483/",
-   "lineup": [
-    {
-     "name": "UNIVERSUM",
-     "info": "Heavy Metal / Dresden"
-    },
-    {
-     "name": "S.U.G.A.R.",
-     "info": "Garage Proto-Punk / Berlin"
-    },
-    {
-     "name": "BUNTSPETCHEN",
-     "info": "Heartbreak Allstars / Dresden"
-    }
-   ],
-   "time": "19:30",
-   "doors": "19:30",
-   "start": "20:30",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "metal",
-    "punk"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10274-2026-12-11-teenage-dream@groovestation.de",
-   "date": "2026-12-11",
-   "title": "Teenage Dream",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-11-teenage-dream",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Tante JU",
-   "id": "drunken-masters",
-   "date": "2026-12-11",
-   "title": "Drunken Masters",
-   "detail": "Electronic, HipHop & Black · VVK 34,30€",
-   "url": "https://beta.tanteju.com/konzerte/drunken-masters/",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "34,30€",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": true,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": true
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4299",
@@ -230,30 +92,6 @@
    "hit": true,
    "hits": [
     "punk"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Club Puschkin",
-   "id": "darvaza-merrimack-helleruin-detresse",
-   "date": "2026-12-12",
-   "title": "Darvaza + Merrimack + Helleruin + Détresse",
-   "detail": "Konzerte",
-   "url": "https://www.clubpuschkin.de/events/darvaza-merrimack-helleruin-detresse/",
-   "lineup": [],
-   "time": "20:00",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "metal",
-    "blackmetal"
    ],
    "cancelled": false,
    "new": false
@@ -2495,7 +2333,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -3425,7 +3263,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Chemiefabrik",
@@ -7783,7 +7621,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Beatpol",
@@ -8849,7 +8687,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Beatpol",
@@ -9582,7 +9420,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -9864,7 +9702,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Tante JU",
