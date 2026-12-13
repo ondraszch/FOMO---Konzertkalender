@@ -4266,7 +4266,7 @@
  "Chemiefabrik:15254": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-06",
+   "f": "2026-12-13",
    "start": "20:00",
    "tickets": [
     {
@@ -4666,10 +4666,6 @@
  "GrooveStation:10292-2026-12-28-kickermontag@groovestation.de": {
   "date": "2026-12-28",
   "title": "Kickermontag"
- },
- "GrooveStation:10296-2026-10-13-billard-bar@groovestation.de": {
-  "date": "2026-10-13",
-  "title": "Billard & Bar"
  },
  "GrooveStation:10297-2026-10-15-billard-bar@groovestation.de": {
   "date": "2026-10-15",

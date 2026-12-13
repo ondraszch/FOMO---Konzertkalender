@@ -1,164 +1,6 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "events": [
-  {
-   "club": "Alter Schlachthof",
-   "id": "4299",
-   "date": "2026-12-12",
-   "title": "STAUBKIND",
-   "detail": "10 Jahre - Ein Weihnachtsabend Besinnliche Geschichten & weihnachtliche Musik |",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "16:00",
-   "doors": "16:00",
-   "start": "17:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=STAUBKIND,Dresden,12.12.2026&sort=d&dd=a&menu=events"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Beatpol",
-   "id": "kadavar-d",
-   "date": "2026-12-12",
-   "title": "KADAVAR D",
-   "detail": "",
-   "url": "https://beatpol.de/kadavar-d/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Eventim",
-     "url": "http://www.eventim.de/event/kadavar-beatpol-21914020/"
-    }
-   ],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "doom"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Chemiefabrik",
-   "id": "15040",
-   "date": "2026-12-12",
-   "title": "Abschiedskonzert - SEVENTH FLOOR",
-   "detail": "SEVENTH FLOOR, 5RAUMFENSTER, VIRUNUM",
-   "url": "https://www.chemiefabrik.info/gigs/15040/",
-   "lineup": [
-    {
-     "name": "SEVENTH FLOOR",
-     "info": "Indie/Punk / Dresden"
-    },
-    {
-     "name": "5RAUMFENSTER",
-     "info": "Indie Rock / Leipzig"
-    },
-    {
-     "name": "VIRUNUM",
-     "info": "Indie Pop / Dresden"
-    }
-   ],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "18,00 €",
-   "vvk_note": "zzgl. Gebühren",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "TixforGigs",
-     "url": "https://www.tixforgigs.com/Event/76023"
-    }
-   ],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "punk"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10270-2026-12-12-newdef-jam-vol-11@groovestation.de",
-   "date": "2026-12-12",
-   "title": "NewDEF Jam Vol. 11",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-12-newdef-jam-vol-11",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Scheune",
-   "id": "Scheune-Veranstaltungen-5728",
-   "date": "2026-12-12",
-   "title": "Dancing with Myself",
-   "detail": "",
-   "url": "https://scheune.org/show/5728/dancing-with-myself.html",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Tante JU",
-   "id": "the-jailbreakers-the-early-years-of-ac-dc-2026",
-   "date": "2026-12-12",
-   "title": "The Jailbreakers | The early years of AC/DC",
-   "detail": "Indie & Rock, Hard & Heavy · VB 30,00 € · VVK 25,00 €",
-   "url": "https://beta.tanteju.com/konzerte/the-jailbreakers-the-early-years-of-ac-dc-2026/",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "25,00 €",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4277",
@@ -7086,7 +6928,7 @@
     "metal"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Chemiefabrik",
@@ -9140,7 +8982,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -10060,7 +9902,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Tante JU",
