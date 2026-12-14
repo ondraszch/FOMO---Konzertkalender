@@ -1,85 +1,6 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "events": [
-  {
-   "club": "Alter Schlachthof",
-   "id": "4277",
-   "date": "2026-12-13",
-   "title": "Gerhard Schöne und Musikanten",
-   "detail": "Schattenspiel Therese Thomaschke Zum letzten Mal: „Könige aus Morgenland“",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "14:00",
-   "doors": "14:00",
-   "start": "15:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Gerhard+Sch%C3%B6ne+und+,Dresden,13.12.2026&sort=d&dd=a&menu=events"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Chemiefabrik",
-   "id": "15287",
-   "date": "2026-12-13",
-   "title": "AMBUSH + JAWBREAKER",
-   "detail": "AMBUSH, JAWBREAKER",
-   "url": "https://www.chemiefabrik.info/gigs/15287/",
-   "lineup": [
-    {
-     "name": "AMBUSH",
-     "info": "Heavy Metal / Schweden"
-    },
-    {
-     "name": "JAWBREAKER",
-     "info": "Heavy Metal / Tschechien"
-    }
-   ],
-   "time": "18:00",
-   "doors": "18:00",
-   "start": "19:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "25,00 €",
-   "tickets": [],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "metal"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10320-2026-12-13-groovequiz-weihnachts-edition@groovestation.de",
-   "date": "2026-12-13",
-   "title": "GrooveQuiz – Weihnachts Edition",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-13-groovequiz-weihnachts-edition",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4321",
@@ -638,8 +559,8 @@
    "club": "Chemiefabrik",
    "id": "10465",
    "date": "2026-12-20",
-   "title": "Weihnachtskonzert",
-   "detail": "Gaffa Ghandi, Gavial",
+   "title": "GAFFA GHANDI + GAVIAL + GRANATEZE",
+   "detail": "Gaffa Ghandi, Gavial, Granateze",
    "url": "https://www.chemiefabrik.info/gigs/10465/",
    "lineup": [
     {
@@ -649,9 +570,13 @@
     {
      "name": "Gavial",
      "info": "Psychedelic Rock / Dresden/Leipzig"
+    },
+    {
+     "name": "Granateze",
+     "info": "Garage Pop / Dresden"
     }
    ],
-   "time": "19:00",
+   "time": "18:00",
    "doors": "19:00",
    "start": "20:00",
    "vvk": "",
@@ -8183,6 +8108,38 @@
    "new": false
   },
   {
+   "club": "Beatpol",
+   "id": "turbobier-a",
+   "date": "2027-07-07",
+   "title": "TURBOBIER A",
+   "detail": "",
+   "url": "https://beatpol.de/turbobier-a/",
+   "lineup": [],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/turbobier-beatpol-22532712/"
+    },
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/events/turbobier-leben-ein-dresden-E8I5NW2?via=profile:beatpol-dresden-ev-TYWO2Z"
+    }
+   ],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5565",
    "date": "2027-08-05",
@@ -8986,6 +8943,32 @@
   },
   {
    "club": "Alter Schlachthof",
+   "id": "4684",
+   "date": "2027-10-25",
+   "title": "Linella",
+   "detail": "Linella Live",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Ticketmaster",
+     "url": "https://www.ticketmaster.de/event/linella-linella-live-tickets/1037180224?language=de-de"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
+   "club": "Alter Schlachthof",
    "id": "4677",
    "date": "2027-10-26",
    "title": "Die Musik von Hans Zimmer",
@@ -9039,7 +9022,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -9066,6 +9049,39 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Chemiefabrik",
+   "id": "15352",
+   "date": "2027-10-29",
+   "title": "FEHLFARBEN",
+   "detail": "",
+   "url": "https://www.chemiefabrik.info/gigs/15352/",
+   "lineup": [
+    {
+     "name": "FEHLFARBEN",
+     "info": "Post-Punk, New Wave, Punk seit 1979! / D"
+    }
+   ],
+   "time": "20:00",
+   "doors": "20:00",
+   "start": "21:00",
+   "vvk": "32,00 €",
+   "vvk_note": "zzgl. Gebühren",
+   "ak": "39,00 €",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://tixforgigs.shop/de/events/79091"
+    }
+   ],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",
