@@ -1576,7 +1576,7 @@
    "id": "4478",
    "date": "2027-01-15",
    "title": "The Butcher Sisters",
-   "detail": "DIE LUSTIGE SPASSTOUR 2027",
+   "detail": "+++ausverkauft+++ DIE LUSTIGE SPASSTOUR 2027",
    "url": "https://www.alter-schlachthof.de/",
    "lineup": [],
    "time": "18:00",
@@ -1591,7 +1591,7 @@
      "url": "https://konzertkasse-dresden.de/?search=The+Butcher+Sisters,Dresden,15.01.2027&sort=d&dd=a&menu=events"
     }
    ],
-   "soldout": false,
+   "soldout": true,
    "hit": false,
    "hits": [],
    "cancelled": false,
@@ -1719,7 +1719,7 @@
    "id": "4364",
    "date": "2027-01-16",
    "title": "The Butcher Sisters",
-   "detail": "DIE LUSTIGE SPASSTOUR 2027 +++Ausverkauft+++",
+   "detail": "+++Ausverkauft+++ DIE LUSTIGE SPASSTOUR 2027",
    "url": "https://www.alter-schlachthof.de/",
    "lineup": [],
    "time": "18:00",
@@ -6252,6 +6252,27 @@
   },
   {
    "club": "Scheune",
+   "id": "Scheune-Veranstaltungen-5758",
+   "date": "2027-04-13",
+   "title": "Wayfarer",
+   "detail": "",
+   "url": "https://scheune.org/show/5758/wayfarer.html",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
+   "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5546",
    "date": "2027-04-14",
    "title": "Moop Mama",
@@ -8390,6 +8411,38 @@
    "new": false
   },
   {
+   "club": "Beatpol",
+   "id": "siamese-dk",
+   "date": "2027-09-24",
+   "title": "SIAMESE DK",
+   "detail": "",
+   "url": "https://beatpol.de/siamese-dk/",
+   "lineup": [],
+   "time": "18:30",
+   "doors": "18:30",
+   "start": "19:30",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Loveyourartist",
+     "url": "https://loveyourartist.com/de/events/siamese-dresden-EWNNAX2?via=profile:beatpol-dresden-ev-TYWO2Z"
+    },
+    {
+     "name": "Eventim",
+     "url": "http://www.eventim.de"
+    }
+   ],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "hardcore"
+   ],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Tante JU",
    "id": "kwam-e",
    "date": "2027-09-24",
@@ -8435,6 +8488,29 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10558-2027-09-27-wolfheart@groovestation.de",
+   "date": "2027-09-27",
+   "title": "Wolfheart",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-09-27-wolfheart",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "metal"
+   ],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Beatpol",
@@ -8642,6 +8718,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10556-2027-10-15-kleptos@groovestation.de",
+   "date": "2027-10-15",
+   "title": "Kleptos",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-10-15-kleptos",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Scheune",
@@ -9115,6 +9212,32 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Alter Schlachthof",
+   "id": "4688",
+   "date": "2027-11-05",
+   "title": "Emil Bulls",
+   "detail": "Thirty Years Anniversary Tour 2027",
+   "url": "https://www.alter-schlachthof.de/",
+   "lineup": [],
+   "time": "18:00",
+   "doors": "18:00",
+   "start": "19:00",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/emil-bulls-30-years-anniversary-tour-alter-schlachthof-dresden-22533138/?affiliate=TUG"
+    }
+   ],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Beatpol",
