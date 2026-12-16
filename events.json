@@ -1,123 +1,6 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "events": [
-  {
-   "club": "Alter Schlachthof",
-   "id": "4321",
-   "date": "2026-12-14",
-   "title": "Willy Astor",
-   "detail": "\"Reimart und Lachkunde\" - Prädikat Wortvoll",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Willy+Astor,Dresden,14.12.2026&sort=d&dd=a&menu=events"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10290-2026-12-14-kickermontag@groovestation.de",
-   "date": "2026-12-14",
-   "title": "Kickermontag",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-14-kickermontag",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Alter Schlachthof",
-   "id": "4408",
-   "date": "2026-12-15",
-   "title": "Hans Sigl",
-   "detail": "The Christmas Show",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Hans+Sigl,Dresden,15.12.2026&sort=d&dd=a&menu=events"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10312-2026-12-15-ninamarie@groovestation.de",
-   "date": "2026-12-15",
-   "title": "NinaMarie",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-15-ninamarie",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "punk"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10329-2026-12-15-sandra-claus@groovestation.de",
-   "date": "2026-12-15",
-   "title": "Sandra Claus",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-15-sandra-claus",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4506",
@@ -577,8 +460,8 @@
     }
    ],
    "time": "18:00",
-   "doors": "19:00",
-   "start": "20:00",
+   "doors": "18:00",
+   "start": "19:00",
    "vvk": "",
    "vvk_note": "",
    "ak": "15,00 €",
@@ -970,7 +853,7 @@
    "id": "10434",
    "date": "2026-12-29",
    "title": "JAHRESABSCHLUSS",
-   "detail": "Park+Riot, UNITED AND STRONG, Stray Dogs, SKIRT",
+   "detail": "Park+Riot, UNITED AND STRONG, SKIRT, Stray Dogs",
    "url": "https://www.chemiefabrik.info/gigs/10434/",
    "lineup": [
     {
@@ -982,12 +865,12 @@
      "info": "Hardcore / Berlin"
     },
     {
-     "name": "Stray Dogs",
-     "info": "Hardcore / Berlin"
-    },
-    {
      "name": "SKIRT",
      "info": "HC-Punk / Hamburg"
+    },
+    {
+     "name": "Stray Dogs",
+     "info": "Hardcore / Berlin"
     }
    ],
    "time": "20:00",
@@ -1790,6 +1673,27 @@
    "new": false
   },
   {
+   "club": "GrooveStation",
+   "id": "10545-2027-01-15-verschwende-deine-zeit@groovestation.de",
+   "date": "2027-01-15",
+   "title": "Verschwende deine Zeit",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-15-verschwende-deine-zeit",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Tante JU",
    "id": "four-imaginary-boys-the-cure-tribute-d-2027",
    "date": "2027-01-15",
@@ -1888,6 +1792,27 @@
    ],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10549-2027-01-16-the-80s-total-all-hits@groovestation.de",
+   "date": "2027-01-16",
+   "title": "the 80s TOTAL - all hits",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-01-16-the-80s-total-all-hits",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Tante JU",
@@ -2533,7 +2458,7 @@
    "id": "4411",
    "date": "2027-01-30",
    "title": "Toni Krahl",
-   "detail": "und die KINX vom Prenzlauer Berg Genauso war's - Tour 2027",
+   "detail": "+++ ersatzlos abgesagt+++ Bereits erworbene Tickets können über die jeweilige VVK-Stelle zurückgegeben werden.",
    "url": "https://www.alter-schlachthof.de/",
    "lineup": [],
    "time": "18:30",
@@ -2551,7 +2476,7 @@
    "soldout": false,
    "hit": false,
    "hits": [],
-   "cancelled": false,
+   "cancelled": true,
    "new": false
   },
   {
@@ -2571,7 +2496,7 @@
      "info": "Dresden"
     }
    ],
-   "time": "20:00",
+   "time": "19:00",
    "doors": "20:00",
    "start": "21:00",
    "vvk": "",
@@ -2721,6 +2646,29 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10555-2027-02-01-handreicher-punk-heavy@groovestation.de",
+   "date": "2027-02-01",
+   "title": "Handreicher • Punk & Heavy",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-02-01-handreicher-punk-heavy",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "GrooveStation",
@@ -6544,7 +6492,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -6612,7 +6560,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Beatpol",
@@ -7089,7 +7037,7 @@
    "id": "4581",
    "date": "2027-04-30",
    "title": "Jennifer Rostock",
-   "detail": "ALLES MUSS MAN SELBER HASSEN TOUR 2027",
+   "detail": "+++ausverkauft+++ ALLES MUSS MAN SELBER HASSEN TOUR 2027",
    "url": "https://www.alter-schlachthof.de/",
    "lineup": [],
    "time": "18:30",
@@ -7104,7 +7052,7 @@
      "url": "https://konzertkasse-dresden.de/?search=Jennifer+Rostock,Dresden,30.04.2027&sort=d&dd=a&menu=events"
     }
    ],
-   "soldout": false,
+   "soldout": true,
    "hit": false,
    "hits": [],
    "cancelled": false,
@@ -7641,7 +7589,7 @@
      "info": "Reggae, Rocksteady, Ska / Dresden"
     }
    ],
-   "time": "17:00",
+   "time": "15:00",
    "doors": "17:00",
    "start": "18:00",
    "vvk": "15,00 €",
@@ -8761,7 +8709,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Tante JU",
@@ -8806,23 +8754,35 @@
    "new": false
   },
   {
-   "club": "Tante JU",
-   "id": "stoppok-solo",
-   "date": "2027-10-18",
-   "title": "STOPPOK SOLO",
-   "detail": "Jazz & Blues, Indie & Rock",
-   "url": "https://beta.tanteju.com/konzerte/stoppok-solo/",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
+   "club": "Chemiefabrik",
+   "id": "15341",
+   "date": "2027-10-20",
+   "title": "MANDELKOKAINSCHNAPS",
+   "detail": "",
+   "url": "https://www.chemiefabrik.info/gigs/15341/",
+   "lineup": [
+    {
+     "name": "MANDELKOKAINSCHNAPS",
+     "info": "Punk, Pop, Rock, Electro / Berlin"
+    }
+   ],
+   "time": "19:00",
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "25,00 €",
+   "vvk_note": "zzgl. Gebühren",
+   "ak": "28,00 €",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://tixforgigs.shop/de/events/79034"
+    }
+   ],
    "soldout": false,
-   "hit": false,
-   "hits": [],
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
    "cancelled": false,
    "new": true
   },
@@ -9382,6 +9342,27 @@
    "new": false
   },
   {
+   "club": "Tante JU",
+   "id": "walter-trout-2027",
+   "date": "2027-11-13",
+   "title": "WALTER TROUT",
+   "detail": "Indie & Rock, Jazz & Blues · VVK 47,90 €",
+   "url": "https://beta.tanteju.com/konzerte/walter-trout-2027/",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "47,90 €",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Alter Schlachthof",
    "id": "4610",
    "date": "2027-11-16",
@@ -9436,6 +9417,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Tante JU",
+   "id": "stoppok-solo",
+   "date": "2027-11-18",
+   "title": "STOPPOK SOLO",
+   "detail": "Jazz & Blues, Indie & Rock",
+   "url": "https://beta.tanteju.com/konzerte/stoppok-solo/",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",
@@ -9869,6 +9871,27 @@
    "new": false
   },
   {
+   "club": "Scheune",
+   "id": "Scheune-Veranstaltungen-5782",
+   "date": "2027-12-18",
+   "title": "Julius Fischer & Christian Meyer: Weihnachtsschmonzette 2027",
+   "detail": "",
+   "url": "https://scheune.org/show/5782/julius-fischer-christian-meyer-weihnachtsschmonzette-2027.html",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Alter Schlachthof",
    "id": "4681",
    "date": "2027-12-19",
@@ -10132,7 +10155,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -10158,7 +10181,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   }
  ]
 }

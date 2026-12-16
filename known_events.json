@@ -1877,7 +1877,7 @@
  "Beatpol:andre-herzberg-band-d": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-08",
+   "f": "2026-12-16",
    "start": "20:00",
    "tickets": [
     {
@@ -2944,7 +2944,7 @@
  "Beatpol:thorbjorn-risager-the-black-tornado-dk": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-08",
+   "f": "2026-12-16",
    "start": "20:00",
    "tickets": [
     {
@@ -3168,23 +3168,6 @@
   "date": "2026-10-24",
   "title": "15. Pogorausch Festival GEWOHNHEITSTRINKER Oi!-Punk / Freibu"
  },
- "Chemiefabrik:10224": {
-  "d": {
-   "doors": "16:30",
-   "f": "2026-10-14",
-   "start": "18:00",
-   "tickets": [
-    {
-     "name": "TixforGigs",
-     "url": "https://www.tixforgigs.com/Event/73495"
-    }
-   ],
-   "vvk": "63,00 €",
-   "vvk_note": "zzgl. Gebühren"
-  },
-  "date": "2026-10-16",
-  "title": "HEAVY PSYCH SOUNDS FEST VALLEY OF THE SUN Heavy Rock/Stonerr"
- },
  "Chemiefabrik:10225": {
   "d": {
    "doors": "16:30",
@@ -3201,24 +3184,6 @@
   },
   "date": "2026-10-17",
   "title": "HEAVY PSYCH SOUNDS FEST BELZEBONG Stoner/Doom / Polen HIPPIE"
- },
- "Chemiefabrik:10228": {
-  "d": {
-   "ak": "35,00 €",
-   "doors": "19:00",
-   "f": "2026-10-14",
-   "start": "20:00",
-   "tickets": [
-    {
-     "name": "SaxTicket",
-     "url": "https://www.saxticket.de/startseite/3118-juse-ju-d.html"
-    }
-   ],
-   "vvk": "30,00 €",
-   "vvk_note": "zzgl. Gebühren"
-  },
-  "date": "2026-10-15",
-  "title": "JUSE JU HipHop / D"
  },
  "Chemiefabrik:10264": {
   "d": {
@@ -3535,9 +3500,9 @@
  "Chemiefabrik:10465": {
   "d": {
    "ak": "15,00 €",
-   "doors": "19:00",
-   "f": "2026-12-08",
-   "start": "20:00"
+   "doors": "18:00",
+   "f": "2026-12-16",
+   "start": "19:00"
   },
   "date": "2026-12-20",
   "seen": "2026-11-10",
@@ -3642,7 +3607,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:30",
-   "f": "2026-12-08",
+   "f": "2026-12-16",
    "start": "20:30",
    "tickets": [
     {
@@ -4241,7 +4206,7 @@
  "Chemiefabrik:15226": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-08",
+   "f": "2026-12-16",
    "start": "20:00",
    "tickets": [
     {
@@ -4491,6 +4456,25 @@
   "seen": "2026-12-03",
   "title": "OVER THE EDGE FEST"
  },
+ "Chemiefabrik:15341": {
+  "d": {
+   "ak": "28,00 €",
+   "doors": "19:00",
+   "f": "2026-12-16",
+   "start": "20:00",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://tixforgigs.shop/de/events/79034"
+    }
+   ],
+   "vvk": "25,00 €",
+   "vvk_note": "zzgl. Gebühren"
+  },
+  "date": "2027-10-20",
+  "seen": "2026-12-16",
+  "title": "MANDELKOKAINSCHNAPS"
+ },
  "Chemiefabrik:15352": {
   "d": {
    "ak": "39,00 €",
@@ -4724,10 +4708,6 @@
   "date": "2026-12-28",
   "title": "Kickermontag"
  },
- "GrooveStation:10297-2026-10-15-billard-bar@groovestation.de": {
-  "date": "2026-10-15",
-  "title": "Billard & Bar"
- },
  "GrooveStation:10298-2026-10-21-billard-bar@groovestation.de": {
   "date": "2026-10-21",
   "title": "Billard & Bar"
@@ -4755,10 +4735,6 @@
  "GrooveStation:10304-2026-12-02-poetry-slam@groovestation.de": {
   "date": "2026-12-02",
   "title": "Poetry Slam"
- },
- "GrooveStation:10305-2026-10-16-hypnosis@groovestation.de": {
-  "date": "2026-10-16",
-  "title": "hypnosis"
  },
  "GrooveStation:10306-2026-10-30-endstation-sekt-by-disconnect@groovestation.de": {
   "date": "2026-10-30",
@@ -5148,6 +5124,11 @@
   "seen": "2026-12-11",
   "title": "Alternative Block Party"
  },
+ "GrooveStation:10545-2027-01-15-verschwende-deine-zeit@groovestation.de": {
+  "date": "2027-01-15",
+  "seen": "2026-12-16",
+  "title": "Verschwende deine Zeit"
+ },
  "GrooveStation:10547-2027-01-19-billard-bar@groovestation.de": {
   "date": "2027-01-19",
   "seen": "2026-12-11",
@@ -5157,6 +5138,11 @@
   "date": "2027-01-21",
   "seen": "2026-12-11",
   "title": "Cantine - Band sucht Sänger*innen!"
+ },
+ "GrooveStation:10549-2027-01-16-the-80s-total-all-hits@groovestation.de": {
+  "date": "2027-01-16",
+  "seen": "2026-12-16",
+  "title": "the 80s TOTAL - all hits"
  },
  "GrooveStation:10550-2027-01-26-billard-bar@groovestation.de": {
   "date": "2027-01-26",
@@ -5182,6 +5168,11 @@
   "date": "2027-09-17",
   "seen": "2026-12-11",
   "title": "Rokko Weissensee & Blend"
+ },
+ "GrooveStation:10555-2027-02-01-handreicher-punk-heavy@groovestation.de": {
+  "date": "2027-02-01",
+  "seen": "2026-12-16",
+  "title": "Handreicher • Punk & Heavy"
  },
  "GrooveStation:9385-2026-10-25-leftovers@groovestation.de": {
   "date": "2026-10-25",
@@ -5250,10 +5241,6 @@
  "GrooveStation:9600-2028-03-09-robert-alan@groovestation.de": {
   "date": "2028-03-09",
   "title": "Robert Alan"
- },
- "GrooveStation:9603-2026-10-16-der-weg-einer-freiheit@groovestation.de": {
-  "date": "2026-10-16",
-  "title": "Der Weg einer Freiheit"
  },
  "RADAR:78305": {
   "d": {
@@ -5405,10 +5392,6 @@
   "date": "2026-11-13",
   "title": "Tiere Streicheln Menschen"
  },
- "Scheune:Scheune-Veranstaltungen-5528": {
-  "date": "2026-10-16",
-  "title": "local.exe"
- },
  "Scheune:Scheune-Veranstaltungen-5529": {
   "date": "2027-02-27",
   "title": "Luca Vasta"
@@ -5492,10 +5475,6 @@
  "Scheune:Scheune-Veranstaltungen-5597": {
   "date": "2027-04-03",
   "title": "The Intersphere"
- },
- "Scheune:Scheune-Veranstaltungen-5601": {
-  "date": "2026-10-15",
-  "title": "Sax Royal - Die Dresdner Lesebühne"
  },
  "Scheune:Scheune-Veranstaltungen-5602": {
   "date": "2026-11-11",
@@ -5718,6 +5697,11 @@
   "seen": "2026-12-04",
   "title": "Dancing with Myself"
  },
+ "Scheune:Scheune-Veranstaltungen-5782": {
+  "date": "2027-12-18",
+  "seen": "2026-12-16",
+  "title": "Julius Fischer & Christian Meyer: Weihnachtsschmonzette 2027"
+ },
  "Scheune:Scheune-Veranstaltungen-5783": {
   "date": "2027-02-07",
   "seen": "2026-12-11",
@@ -5910,6 +5894,14 @@
   },
   "date": "2027-03-12",
   "title": "VARG"
+ },
+ "Tante JU:walter-trout-2027": {
+  "d": {
+   "vvk": "47,90 €"
+  },
+  "date": "2027-11-13",
+  "seen": "2026-12-16",
+  "title": "WALTER TROUT"
  },
  "Tante JU:waving-the-guns": {
   "d": {
