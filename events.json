@@ -1,66 +1,6 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "events": [
-  {
-   "club": "Chemiefabrik",
-   "id": "15230",
-   "date": "2026-12-17",
-   "title": "SLOW GREEN THING - GOATLESS",
-   "detail": "SLOW GREEN THING, Goatless",
-   "url": "https://www.chemiefabrik.info/gigs/15230/",
-   "lineup": [
-    {
-     "name": "SLOW GREEN THING",
-     "info": "Heavy Stoner Rock / Dresden"
-    },
-    {
-     "name": "Goatless",
-     "info": "Doom Metal / Radebronx"
-    }
-   ],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "13,00 €",
-   "vvk_note": "zzgl. Gebühren",
-   "ak": "15,00 €",
-   "tickets": [
-    {
-     "name": "TixforGigs",
-     "url": "https://www.tixforgigs.com/Event/77003"
-    }
-   ],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "metal",
-    "doom",
-    "stoner"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10208-2026-12-17-the-lazy-boys@groovestation.de",
-   "date": "2026-12-17",
-   "title": "The Lazy Boys",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-17-the-lazy-boys",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4612",
@@ -949,9 +889,9 @@
    "detail": "",
    "url": "https://www.chemiefabrik.info/gigs/15309/",
    "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
+   "time": "22:00",
+   "doors": "22:00",
+   "start": "22:00",
    "vvk": "",
    "vvk_note": "",
    "ak": "",
@@ -1070,7 +1010,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -1417,7 +1357,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -1828,7 +1768,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -2138,7 +2078,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -5644,7 +5584,7 @@
    "time": "20:00",
    "doors": "20:00",
    "start": "21:00",
-   "vvk": "27,00 €",
+   "vvk": "26,00 €",
    "vvk_note": "zzgl. Gebühren",
    "ak": "30,00 €",
    "tickets": [
@@ -6147,7 +6087,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Tante JU",
@@ -7598,32 +7538,6 @@
     {
      "name": "TixforGigs",
      "url": "https://www.tixforgigs.com/Event/77943"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Alter Schlachthof",
-   "id": "4573",
-   "date": "2027-05-19",
-   "title": "Duo Jatekok",
-   "detail": "Rammstein on the beach",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Duo+Jatekok,Dresden,19.05.2027&sort=d&dd=a&menu=events"
     }
    ],
    "soldout": false,
@@ -9118,6 +9032,27 @@
    "new": false
   },
   {
+   "club": "GrooveStation",
+   "id": "10557-2027-10-28-spilif@groovestation.de",
+   "date": "2027-10-28",
+   "title": "Spilif",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-10-28-spilif",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Chemiefabrik",
    "id": "15352",
    "date": "2027-10-29",
@@ -9623,6 +9558,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10559-2027-11-22-s3000@groovestation.de",
+   "date": "2027-11-22",
+   "title": "S.3000",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-11-22-s3000",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",

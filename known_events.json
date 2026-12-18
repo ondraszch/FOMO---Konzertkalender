@@ -3615,7 +3615,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:00",
-   "f": "2026-12-11",
+   "f": "2026-12-18",
    "start": "20:00",
    "tickets": [
     {
@@ -3849,13 +3849,6 @@
   "seen": "2026-12-03",
   "title": "Total Vokal"
  },
- "Chemiefabrik:15084": {
-  "d": {
-   "f": "2026-10-14"
-  },
-  "date": "2026-10-18",
-  "title": "+++ Leider ersatzlos abgesagt +++ MARK FOGGO leider abgesagt"
- },
  "Chemiefabrik:15086": {
   "d": {
    "ak": "35,00 €",
@@ -3934,7 +3927,7 @@
   "d": {
    "ak": "20,00 €",
    "doors": "19:00",
-   "f": "2026-12-11",
+   "f": "2026-12-18",
    "start": "20:00"
   },
   "date": "2027-01-16",
@@ -4074,7 +4067,7 @@
   "d": {
    "ak": "30,00 €",
    "doors": "20:00",
-   "f": "2026-12-11",
+   "f": "2026-12-18",
    "start": "21:00",
    "tickets": [
     {
@@ -4082,7 +4075,7 @@
      "url": "https://tixforgigs.shop/de/events/79095"
     }
    ],
-   "vvk": "27,00 €",
+   "vvk": "26,00 €",
    "vvk_note": "zzgl. Gebühren"
   },
   "date": "2027-04-03",
@@ -4162,7 +4155,7 @@
  },
  "Chemiefabrik:15165": {
   "d": {
-   "f": "2026-12-11"
+   "f": "2026-12-18"
   },
   "date": "2027-02-06",
   "seen": "2026-12-11",
@@ -4487,7 +4480,7 @@
  },
  "Chemiefabrik:15308": {
   "d": {
-   "f": "2026-12-11"
+   "f": "2026-12-18"
   },
   "date": "2027-02-05",
   "seen": "2026-12-11",
@@ -4495,7 +4488,9 @@
  },
  "Chemiefabrik:15309": {
   "d": {
-   "f": "2026-12-11"
+   "doors": "22:00",
+   "f": "2026-12-18",
+   "start": "22:00"
   },
   "date": "2026-12-31",
   "seen": "2026-12-11",
@@ -4678,10 +4673,6 @@
  "GrooveStation:10266-2026-10-23-farewell-youth-party@groovestation.de": {
   "date": "2026-10-23",
   "title": "Farewell Youth Party"
- },
- "GrooveStation:10267-2026-10-18-groovequiz-disney-spezial@groovestation.de": {
-  "date": "2026-10-18",
-  "title": "GrooveQuiz - Disney Spezial"
  },
  "GrooveStation:10268-2026-10-24-pop2000@groovestation.de": {
   "date": "2026-10-24",
@@ -5238,10 +5229,20 @@
   "seen": "2026-12-16",
   "title": "Kleptos"
  },
+ "GrooveStation:10557-2027-10-28-spilif@groovestation.de": {
+  "date": "2027-10-28",
+  "seen": "2026-12-18",
+  "title": "Spilif"
+ },
  "GrooveStation:10558-2027-09-27-wolfheart@groovestation.de": {
   "date": "2027-09-27",
   "seen": "2026-12-16",
   "title": "Wolfheart"
+ },
+ "GrooveStation:10559-2027-11-22-s3000@groovestation.de": {
+  "date": "2027-11-22",
+  "seen": "2026-12-18",
+  "title": "S.3000"
  },
  "GrooveStation:9385-2026-10-25-leftovers@groovestation.de": {
   "date": "2026-10-25",
