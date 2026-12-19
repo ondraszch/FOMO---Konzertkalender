@@ -1,118 +1,6 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "events": [
-  {
-   "club": "Alter Schlachthof",
-   "id": "4612",
-   "date": "2026-12-18",
-   "title": "Krippenspiel",
-   "detail": "+++Ausverkauft+++ Olaf Schubert & Freunde",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Krippenspiel,Dresden,18.12.2026&sort=d&dd=a&menu=events"
-    }
-   ],
-   "soldout": true,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Beatpol",
-   "id": "dubioza-kolektiv-bih",
-   "date": "2026-12-18",
-   "title": "DUBIOZA KOLEKTIV BIH ! Ausverkauft !",
-   "detail": "",
-   "url": "https://beatpol.de/dubioza-kolektiv-bih/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": true,
-   "hit": true,
-   "hits": [
-    "punk"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Chemiefabrik",
-   "id": "10484",
-   "date": "2026-12-18",
-   "title": "Weihnachten Ohne Familie",
-   "detail": "FIFFI & THE KIDS, EMPTY PINT AND THE HOT SHOTS, WAVEPUNX, ATRAPPE",
-   "url": "https://www.chemiefabrik.info/gigs/10484/",
-   "lineup": [
-    {
-     "name": "FIFFI & THE KIDS",
-     "info": "Pop`n`Rock, Punk, Wave / Dresden"
-    },
-    {
-     "name": "EMPTY PINT AND THE HOT SHOTS",
-     "info": "Rocksdeady, 2Tone, Reggae / DD"
-    },
-    {
-     "name": "WAVEPUNX",
-     "info": "Punk, Wave / Dresden"
-    },
-    {
-     "name": "ATRAPPE",
-     "info": "Garagenpunk / Dresden"
-    }
-   ],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "punk"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "9598-2026-12-18-die-art@groovestation.de",
-   "date": "2026-12-18",
-   "title": "Die Art",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-18-die-art",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "punk"
-   ],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4613",
@@ -900,7 +788,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -942,7 +830,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -1211,7 +1099,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -1315,7 +1203,7 @@
     "punk"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Scheune",
@@ -1810,7 +1698,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -1831,7 +1719,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Scheune",
@@ -2120,7 +2008,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Scheune",
@@ -2230,7 +2118,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Scheune",
@@ -2344,7 +2232,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Tante JU",
@@ -2465,7 +2353,7 @@
     "punk"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -2803,7 +2691,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Tante JU",
@@ -2871,7 +2759,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Scheune",
@@ -2898,8 +2786,8 @@
    "club": "Chemiefabrik",
    "id": "15305",
    "date": "2027-02-07",
-   "title": "One Step Closer + Turn of Phrase + Never Yours",
-   "detail": "One Step Closer, Turn of Phrase, Never Yours",
+   "title": "ONE STEP CLOSER",
+   "detail": "Turn of Phrase, Never Yours",
    "url": "https://www.chemiefabrik.info/gigs/15305/",
    "lineup": [
     {
@@ -2915,7 +2803,7 @@
      "info": "Lovely Emopunk / Nürnberg"
     }
    ],
-   "time": "",
+   "time": "19:00",
    "doors": "",
    "start": "",
    "vvk": "",
@@ -2950,7 +2838,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -3783,7 +3671,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Beatpol",
@@ -5599,7 +5487,7 @@
     "punk"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -7529,8 +7417,8 @@
     }
    ],
    "time": "15:00",
-   "doors": "17:00",
-   "start": "18:00",
+   "doors": "15:00",
+   "start": "19:00",
    "vvk": "15,00 €",
    "vvk_note": "zzgl. Gebühren",
    "ak": "17,00 €",
@@ -8274,7 +8162,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -8563,7 +8451,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -9335,6 +9223,29 @@
    "new": false
   },
   {
+   "club": "GrooveStation",
+   "id": "10560-2027-11-11-ninamarie@groovestation.de",
+   "date": "2027-11-11",
+   "title": "NinaMarie",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-11-11-ninamarie",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Alter Schlachthof",
    "id": "4406",
    "date": "2027-11-12",
@@ -9505,7 +9416,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -9672,7 +9583,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -10004,7 +9915,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -10051,7 +9962,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Tante JU",
@@ -10192,7 +10103,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",

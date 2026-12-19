@@ -2345,7 +2345,7 @@
  "Beatpol:gothminister-nor": {
   "d": {
    "doors": "18:00",
-   "f": "2026-12-12",
+   "f": "2026-12-19",
    "genre_words": [
     "metal"
    ],
@@ -3871,28 +3871,6 @@
   "date": "2026-11-10",
   "title": "NASTY - EUROPE 2026 NASTY Hardcore / Belgien CRAWLSPACE Hard"
  },
- "Chemiefabrik:15087": {
-  "d": {
-   "ak": "25,00 €",
-   "doors": "18:30",
-   "f": "2026-10-14",
-   "start": "19:30",
-   "tickets": [
-    {
-     "name": "TixforGigs",
-     "url": "https://www.tixforgigs.com/Event/75536"
-    },
-    {
-     "name": "SaxTicket",
-     "url": "https://www.saxticket.de/alle-tickets/8407-onslaught-uk.html"
-    }
-   ],
-   "vvk": "20,00 €",
-   "vvk_note": "zzgl. Gebühren"
-  },
-  "date": "2026-10-19",
-  "title": "\"The Force from Hell\" Tour ONSLAUGHT Thrash Metal / UK THE P"
- },
  "Chemiefabrik:15094": {
   "d": {
    "doors": "18:00",
@@ -4182,7 +4160,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:00",
-   "f": "2026-12-12",
+   "f": "2026-12-19",
    "start": "20:00",
    "tickets": [
     {
@@ -4432,9 +4410,9 @@
  "Chemiefabrik:15294": {
   "d": {
    "ak": "17,00 €",
-   "doors": "17:00",
-   "f": "2026-12-12",
-   "start": "18:00",
+   "doors": "15:00",
+   "f": "2026-12-19",
+   "start": "19:00",
    "tickets": [
     {
      "name": "TixforGigs",
@@ -4713,10 +4691,6 @@
  "GrooveStation:10279-2026-10-31-halloween-special@groovestation.de": {
   "date": "2026-10-31",
   "title": "Halloween Special"
- },
- "GrooveStation:10282-2026-10-19-kickermontag@groovestation.de": {
-  "date": "2026-10-19",
-  "title": "Kickermontag"
  },
  "GrooveStation:10283-2026-10-26-kickermontag@groovestation.de": {
   "date": "2026-10-26",
@@ -5243,6 +5217,11 @@
   "date": "2027-11-22",
   "seen": "2026-12-18",
   "title": "S.3000"
+ },
+ "GrooveStation:10560-2027-11-11-ninamarie@groovestation.de": {
+  "date": "2027-11-11",
+  "seen": "2026-12-19",
+  "title": "NinaMarie"
  },
  "GrooveStation:9385-2026-10-25-leftovers@groovestation.de": {
   "date": "2026-10-25",
