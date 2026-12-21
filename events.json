@@ -1,115 +1,6 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "events": [
-  {
-   "club": "Alter Schlachthof",
-   "id": "4614",
-   "date": "2026-12-20",
-   "title": "Krippenspiel",
-   "detail": "+++Ausverkauft+++ Olaf Schubert & Freunde",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "14:00",
-   "doors": "14:00",
-   "start": "15:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Krippenspiel,Dresden,20.12.2026&sort=d&dd=a&menu=events"
-    }
-   ],
-   "soldout": true,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Alter Schlachthof",
-   "id": "4276",
-   "date": "2026-12-20",
-   "title": "Subway To Sally's Eisheilige Nacht",
-   "detail": "WE WILL FOLK YOU 2026",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "17:15",
-   "doors": "17:15",
-   "start": "18:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Subway+To+Sally%27s+Ei,Dresden,20.12.2026&sort=d&dd=a&menu=events"
-    }
-   ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Chemiefabrik",
-   "id": "10465",
-   "date": "2026-12-20",
-   "title": "GAFFA GHANDI + GAVIAL + GRANATEZE",
-   "detail": "Gaffa Ghandi, Gavial, Granateze",
-   "url": "https://www.chemiefabrik.info/gigs/10465/",
-   "lineup": [
-    {
-     "name": "Gaffa Ghandi",
-     "info": "Stoner Rock / Berlin/Dresden"
-    },
-    {
-     "name": "Gavial",
-     "info": "Psychedelic Rock / Dresden/Leipzig"
-    },
-    {
-     "name": "Granateze",
-     "info": "Garage Pop / Dresden"
-    }
-   ],
-   "time": "18:00",
-   "doors": "18:00",
-   "start": "19:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "15,00 €",
-   "tickets": [],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "stoner"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Scheune",
-   "id": "Scheune-Veranstaltungen-5543",
-   "date": "2026-12-20",
-   "title": "Regio Tales Weihnachten 2026",
-   "detail": "",
-   "url": "https://scheune.org/show/5543/regio-tales-weihnachten-2026.html",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4615",
@@ -1906,27 +1797,6 @@
      "url": "https://www.eventim.de/event/dennis-jesko-band-alter-schlachthof-dresden-21925956/"
     }
    ],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10551-2027-01-28-billard-bar@groovestation.de",
-   "date": "2027-01-28",
-   "title": "Billard & Bar",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2027-01-28-billard-bar",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
    "soldout": false,
    "hit": false,
    "hits": [],
@@ -7272,6 +7142,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10561-2027-05-21-tiger-104er-mc-kneipenkrieger@groovestation.de",
+   "date": "2027-05-21",
+   "title": "Tiger 104er & MC Kneipenkrieger",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-05-21-tiger-104er-mc-kneipenkrieger",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",
