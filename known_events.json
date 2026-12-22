@@ -3324,24 +3324,6 @@
   "date": "2026-11-20",
   "title": "„UNVERKENNBARER SOUND AUS BERLIN\" DIE VERLIERER Punk / Berli"
  },
- "Chemiefabrik:10337": {
-  "d": {
-   "ak": "26,00 €",
-   "doors": "19:30",
-   "f": "2026-10-21",
-   "start": "20:15",
-   "tickets": [
-    {
-     "name": "Pogorausch Concerts",
-     "url": "https://www.pogorausch-concerts.de"
-    }
-   ],
-   "vvk": "20,00 €",
-   "vvk_note": "zzgl. Gebühren"
-  },
-  "date": "2026-10-22",
-  "title": "15. Pogorausch Festival - Warm Up Show BONECRUSHER Punk Bull"
- },
  "Chemiefabrik:10341": {
   "d": {
    "ak": "20,00 €",
@@ -4179,6 +4161,18 @@
   "date": "2026-12-10",
   "title": "Infos folgen … LAUT MUSIKVIDEOS GUCKEN #5"
  },
+ "Chemiefabrik:15210": {
+  "d": {
+   "doors": "20:00",
+   "f": "2026-12-22",
+   "start": "21:00",
+   "vvk": "21,00 €",
+   "vvk_note": "zzgl. Gebühren"
+  },
+  "date": "2027-09-25",
+  "seen": "2026-12-22",
+  "title": "TOXOPLASMA"
+ },
  "Chemiefabrik:15216": {
   "d": {
    "ak": "25,00 €",
@@ -4215,6 +4209,24 @@
   "date": "2027-02-11",
   "seen": "2026-11-05",
   "title": "Skyjoggers"
+ },
+ "Chemiefabrik:15224": {
+  "d": {
+   "doors": "20:00",
+   "f": "2026-12-22",
+   "start": "21:00",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://tixforgigs.shop/de/events/79332"
+    }
+   ],
+   "vvk": "18,00 €",
+   "vvk_note": "zzgl. Gebühren"
+  },
+  "date": "2027-11-06",
+  "seen": "2026-12-22",
+  "title": "WOJCZECH"
  },
  "Chemiefabrik:15226": {
   "d": {
@@ -4409,6 +4421,29 @@
   "seen": "2026-10-31",
   "title": "LOS FASTIDIOS"
  },
+ "Chemiefabrik:15301": {
+  "d": {
+   "ak": "35,00 €",
+   "doors": "20:00",
+   "f": "2026-12-22",
+   "start": "21:00",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://tixforgigs.shop/de/events/79350"
+    },
+    {
+     "name": "SaxTicket",
+     "url": "https://www.saxticket.de/startseite/8785-eyehategod-usa.html"
+    }
+   ],
+   "vvk": "28,00 €",
+   "vvk_note": "zzgl. Gebühren"
+  },
+  "date": "2027-04-10",
+  "seen": "2026-12-22",
+  "title": "EYEHATEGOD + BLA`ST! + TONDA"
+ },
  "Chemiefabrik:15304": {
   "d": {
    "doors": "18:01",
@@ -4558,10 +4593,6 @@
  "Club Puschkin:kupfergold": {
   "date": "2027-01-30",
   "title": "Kupfergold"
- },
- "GrooveStation:10147-2026-10-22-robine@groovestation.de": {
-  "date": "2026-10-22",
-  "title": "Robine"
  },
  "GrooveStation:10172-2026-11-06-freddy-fischer-his-cosmic-rocktime-band@groovestation.de": {
   "date": "2026-11-06",
@@ -5207,6 +5238,16 @@
   "seen": "2026-12-21",
   "title": "Tiger 104er & MC Kneipenkrieger"
  },
+ "GrooveStation:10562-2027-02-24-agatha-is-dead@groovestation.de": {
+  "date": "2027-02-24",
+  "seen": "2026-12-22",
+  "title": "Agatha is Dead!"
+ },
+ "GrooveStation:10563-2027-04-15-karl-die-grosse@groovestation.de": {
+  "date": "2027-04-15",
+  "seen": "2026-12-22",
+  "title": "Karl die Große"
+ },
  "GrooveStation:9385-2026-10-25-leftovers@groovestation.de": {
   "date": "2026-10-25",
   "title": "LEFTOVERS"
@@ -5505,10 +5546,6 @@
   "date": "2026-12-10",
   "title": "Sax Royal - Die Dresdner Lesebühne"
  },
- "Scheune:Scheune-Veranstaltungen-5604": {
-  "date": "2026-10-22",
-  "title": "Fällt aus - Regio Tales"
- },
  "Scheune:Scheune-Veranstaltungen-5605": {
   "date": "2027-02-17",
   "seen": "2026-10-30",
@@ -5582,6 +5619,11 @@
  "Scheune:Scheune-Veranstaltungen-5676": {
   "date": "2026-11-07",
   "title": "Neues vom Ballaballa-Balkan"
+ },
+ "Scheune:Scheune-Veranstaltungen-5680": {
+  "date": "2027-05-11",
+  "seen": "2026-12-22",
+  "title": "A Place To Bury Strangers"
  },
  "Scheune:Scheune-Veranstaltungen-5681": {
   "date": "2027-01-30",

@@ -1,53 +1,6 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "events": [
-  {
-   "club": "Alter Schlachthof",
-   "id": "4615",
-   "date": "2026-12-21",
-   "title": "Krippenspiel",
-   "detail": "+++Ausverkauft+++ Olaf Schubert & Freunde",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Krippenspiel,Dresden,21.12.2026&sort=d&dd=a&menu=events"
-    }
-   ],
-   "soldout": true,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10291-2026-12-21-kickermontag@groovestation.de",
-   "date": "2026-12-21",
-   "title": "Kickermontag",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-21-kickermontag",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4616",
@@ -431,7 +384,7 @@
    "id": "4331",
    "date": "2026-12-30",
    "title": "J.B.O.",
-   "detail": "„Blast Christmas“",
+   "detail": "+++ausverkauft+++ „Blast Christmas“",
    "url": "https://www.alter-schlachthof.de/",
    "lineup": [],
    "time": "19:00",
@@ -446,7 +399,7 @@
      "url": "http://www.konzertkasse-dresden.de/event/j-b-o-dresden-alter-schlachthof-2026-tickets-80966.html"
     }
    ],
-   "soldout": false,
+   "soldout": true,
    "hit": false,
    "hits": [],
    "cancelled": false,
@@ -3306,6 +3259,29 @@
    "new": false
   },
   {
+   "club": "GrooveStation",
+   "id": "10562-2027-02-24-agatha-is-dead@groovestation.de",
+   "date": "2027-02-24",
+   "title": "Agatha is Dead!",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-02-24-agatha-is-dead",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5490",
    "date": "2027-02-24",
@@ -5583,6 +5559,54 @@
    "new": false
   },
   {
+   "club": "Chemiefabrik",
+   "id": "15301",
+   "date": "2027-04-10",
+   "title": "EYEHATEGOD + BLA`ST! + TONDA",
+   "detail": "EYEHATEGOD, BL`AST!, TONDA",
+   "url": "https://www.chemiefabrik.info/gigs/15301/",
+   "lineup": [
+    {
+     "name": "EYEHATEGOD",
+     "info": "Sludge, Doom, Hardcore / USA"
+    },
+    {
+     "name": "BL`AST!",
+     "info": "Hardcore, Punkrock / USA"
+    },
+    {
+     "name": "TONDA",
+     "info": "Sludge, Doom / Eisenach"
+    }
+   ],
+   "time": "20:00",
+   "doors": "20:00",
+   "start": "21:00",
+   "vvk": "28,00 €",
+   "vvk_note": "zzgl. Gebühren",
+   "ak": "35,00 €",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://tixforgigs.shop/de/events/79350"
+    },
+    {
+     "name": "SaxTicket",
+     "url": "https://www.saxticket.de/startseite/8785-eyehategod-usa.html"
+    }
+   ],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "hardcore",
+    "punk",
+    "doom",
+    "sludge"
+   ],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5575",
    "date": "2027-04-10",
@@ -5806,6 +5830,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10563-2027-04-15-karl-die-grosse@groovestation.de",
+   "date": "2027-04-15",
+   "title": "Karl die Große",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-04-15-karl-die-grosse",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Chemiefabrik",
@@ -6963,6 +7008,27 @@
    "new": false
   },
   {
+   "club": "Scheune",
+   "id": "Scheune-Veranstaltungen-5680",
+   "date": "2027-05-11",
+   "title": "A Place To Bury Strangers",
+   "detail": "",
+   "url": "https://scheune.org/show/5680/a-place-to-bury-strangers.html",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Beatpol",
    "id": "birdpen-uk-2",
    "date": "2027-05-13",
@@ -7980,6 +8046,42 @@
    "new": false
   },
   {
+   "club": "Chemiefabrik",
+   "id": "15210",
+   "date": "2027-09-25",
+   "title": "TOXOPLASMA",
+   "detail": "RE-AKTION, OPERATION FOXLEY",
+   "url": "https://www.chemiefabrik.info/gigs/15210/",
+   "lineup": [
+    {
+     "name": "TOXOPLASMA",
+     "info": "Punkrock aus nwd/rh 1980 / Neuwied"
+    },
+    {
+     "name": "RE-AKTION",
+     "info": "Ostpunk / Potsdam"
+    },
+    {
+     "name": "OPERATION FOXLEY",
+     "info": "Punkrock / Dresden"
+    }
+   ],
+   "time": "20:00",
+   "doors": "20:00",
+   "start": "21:00",
+   "vvk": "21,00 €",
+   "vvk_note": "zzgl. Gebühren",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "punk"
+   ],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Alter Schlachthof",
    "id": "4664",
    "date": "2027-09-26",
@@ -8538,7 +8640,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -8675,7 +8777,7 @@
     "punk"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -8805,6 +8907,52 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "Chemiefabrik",
+   "id": "15224",
+   "date": "2027-11-06",
+   "title": "WOJCZECH",
+   "detail": "CANCER CLAN, NICKELCRACK, Face Up To It!",
+   "url": "https://www.chemiefabrik.info/gigs/15224/",
+   "lineup": [
+    {
+     "name": "WOJCZECH",
+     "info": "Blast Bead, Grindcore / Rostock"
+    },
+    {
+     "name": "CANCER CLAN",
+     "info": "Blast Punk / Potsdam"
+    },
+    {
+     "name": "NICKELCRACK",
+     "info": "Grind, HC, Power Violence / Dresden"
+    },
+    {
+     "name": "Face Up To It!",
+     "info": "Grindcore / Dresden"
+    }
+   ],
+   "time": "20:00",
+   "doors": "20:00",
+   "start": "21:00",
+   "vvk": "18,00 €",
+   "vvk_note": "zzgl. Gebühren",
+   "ak": "",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://tixforgigs.shop/de/events/79332"
+    }
+   ],
+   "soldout": false,
+   "hit": true,
+   "hits": [
+    "grind",
+    "punk"
+   ],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "GrooveStation",
