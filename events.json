@@ -1,53 +1,6 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "events": [
-  {
-   "club": "Alter Schlachthof",
-   "id": "4616",
-   "date": "2026-12-22",
-   "title": "Krippenspiel",
-   "detail": "+++Ausverkauft+++ Olaf Schubert & Freunde",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Krippenspiel,Dresden,22.12.2026&sort=d&dd=a&menu=events"
-    }
-   ],
-   "soldout": true,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10338-2026-12-22-billard-bar@groovestation.de",
-   "date": "2026-12-22",
-   "title": "Billard & Bar",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-22-billard-bar",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "Alter Schlachthof",
    "id": "4617",
@@ -7656,7 +7609,7 @@
     "punk"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Scheune",

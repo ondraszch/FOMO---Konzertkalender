@@ -1907,7 +1907,7 @@
  "Beatpol:andre-herzberg-band-d": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-16",
+   "f": "2026-12-23",
    "start": "20:00",
    "tickets": [
     {
@@ -2838,7 +2838,7 @@
  "Beatpol:siamese-dk": {
   "d": {
    "doors": "18:30",
-   "f": "2026-12-16",
+   "f": "2026-12-23",
    "genre_words": [
     "hardcore"
    ],
@@ -3020,7 +3020,7 @@
  "Beatpol:thorbjorn-risager-the-black-tornado-dk": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-16",
+   "f": "2026-12-23",
    "start": "20:00",
    "tickets": [
     {
@@ -3207,24 +3207,6 @@
   },
   "date": "2026-11-28",
   "title": "Infos folgen … Veganer Wintermarkt"
- },
- "Chemiefabrik:10202": {
-  "d": {
-   "ak": "35,00 €",
-   "doors": "18:15",
-   "f": "2026-10-21",
-   "start": "19:00",
-   "tickets": [
-    {
-     "name": "Pogorausch Concerts",
-     "url": "https://www.pogorausch-concerts.de"
-    }
-   ],
-   "vvk": "30,00 €",
-   "vvk_note": "zzgl. Gebühren"
-  },
-  "date": "2026-10-23",
-  "title": "15. Pogorausch Festival THE PROWLERS Oi! Veteranen / CAN, Mo"
  },
  "Chemiefabrik:10203": {
   "d": {
@@ -3631,7 +3613,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:30",
-   "f": "2026-12-16",
+   "f": "2026-12-23",
    "start": "20:30",
    "tickets": [
     {
@@ -4231,7 +4213,7 @@
  "Chemiefabrik:15226": {
   "d": {
    "doors": "19:00",
-   "f": "2026-12-16",
+   "f": "2026-12-23",
    "start": "20:00",
    "tickets": [
     {
@@ -4514,7 +4496,7 @@
   "d": {
    "ak": "28,00 €",
    "doors": "19:00",
-   "f": "2026-12-16",
+   "f": "2026-12-23",
    "start": "20:00",
    "tickets": [
     {
@@ -4602,10 +4584,6 @@
   "date": "2027-03-11",
   "title": "Poetry Slam"
  },
- "GrooveStation:10200-2026-10-23-abramowicz@groovestation.de": {
-  "date": "2026-10-23",
-  "title": "Abramowicz"
- },
  "GrooveStation:10202-2027-06-18-farewell-youth-fest-2027-freitag@groovestation.de": {
   "date": "2027-06-18",
   "title": "Farewell Youth Fest 2027 • Freitag"
@@ -4661,10 +4639,6 @@
  "GrooveStation:10263-2026-11-24-streichelt@groovestation.de": {
   "date": "2026-11-24",
   "title": "Streichelt"
- },
- "GrooveStation:10266-2026-10-23-farewell-youth-party@groovestation.de": {
-  "date": "2026-10-23",
-  "title": "Farewell Youth Party"
  },
  "GrooveStation:10268-2026-10-24-pop2000@groovestation.de": {
   "date": "2026-10-24",
@@ -5352,10 +5326,6 @@
  "Scheune:Scheune-Veranstaltungen-5307": {
   "date": "2027-02-12",
   "title": "Quichotte"
- },
- "Scheune:Scheune-Veranstaltungen-5324": {
-  "date": "2026-10-23",
-  "title": "Till Reiners"
  },
  "Scheune:Scheune-Veranstaltungen-5394": {
   "date": "2026-11-05",
