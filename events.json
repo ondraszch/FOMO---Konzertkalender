@@ -1,53 +1,6 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "events": [
-  {
-   "club": "Alter Schlachthof",
-   "id": "4617",
-   "date": "2026-12-23",
-   "title": "Krippenspiel",
-   "detail": "+++Ausverkauft+++ Olaf Schubert & Freunde",
-   "url": "https://www.alter-schlachthof.de/",
-   "lineup": [],
-   "time": "19:00",
-   "doors": "19:00",
-   "start": "20:00",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [
-    {
-     "name": "Konzertkasse Dresden",
-     "url": "https://konzertkasse-dresden.de/?search=Krippenspiel,Dresden,23.12.2026&sort=d&dd=a&menu=events"
-    }
-   ],
-   "soldout": true,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "GrooveStation",
-   "id": "10370-2026-12-23-midi-w-druckausgleich-dj-menschester@groovestation.de",
-   "date": "2026-12-23",
-   "title": "MiDi w/ DRUCKAUSGLEICH & DJ Menschester",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-23-midi-w-druckausgleich-dj-menschester",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "GrooveStation",
    "id": "10358-2026-12-24-frohe-weihnachten@groovestation.de",
@@ -1103,7 +1056,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Tante JU",
@@ -1224,7 +1177,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Tante JU",
@@ -2059,7 +2012,7 @@
     "punk"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -2393,12 +2346,21 @@
     }
    ],
    "time": "19:00",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
+   "doors": "19:00",
+   "start": "20:00",
+   "vvk": "25,00 €",
+   "vvk_note": "zzgl. Gebühren",
+   "ak": "30,00 €",
+   "tickets": [
+    {
+     "name": "TixforGigs",
+     "url": "https://www.tixforgigs.com/de-DE/Event/78665"
+    },
+    {
+     "name": "SaxTicket",
+     "url": "https://www.saxticket.de/alle-tickets/5063-one-step-closer-usa.html"
+    }
+   ],
    "soldout": false,
    "hit": true,
    "hits": [
@@ -5407,6 +5369,10 @@
     {
      "name": "TixforGigs",
      "url": "https://www.tixforgigs.com/Event/78193"
+    },
+    {
+     "name": "Eventim",
+     "url": "https://www.eventim.de/event/stomper-98-chemiefabrik-dresden-22355606/"
     }
    ],
    "soldout": false,
@@ -5735,7 +5701,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Scheune",
@@ -7504,38 +7470,6 @@
   },
   {
    "club": "Chemiefabrik",
-   "id": "15102",
-   "date": "2027-07-02",
-   "title": "Open Air",
-   "detail": "Die ART, FEELING D",
-   "url": "https://www.chemiefabrik.info/gigs/15102/",
-   "lineup": [
-    {
-     "name": "Die ART",
-     "info": "Postpunk, New Wave, Experimentell / Leipzig"
-    },
-    {
-     "name": "FEELING D",
-     "info": "Feeling B Punk / Dresden"
-    }
-   ],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": true,
-   "hits": [
-    "punk"
-   ],
-   "cancelled": false,
-   "new": false
-  },
-  {
-   "club": "Chemiefabrik",
    "id": "10389",
    "date": "2027-07-03",
    "title": "Sommerfest mit OXO86",
@@ -7975,7 +7909,7 @@
     "hardcore"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Tante JU",
@@ -8081,7 +8015,7 @@
     "metal"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Beatpol",
@@ -8309,7 +8243,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Scheune",
@@ -8452,7 +8386,7 @@
     "punk"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "GrooveStation",
@@ -8829,7 +8763,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Beatpol",
@@ -9144,7 +9078,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
@@ -9490,6 +9424,27 @@
    "new": false
   },
   {
+   "club": "GrooveStation",
+   "id": "10564-2027-11-28-union-1850-lucky-l-lupus@groovestation.de",
+   "date": "2027-11-28",
+   "title": "Union 1850 & Lucky L & lupus",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-11-28-union-1850-lucky-l-lupus",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Beatpol",
    "id": "paulwetz-d",
    "date": "2027-11-30",
@@ -9694,7 +9649,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
