@@ -1,27 +1,6 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "events": [
-  {
-   "club": "GrooveStation",
-   "id": "10358-2026-12-24-frohe-weihnachten@groovestation.de",
-   "date": "2026-12-24",
-   "title": "Frohe Weihnachten",
-   "detail": "",
-   "url": "https://www.groovestation.de/event/2026-12-24-frohe-weihnachten",
-   "lineup": [],
-   "time": "",
-   "doors": "",
-   "start": "",
-   "vvk": "",
-   "vvk_note": "",
-   "ak": "",
-   "tickets": [],
-   "soldout": false,
-   "hit": false,
-   "hits": [],
-   "cancelled": false,
-   "new": false
-  },
   {
    "club": "GrooveStation",
    "id": "10339-2026-12-25-billard-bar@groovestation.de",
@@ -2168,6 +2147,27 @@
    "new": false
   },
   {
+   "club": "GrooveStation",
+   "id": "10573-2027-02-04-billard-bar@groovestation.de",
+   "date": "2027-02-04",
+   "title": "Billard & Bar",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-02-04-billard-bar",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5421",
    "date": "2027-02-04",
@@ -2392,6 +2392,27 @@
    "new": false
   },
   {
+   "club": "GrooveStation",
+   "id": "10572-2027-02-08-kickermontag@groovestation.de",
+   "date": "2027-02-08",
+   "title": "Kickermontag",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-02-08-kickermontag",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Alter Schlachthof",
    "id": "4525",
    "date": "2027-02-09",
@@ -2416,6 +2437,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10574-2027-02-09-billard-bar@groovestation.de",
+   "date": "2027-02-09",
+   "title": "Billard & Bar",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-02-09-billard-bar",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Chemiefabrik",
@@ -2453,6 +2495,27 @@
    ],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10575-2027-02-10-billard-bar@groovestation.de",
+   "date": "2027-02-10",
+   "title": "Billard & Bar",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-02-10-billard-bar",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Scheune",
@@ -2505,6 +2568,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10576-2027-02-11-billard-bar@groovestation.de",
+   "date": "2027-02-11",
+   "title": "Billard & Bar",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-02-11-billard-bar",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Scheune",
@@ -2693,6 +2777,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10577-2027-02-16-billard-bar@groovestation.de",
+   "date": "2027-02-16",
+   "title": "Billard & Bar",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-02-16-billard-bar",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Alter Schlachthof",
@@ -3127,6 +3232,27 @@
    "new": false
   },
   {
+   "club": "GrooveStation",
+   "id": "10578-2027-02-23-billard-bar@groovestation.de",
+   "date": "2027-02-23",
+   "title": "Billard & Bar",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-02-23-billard-bar",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
+  },
+  {
    "club": "Scheune",
    "id": "Scheune-Veranstaltungen-5494",
    "date": "2027-02-23",
@@ -3246,6 +3372,27 @@
    "hits": [],
    "cancelled": false,
    "new": false
+  },
+  {
+   "club": "GrooveStation",
+   "id": "10579-2027-02-25-billard-bar@groovestation.de",
+   "date": "2027-02-25",
+   "title": "Billard & Bar",
+   "detail": "",
+   "url": "https://www.groovestation.de/event/2027-02-25-billard-bar",
+   "lineup": [],
+   "time": "",
+   "doors": "",
+   "start": "",
+   "vvk": "",
+   "vvk_note": "",
+   "ak": "",
+   "tickets": [],
+   "soldout": false,
+   "hit": false,
+   "hits": [],
+   "cancelled": false,
+   "new": true
   },
   {
    "club": "Beatpol",
@@ -5053,6 +5200,10 @@
     {
      "name": "TixforGigs",
      "url": "https://tixforgigs.shop/de/events/79095"
+    },
+    {
+     "name": "SaxTicket",
+     "url": "https://www.saxticket.de/alle-tickets/3121-freunde-der-italienischen-oper-d.html"
     }
    ],
    "soldout": false,
@@ -7877,7 +8028,7 @@
     "punk"
    ],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Beatpol",
@@ -9889,7 +10040,7 @@
    "hit": false,
    "hits": [],
    "cancelled": false,
-   "new": true
+   "new": false
   },
   {
    "club": "Alter Schlachthof",
