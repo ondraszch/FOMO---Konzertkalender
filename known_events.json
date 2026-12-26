@@ -2345,7 +2345,7 @@
  "Beatpol:gothminister-nor": {
   "d": {
    "doors": "18:00",
-   "f": "2026-12-19",
+   "f": "2026-12-26",
    "genre_words": [
     "metal"
    ],
@@ -3632,28 +3632,6 @@
   "date": "2026-11-25",
   "title": "SUMA Doom/Sludge/Noise / Schweden DOUBLEWIDE HARD STONED HEA"
  },
- "Chemiefabrik:15030": {
-  "d": {
-   "ak": "28,00 €",
-   "doors": "19:00",
-   "f": "2026-10-21",
-   "start": "20:00",
-   "tickets": [
-    {
-     "name": "TixforGigs",
-     "url": "https://www.tixforgigs.com/Event/75302"
-    },
-    {
-     "name": "SaxTicket",
-     "url": "https://www.saxticket.de/index.php?id_product=3627&rewrite=the-monsters-ch&controller=product"
-    }
-   ],
-   "vvk": "23,00 €",
-   "vvk_note": "zzgl. Gebühren"
-  },
-  "date": "2026-10-26",
-  "title": "\"OFF THE ROAD\" THE MONSTERS Garage, Punk, Psychobilly, Trash"
- },
  "Chemiefabrik:15039": {
   "d": {
    "ak": "12,00 €",
@@ -4093,7 +4071,7 @@
   "d": {
    "ak": "25,00 €",
    "doors": "19:00",
-   "f": "2026-12-19",
+   "f": "2026-12-26",
    "start": "20:00",
    "tickets": [
     {
@@ -4378,7 +4356,7 @@
   "d": {
    "ak": "17,00 €",
    "doors": "15:00",
-   "f": "2026-12-19",
+   "f": "2026-12-26",
    "start": "19:00",
    "tickets": [
     {
@@ -4680,10 +4658,6 @@
  "GrooveStation:10279-2026-10-31-halloween-special@groovestation.de": {
   "date": "2026-10-31",
   "title": "Halloween Special"
- },
- "GrooveStation:10283-2026-10-26-kickermontag@groovestation.de": {
-  "date": "2026-10-26",
-  "title": "Kickermontag"
  },
  "GrooveStation:10284-2026-11-02-kickermontag@groovestation.de": {
   "date": "2026-11-02",
@@ -5228,6 +5202,41 @@
   "seen": "2026-12-24",
   "title": "Union 1850 & Lucky L & lupus"
  },
+ "GrooveStation:10565-2027-02-05-brindusa-danze-klub@groovestation.de": {
+  "date": "2027-02-05",
+  "seen": "2026-12-26",
+  "title": "Brindusa Danze Klub"
+ },
+ "GrooveStation:10566-2027-02-06-indie-kisses@groovestation.de": {
+  "date": "2027-02-06",
+  "seen": "2026-12-26",
+  "title": "Indie Kisses"
+ },
+ "GrooveStation:10567-2027-02-12-mi-amo@groovestation.de": {
+  "date": "2027-02-12",
+  "seen": "2026-12-26",
+  "title": "mi amo"
+ },
+ "GrooveStation:10568-2027-02-13-zurueck-in-die-zukunft@groovestation.de": {
+  "date": "2027-02-13",
+  "seen": "2026-12-26",
+  "title": "Zurück in die Zukunft"
+ },
+ "GrooveStation:10569-2027-02-19-milkshake@groovestation.de": {
+  "date": "2027-02-19",
+  "seen": "2026-12-26",
+  "title": "MilkShake"
+ },
+ "GrooveStation:10570-2027-02-20-indie-disco@groovestation.de": {
+  "date": "2027-02-20",
+  "seen": "2026-12-26",
+  "title": "INDIE DISCO"
+ },
+ "GrooveStation:10571-2027-02-27-pop2000@groovestation.de": {
+  "date": "2027-02-27",
+  "seen": "2026-12-26",
+  "title": "POP2000"
+ },
  "GrooveStation:10572-2027-02-08-kickermontag@groovestation.de": {
   "date": "2027-02-08",
   "seen": "2026-12-25",
@@ -5266,6 +5275,26 @@
  "GrooveStation:10579-2027-02-25-billard-bar@groovestation.de": {
   "date": "2027-02-25",
   "seen": "2026-12-25",
+  "title": "Billard & Bar"
+ },
+ "GrooveStation:10581-2027-01-06-billard-bar@groovestation.de": {
+  "date": "2027-01-06",
+  "seen": "2026-12-26",
+  "title": "Billard & Bar"
+ },
+ "GrooveStation:10582-2027-03-04-billard-bar@groovestation.de": {
+  "date": "2027-03-04",
+  "seen": "2026-12-26",
+  "title": "Billard & Bar"
+ },
+ "GrooveStation:10583-2027-03-18-billard-bar@groovestation.de": {
+  "date": "2027-03-18",
+  "seen": "2026-12-26",
+  "title": "Billard & Bar"
+ },
+ "GrooveStation:10584-2027-03-24-billard-bar@groovestation.de": {
+  "date": "2027-03-24",
+  "seen": "2026-12-26",
   "title": "Billard & Bar"
  },
  "GrooveStation:9396-2026-11-12-bruchbude@groovestation.de": {
@@ -5930,6 +5959,14 @@
   },
   "date": "2027-01-16",
   "title": "Seattle Grunge Evening & friends"
+ },
+ "Tante JU:sotiria-eisblume": {
+  "d": {
+   "vvk": "48,90€"
+  },
+  "date": "2027-11-26",
+  "seen": "2026-12-26",
+  "title": "Sotiria / Eisblume"
  },
  "Tante JU:stoppok-solo": {
   "date": "2027-10-18",
